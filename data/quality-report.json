@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:23:07.554000+00:00",
+  "generated_at": "2026-11-28T19:33:34.396823+00:00",
   "feeds_checked": 18,
   "records_checked": 2201,
   "expired_deadlines": 1,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 208,
-    "needs_verification": 1992,
-    "expired_or_closed": 1
+    "needs_verification": 1991,
+    "expired_or_closed": 2
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -820,26 +820,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16242COMPETITIVE_CALLen",
-      "title": "LLM-BRIDGE – Venture Incubation Programme - Open Call for Incubators – 2nd Call",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47038289",
-      "deadline": "2026-11-28T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "15882COMPETITIVE_CALLen",
       "title": "Mission ocean in Slovenian seas — Call for proposals for the provision of financial support to third parties for the implementation of small-scale projects under the RISTANC project",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46945037",
@@ -1411,6 +1391,25 @@
       "priority_reasons": [
         "needs_verification",
         "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16242COMPETITIVE_CALLen",
+      "title": "LLM-BRIDGE – Venture Incubation Programme - Open Call for Incubators – 2nd Call",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47038289",
+      "deadline": "2026-11-28T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
