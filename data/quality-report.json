@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-28T19:33:34.396823+00:00",
+  "generated_at": "2026-11-28T20:14:34.497953+00:00",
   "feeds_checked": 18,
-  "records_checked": 2201,
+  "records_checked": 2219,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1988,
+  "unverified_status": 2006,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 208,
-    "official_listing_candidate": 1908,
+    "official_listing_candidate": 1926,
     "unverified": 80,
     "other": 5
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 208,
-    "needs_verification": 1991,
+    "needs_verification": 2009,
     "expired_or_closed": 2
   },
   "verification_dimensions": {
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 502,
+      "records": 520,
       "procurement_candidates": 0,
-      "unverified": 502,
+      "unverified": 520,
       "api_window_candidates": 0,
-      "official_listing_candidates": 502,
+      "official_listing_candidates": 520,
       "historical_archive_records": 0
     },
     {
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 502,
+      "records_count": 520,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -383,12 +383,12 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 249
+      "records": 248
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 253
+      "records": 272
     },
     {
       "source_file": "hu-nkfih-discovery.json",
