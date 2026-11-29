@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T20:10:59.498808+00:00",
+  "generated_at": "2026-11-29T02:25:50.764503+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 180,
+  "discovered_datasets_count": 183,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -61,14 +61,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "[F1] ÜZLETI KERESÉS",
-      "url": "https://data.gov.gr/dataset/st1-anazhthsh-epixeirhsewn",
-      "query": "business funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "A 2023–2024-ES KEPEA-PROGRAMOK",
       "url": "https://data.gov.gr/dataset/programmata-kepea-2023-2024",
       "query": "public support programmes",
@@ -112,14 +104,6 @@
       "title": "A GÖRÖGORSZÁGI TEIS TELJESÍTMÉNYI ISKOLÁK ELOSZTÁSA (2011–2012)",
       "url": "https://data.gov.gr/dataset/katanomh-8esewn-ypotrofiwn-epidoshs-sta-tei-ths-elladas-2011-12",
       "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "A KÖRFORGALMI MEZŐGAZDASÁGI GYÓGYSZERKEZETI KERESKEDELMI TÁROLÁS TÁBLÁZATA",
-      "url": "https://data.gov.gr/dataset/http-www-pnai-gov-gr",
-      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -229,8 +213,8 @@
       "verification_status": "unverified"
     },
     {
-      "title": "BPI ALAPÍTÓ JOG - ORGANOGRAM - MÓDOSÍTÁSOK - FELELŐSSÉG",
-      "url": "https://data.gov.gr/dataset/idrytikos-nomos-mfi-organogramma-tropopoihseis-armodiothtesn",
+      "title": "Best Agri-cultural trails in Languedoc-Roussillon (2014)",
+      "url": "https://atom.geo-ide.e2.rie.gouv.fr/atomArchive/GetResource?id=94a1f8e8-64ce-4981-b2af-9314befda26b&dataType=dataset",
       "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -247,14 +231,6 @@
     {
       "title": "Business premises restructuring fund",
       "url": "https://www.data.gouv.fr/datasets/fonds-de-restructuration-des-locaux-dactivite",
-      "query": "business funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "business R&D; sources of funding for own R&D activities; Every two years in 2007",
-      "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FtgForskFinansSUM",
       "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -325,6 +301,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Comparison of cities - Business 2022",
+      "url": "https://open-data.dortmund.de/explore/dataset/stadtevergleich-gewerbe-2022/",
+      "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Conservatories – CD92 Grants",
       "url": "https://data.seineouest.fr/explore/dataset/conservatoires-subventions-du-conseil-departemental-des-hauts-de-seine/",
       "query": "government grants",
@@ -349,17 +333,17 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Cost of advertising media (€) of companies",
-      "url": "https://www.ine.pt/xurl/indx/0006846",
+      "title": "Curriculum Swimming Support Programme",
+      "url": "http://www.cm-lisboa.pt/viver/educacao/dentro-da-escola/projetos-promovidos-pelo-municipio",
       "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
     },
     {
-      "title": "Curriculum Swimming Support Programme",
-      "url": "http://www.cm-lisboa.pt/viver/educacao/dentro-da-escola/projetos-promovidos-pelo-municipio",
-      "query": "public support programmes",
+      "title": "Data from the Handicapped Traveller Assistance service at the station",
+      "url": "https://ressources.data.sncf.com/explore/dataset/assistance-psh-pmr/",
+      "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -375,6 +359,14 @@
     {
       "title": "Degree programmes",
       "url": "https://dati.unibo.it/dataset/8cbba6bd-1686-4828-b223-6f4dab477434#",
+      "query": "public support programmes",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "EDA43 - Early Start Pre-school Programmes",
+      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/EDA43/JSON-stat/2.0/en",
       "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -645,6 +637,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "HEBEU40 - Energy efficiency installations in place in the home",
+      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HEBEU40/JSON-stat/2.0/en",
+      "query": "energy efficiency support",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "HICP - housing",
       "url": "https://ec.europa.eu/eurostat/databrowser/product/page/teicp040",
       "query": "housing assistance",
@@ -679,14 +679,6 @@
     {
       "title": "HOUSING - Evolution_number",
       "url": "https://www.data.gouv.fr/datasets/logement-evolution-nombre",
-      "query": "housing assistance",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "HOUSING - Number_pieces",
-      "url": "https://www.data.gouv.fr/datasets/logement-nombre-pieces",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -861,16 +853,16 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Inventories of subsidies - Uccle",
-      "url": "https://datastore.brussels/web/data/dataset/6700d894-7c1d-402a-a59f-ee919d8835e4",
+      "title": "Inventories of subsidies - Sint-Gilles",
+      "url": "https://datastore.brussels/web/data/dataset/3fbe4704-5359-454d-8a8e-2a01fc1fbb4a",
       "query": "subsidies",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
     },
     {
-      "title": "Inventories of subsidies - Watermael-Boitsfort",
-      "url": "https://datastore.brussels/web/data/dataset/2b433797-3d51-43c6-9d5b-de425c8aa5e2",
+      "title": "Inventories of subsidies - Uccle",
+      "url": "https://datastore.brussels/web/data/dataset/6700d894-7c1d-402a-a59f-ee919d8835e4",
       "query": "subsidies",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -904,6 +896,14 @@
       "title": "IPA04 - Structural Business Statistics",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/IPA04/JSON-stat/2.0/en",
       "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Location of the advertising medium",
+      "url": "https://data.gov.ua/dataset/ca6c22b5-facb-40c6-a244-26514ceebeae",
+      "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -1062,7 +1062,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1070,7 +1070,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1149,6 +1149,22 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Regulations on the appointment of scholarships",
+      "url": "https://data.gov.ua/dataset/7d25a6b7-1b4c-455b-855b-85c67b92058f",
+      "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Regulations on the State Agency on Energy Efficiency and Energy Saving",
+      "url": "https://data.gov.ua/dataset/50171eea-0078-4ca5-9d04-b12a2d1868f0",
+      "query": "energy efficiency support",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "RES-ASSISTANCE",
       "url": "https://www.ats-bg.it/web/guest/dipartimento-per-la-programmazione-accreditamento-acquisto-delle-prestazioni-sanitarie-e-sociosanitarie#",
       "query": "housing assistance",
@@ -1160,14 +1176,6 @@
       "title": "Retrofits for Energy Efficiency Housing Stock_FCC",
       "url": "https://data.smartdublin.ie/dataset/retrofits-for-energy-efficiency-housing-stock_fcc",
       "query": "energy efficiency support",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Sale of advertising media (€) of Companies",
-      "url": "https://www.ine.pt/xurl/indx/0006845",
-      "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -1199,6 +1207,14 @@
     {
       "title": "Scholarship students in health and social training (Feb. 2014)",
       "url": "https://data.iledefrance.fr/explore/dataset/etudiants-boursiers-des-formations-sanitaires-et-sociales-fev-2014/",
+      "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Scholarship students in health and social training (Sept. 2009)",
+      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_sept_2009/",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1264,6 +1280,14 @@
       "title": "Specialist assistance",
       "url": "https://dati.puglia.it/ckan/dataset/20fefe8a-b91e-4787-a4b1-f91655aaf519#",
       "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "State Agency on Energy Efficiency and Energy Saving of Ukraine",
+      "url": "https://data.gov.ua/dataset/a21f8cd7-8949-4e74-a29b-da4236db84ee",
+      "query": "energy efficiency support",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
