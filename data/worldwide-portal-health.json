@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-11-29T02:25:30+00:00",
+  "checked_at": "2026-11-29T08:26:37+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 39,
+    "connection_error": 41,
     "http_error": 7,
     "not_found": 2,
-    "reachable": 234,
+    "reachable": 232,
     "restricted": 31
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -42,8 +42,9 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.moet.gov.ae/en/national-programme"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -470,19 +471,19 @@
     {
       "id": "gh-leap",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://leap.mogcsp.gov.gh/"
     },
     {
       "id": "gh-leap-cash-transfer",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://leap.mogcsp.gov.gh/statement-on-implementation-of-emergency-leap/"
     },
     {
       "id": "gh-leap-cash-transfer-2026",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://leap.mogcsp.gov.gh/home/"
     },
     {
@@ -552,7 +553,7 @@
     {
       "id": "id-pip-ultra-micro-financing",
       "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "error": "URLError"
     },
     {
       "id": "id-pkh-family-hope",
@@ -672,13 +673,13 @@
     {
       "id": "ke-yedf-youth-enterprise-finance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.portal.youthfund.go.ke/"
     },
     {
       "id": "ke-youth-enterprise-development-fund",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.portal.youthfund.go.ke/"
     },
     {
@@ -725,9 +726,8 @@
     },
     {
       "id": "lk-sarp-youth-agribusiness-grant",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://web.sarp.lk/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "eu-national-funds-lt",
@@ -867,9 +867,8 @@
     },
     {
       "id": "ng-ngcares-livelihood-food-security-grants",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://ngcares.gov.ng/"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "ng-nsipa-social-investment-programmes",
@@ -880,7 +879,7 @@
     {
       "id": "ng-smedan-adep-agribusiness-support",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://smedan.gov.ng/our-programs/adep/"
     },
     {
@@ -1613,7 +1612,7 @@
     {
       "id": "pl-social-assistance",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/gov/skorzystaj-z-pomocy-spolecznej"
     },
     {
@@ -1702,9 +1701,8 @@
     },
     {
       "id": "se-energy-agency",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.energimyndigheten.se/"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "fi-grants-search",

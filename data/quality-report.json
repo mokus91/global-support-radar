@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-29T07:53:42.501625+00:00",
+  "generated_at": "2026-11-29T08:31:52.632907+00:00",
   "feeds_checked": 18,
-  "records_checked": 2193,
-  "expired_deadlines": 2,
+  "records_checked": 2227,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1980,
+  "unverified_status": 2014,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 208,
-    "official_listing_candidate": 1903,
-    "unverified": 77,
+    "official_listing_candidate": 1934,
+    "unverified": 80,
     "other": 5
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 208,
-    "needs_verification": 1983,
-    "expired_or_closed": 2
+    "needs_verification": 2018,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 497,
+      "records": 529,
       "procurement_candidates": 0,
-      "unverified": 497,
+      "unverified": 529,
       "api_window_candidates": 0,
-      "official_listing_candidates": 497,
+      "official_listing_candidates": 529,
       "historical_archive_records": 0
     },
     {
@@ -110,20 +110,20 @@
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 53,
+      "records": 56,
       "procurement_candidates": 0,
-      "unverified": 53,
+      "unverified": 56,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1373,
+      "records": 1372,
       "procurement_candidates": 0,
-      "unverified": 1373,
+      "unverified": 1372,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1373,
+      "official_listing_candidates": 1372,
       "historical_archive_records": 0
     },
     {
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 497,
+      "records_count": 529,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 53,
+      "records_count": 56,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1373,
+      "records_count": 1372,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -378,17 +378,17 @@
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 53
+      "records": 56
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 249
+      "records": 260
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 248
+      "records": 269
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -413,7 +413,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 779
+      "records": 778
     }
   ],
   "review_queue_count": 50,
@@ -1425,7 +1425,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 39,
+  "diagnostic_missing_urls": 41,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
