@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T08:26:51.226178+00:00",
+  "generated_at": "2026-11-29T14:21:05.006315+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 180,
+  "discovered_datasets_count": 183,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -61,6 +61,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "[F1] ÜZLETI KERESÉS",
+      "url": "https://data.gov.gr/dataset/st1-anazhthsh-epixeirhsewn",
+      "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "A 2023–2024-ES KEPEA-PROGRAMOK",
       "url": "https://data.gov.gr/dataset/programmata-kepea-2023-2024",
       "query": "public support programmes",
@@ -104,14 +112,6 @@
       "title": "A GÖRÖGORSZÁGI TEIS TELJESÍTMÉNYI ISKOLÁK ELOSZTÁSA (2011–2012)",
       "url": "https://data.gov.gr/dataset/katanomh-8esewn-ypotrofiwn-epidoshs-sta-tei-ths-elladas-2011-12",
       "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "A KÖRFORGALMI MEZŐGAZDASÁGI GYÓGYSZERKEZETI KERESKEDELMI TÁROLÁS TÁBLÁZATA",
-      "url": "https://data.gov.gr/dataset/http-www-pnai-gov-gr",
-      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -317,14 +317,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Comparison of cities - Business 2022",
-      "url": "https://open-data.dortmund.de/explore/dataset/stadtevergleich-gewerbe-2022/",
-      "query": "business funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Conservatories – CD92 Grants",
       "url": "https://data.seineouest.fr/explore/dataset/conservatoires-subventions-du-conseil-departemental-des-hauts-de-seine/",
       "query": "government grants",
@@ -344,6 +336,14 @@
       "title": "Contribution rates Autoferrotranvieri Fund I",
       "url": "https://opendata.inps.it/opendata/dataset/aliquote-contributive-fondo-autoferrotranvieri-i#",
       "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Cost of advertising media (€) of companies",
+      "url": "https://www.ine.pt/xurl/indx/0006846",
+      "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -632,6 +632,14 @@
       "title": "Guide to Scholarships-Awards-Grants of Public Benefit Properties",
       "url": "https://www1.gsis.gr/gspp/dhpe/faces/adf.task-flow?adf.tfDoc=%2FWEB-INF%2Fodhgos-task-flow.xml&adf.tfId=odhgos-task-flow",
       "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "HEBEU40 - Energy efficiency installations in place in the home",
+      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HEBEU40/JSON-stat/2.0/en",
+      "query": "energy efficiency support",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -1053,9 +1061,9 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
-      "query": "housing assistance",
+      "title": "Political funding",
+      "url": "https://politikfinanzierung.efk.admin.ch/",
+      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -1063,6 +1071,14 @@
     {
       "title": "Population covered by housing assistance — Gironde",
       "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
+      "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Population covered by housing assistance — Gironde",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1168,6 +1184,14 @@
       "title": "Retrofits for Energy Efficiency Housing Stock_FCC",
       "url": "https://data.smartdublin.ie/dataset/retrofits-for-energy-efficiency-housing-stock_fcc",
       "query": "energy efficiency support",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Sale of advertising media (€) of Companies",
+      "url": "https://www.ine.pt/xurl/indx/0006845",
+      "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"

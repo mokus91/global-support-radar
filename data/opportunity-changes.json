@@ -1,568 +1,371 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T08:31:52+00:00",
-  "events_count": 77,
+  "generated_at": "2026-11-29T14:24:22+00:00",
+  "events_count": 48,
   "events": [
     {
       "type": "new",
       "feed": "eu-open-calls-discovery.json",
-      "key": "id:52891293topicsen",
-      "title": "Call for proposals for coordination and support actions for potential future European Defence Projects of Common Interest (EDPCIs) under the Programme",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52303942topicsen",
-      "title": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52664320topicsen",
-      "title": "Transformative change towards a nature-positive economy and society",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53046693topicsen",
-      "title": "Jean Monnet Policy Debate",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53046721topicsen",
-      "title": "Jean Monnet Policy Debate",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53046749topicsen",
-      "title": "Jean Monnet Policy Debate",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53046777topicsen",
-      "title": "Jean Monnet Policy Debate",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53046805topicsen",
-      "title": "Jean Monnet Policy Debate",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53099729topicsen",
-      "title": "Jean Monnet Actions for other fields of Education and Training: Teacher Training",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53194793topicsen",
-      "title": "Jean Monnet Actions in the field of Higher Education Teaching and Research",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53194821topicsen",
-      "title": "Jean Monnet Actions in the field of Higher Education Teaching and Research",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53194849topicsen",
-      "title": "Jean Monnet Actions in the field of Higher Education Teaching and Research",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:51188642topicsen",
-      "title": "2nd call for proposals for common procurement actions under the Programme",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:51188658topicsen",
-      "title": "2nd call for proposals for common procurement actions under the Programme",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:51188707topicsen",
-      "title": "2nd call for proposals for industrial reinforcement actions under the Ukraine Support Instrument",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50139932topicsen",
-      "title": "Cluster 1 - Health (Single stage - 2027/1)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50139985topicsen",
-      "title": "Cluster 1 - Health (Single stage - 2027/1)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50140031topicsen",
-      "title": "Cluster 1 - Health (Single stage - 2027/1)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50140083topicsen",
-      "title": "Cluster 1 - Health (Single stage - 2027/1)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50140135topicsen",
-      "title": "Cluster 1 - Health (Single stage - 2027/1)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50140224topicsen",
-      "title": "Cluster 1 - Health (Single stage - 2027/1)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50140426topicsen",
-      "title": "Cluster 1 - Health (Two stage - 2027)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50140474topicsen",
-      "title": "Cluster 1 - Health (Two stage - 2027)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52569577topicsen",
-      "title": "EU4H SANTE Open Calls WP2026 first wave",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52569586topicsen",
-      "title": "EU4H SANTE Open Calls WP2026 first wave",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52569595topicsen",
-      "title": "EU4H SANTE Open Calls WP2026 first wave",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52569604topicsen",
-      "title": "EU4H SANTE Open Calls WP2026 first wave",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52569613topicsen",
-      "title": "EU4H SANTE Open Calls WP2026 first wave",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52569622topicsen",
-      "title": "EU4H SANTE Open Calls WP2026 first wave",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53097108topicsen",
-      "title": "EU4H SANTE Open Calls WP2026 first wave",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53097117topicsen",
-      "title": "EU4H SANTE Open Calls WP2026 first wave",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53097126topicsen",
-      "title": "EU4H SANTE Open Calls WP2026 first wave",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53097135topicsen",
-      "title": "EU4H SANTE Open Calls WP2026 first wave",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53097144topicsen",
-      "title": "EU4H SANTE Open Calls WP2026 first wave",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:51186858topicsen",
-      "title": "Volunteering Teams in High Priority Areas (VTHPA) - 2027",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53135295topicsen",
-      "title": "Partnerships for Cooperation - Cooperation Partnerships in the field of education and training submitted by European NGOs",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50138274topicsen",
-      "title": "Call 01 - two stage (2027)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50138880topicsen",
-      "title": "Supporting the implementation of the Soil Deal for Europe Mission",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53367420topicsen",
-      "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53367439topicsen",
-      "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:51179606topicsen",
-      "title": "Volunteering in support of humanitarian aid operations",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50140817topicsen",
-      "title": "Culture, Creativity and Inclusive Society - 2027 - Two-stage",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50138654topicsen",
-      "title": "Call 03 - single stage (2027)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50138713topicsen",
-      "title": "Call 03 - single stage (2027)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50138782topicsen",
-      "title": "Call 03 - single stage (2027)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53498831topicsen",
-      "title": "Capacity building in the field of Vocational Education and Training (VET)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53498857topicsen",
-      "title": "Capacity building in the field of Vocational Education and Training (VET)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53498882topicsen",
-      "title": "Capacity building in the field of Vocational Education and Training (VET)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53498908topicsen",
-      "title": "Capacity building in the field of Vocational Education and Training (VET)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53498933topicsen",
-      "title": "Capacity building in the field of Vocational Education and Training (VET)",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50138063topicsen",
-      "title": "R&I in Support of the Clean Industrial Deal",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50140616topicsen",
-      "title": "Supporting the implementation of the Cancer Mission",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52891484topicsen",
-      "title": "Quality Label Humanitarian Aid Strand",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53519178topicsen",
-      "title": "Erasmus+ Virtual Exchanges",
-      "detected_at": "2026-11-29T08:31:52+00:00"
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52303908topicsen",
-      "title": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52303917topicsen",
-      "title": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "eu-open-calls-discovery.json",
       "key": "id:52303950topicsen",
       "title": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:52303958topicsen",
       "title": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:52664238topicsen",
       "title": "Transformative change towards a nature-positive economy and society",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52664269topicsen",
-      "title": "Transformative change towards a nature-positive economy and society",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:52664453topicsen",
       "title": "Transformative change towards a nature-positive economy and society",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:52664569topicsen",
       "title": "Transformative change towards a nature-positive economy and society",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:52304288topicsen",
       "title": "NEWS - Media Literacy",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:52664946topicsen",
       "title": "Bridging actions 2027",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:52664966topicsen",
       "title": "Bridging actions 2027",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:50140252topicsen",
       "title": "Cluster 1 - Health (Single stage - 2027/1)",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:50140523topicsen",
       "title": "Cluster 1 - Health (Two stage - 2027)",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:52762960topicsen",
       "title": "European Universities",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:52664675topicsen",
       "title": "Bridging actions 2027",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:52664744topicsen",
       "title": "Bridging actions 2027",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:52664775topicsen",
       "title": "Bridging actions 2027",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:50140712topicsen",
       "title": "Supporting the implementation of the Cancer Mission",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:50139318topicsen",
       "title": "Supporting the implementation of the Restore our Ocean and Waters Mission",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:50139433topicsen",
       "title": "Supporting the implementation of the Restore our Ocean and Waters Mission",
-      "detected_at": "2026-11-29T08:31:52+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-11-29T14:24:22+00:00"
     },
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:50139607topicsen",
       "title": "Supporting the implementation of the Climate-Neutral and Smart Cities Mission",
-      "detected_at": "2026-11-29T08:31:52+00:00",
+      "detected_at": "2026-11-29T14:24:22+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:50139644topicsen",
+      "title": "Supporting the implementation of the Climate-Neutral and Smart Cities Mission",
+      "detected_at": "2026-11-29T14:24:22+00:00"
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:50217944topicsen",
+      "title": "Beautiful, inclusive and sustainable neighbourhoods for communities",
+      "detected_at": "2026-11-29T14:24:22+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
       "feed": "eu-open-calls-discovery.json",
-      "key": "id:50139644topicsen",
-      "title": "Supporting the implementation of the Climate-Neutral and Smart Cities Mission",
-      "detected_at": "2026-11-29T08:31:52+00:00",
+      "key": "id:50218038topicsen",
+      "title": "Beautiful, inclusive and sustainable neighbourhoods for communities",
+      "detected_at": "2026-11-29T14:24:22+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364275",
-      "title": "DOJ FY 2026 Invited to Apply &ndash; Model Cities Initiative (MCI)",
-      "detected_at": "2026-11-29T08:31:52+00:00",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:14881competitive_callen",
+      "title": "The NCC-IS Cybersecurity Grant (FSTP)",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:17239competitive_callen",
+      "title": "Seedbed Venture Catalyst Call for Startups",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:52805487topicsen",
+      "title": "Interconnected Innovation Ecosystems (2027.2)",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:17237competitive_callen",
+      "title": "Open Call for Implementing Participants of the Empowering Women in Agrifood (EWA) Programme 2027-2028",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:17243competitive_callen",
+      "title": "Open Call 4 - Short Term and Long Term Funding to support ICT standardisation",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:16621competitive_callen",
+      "title": "Skills4Deca –  RTU 1st Scholarship Call",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:17241competitive_callen",
+      "title": "D-STORM FSTP Call 1 - Loitering Munitions & UCAS: Use Cases, Scenarios and CONOPS",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:17061competitive_callen",
+      "title": "DIGISOC Scholarship Programme - Call for Application - Academic Year 2026/2027 - Issued by the Palacky University in Olomouc (UPOL)",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:52664185topicsen",
+      "title": "Transformative change towards a nature-positive economy and society",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:15741competitive_callen",
+      "title": "O-CEI 2nd OPEN CALL FOR UPTAKE PROJECTS",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:187670prospectsen",
+      "title": "Cross-border Programme North Macedonia - Albania under the Instrument of Pre-accession Assistance (IPA III) allocations for 2024",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:17238competitive_callen",
+      "title": "Proof of Concept & Technology Validation Call",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:17281competitive_callen",
+      "title": "First Open Call",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:51104692topicsen",
+      "title": "NEWS - Media Freedom Rapid Response Mechanism",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:187607prospectsen",
+      "title": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:16941competitive_callen",
+      "title": "INTEGRATION OF INNOVATIVE OCEAN SOLUTIONS INTO EDITO",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:17002competitive_callen",
+      "title": "Understand, Model and Stop AMR Transmission",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:187959prospectsen",
+      "title": "Enhancing the institutional capacity of the Economic Security Bureau of Ukraine in combating currency counterfeiting through the implementation of the International Convention for the Suppression of Counterfeiting Currency, signed in Geneva on 20 April 1929, and EU acquis.",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:16542competitive_callen",
+      "title": "GRAIL Open Call — Genesis (1st Open Call)",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:50133030topicsen",
+      "title": "Enhancing the European R&I system",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:50133060topicsen",
+      "title": "Enhancing the European R&I system",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:50130350topicsen",
+      "title": "MOBILITY",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:50130372topicsen",
+      "title": "MOBILITY",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:50130896topicsen",
+      "title": "MOBILITY",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:52547845topicsen",
+      "title": "EIC STEP Scale Up Defence",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:50130167topicsen",
+      "title": "BATTERIES and ENERGY",
+      "detected_at": "2026-11-29T14:24:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:50130689topicsen",
+      "title": "MOBILITY",
+      "detected_at": "2026-11-29T14:24:22+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],
