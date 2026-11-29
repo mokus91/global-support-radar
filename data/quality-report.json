@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T20:14:34.497953+00:00",
+  "generated_at": "2026-11-29T01:54:51.106620+00:00",
   "feeds_checked": 18,
   "records_checked": 2219,
-  "expired_deadlines": 1,
+  "expired_deadlines": 4,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 208,
-    "needs_verification": 2009,
-    "expired_or_closed": 2
+    "needs_verification": 2007,
+    "expired_or_closed": 4
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -819,20 +819,20 @@
       ]
     },
     {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "15882COMPETITIVE_CALLen",
-      "title": "Mission ocean in Slovenian seas — Call for proposals for the provision of financial support to third parties for the implementation of small-scale projects under the RISTANC project",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46945037",
-      "deadline": "2026-11-28T23:59:00.000+0000",
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003ao2zUAA",
+      "title": "令和８年度 第３回 事業承継支援助成金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003ao2zUAA",
+      "deadline": "2026-12-15T08:00:00.000Z",
       "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
       "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
+        "likely_available",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "funding_candidate",
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1400,16 +1400,17 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16242COMPETITIVE_CALLen",
-      "title": "LLM-BRIDGE – Venture Incubation Programme - Open Call for Incubators – 2nd Call",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47038289",
-      "deadline": "2026-11-28T17:00:00.000+0000",
+      "id": "16121COMPETITIVE_CALLen",
+      "title": "European Joint Master’s Programme in Digital Society, Social Innovation and Global Citizenship (DIGISOC)\nDIGISOC Scholarship Programme Academic Year 2026/2027 UPOL Call for Application",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064",
+      "deadline": "2026-12-14T23:59:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
