@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:41:30.304489+00:00",
+  "generated_at": "2026-11-30T20:17:03.228901+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
   "discovered_datasets_count": 185,
@@ -117,15 +117,15 @@
       "verification_status": "unverified"
     },
     {
-      "title": "A KÖRFORGALMI MEZŐGAZDASÁGI GYÓGYSZERKEZETI KERESKEDELMI TÁROLÁS TÁBLÁZATA",
-      "url": "https://data.gov.gr/dataset/http-www-pnai-gov-gr",
+      "title": "A MEZŐGAZDASÁGI GYÓGYSZERÉSZETI ÁRUOSZTÁLYOK NYILVÁNTARTÁSBA VÉTELE FTIÓTIÁBAN",
+      "url": "https://data.gov.gr/dataset/eggrafh-sto-mhtrwo-katasthmatwn-gewrgikwn-farmakwn-pe-f8iwtidas",
       "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
     },
     {
-      "title": "Advertising medium line Vienna",
+      "title": "Advertising medium Punkt Wien",
       "url": "https://www.data.gv.at/infos/geowebservices-potenzial-besser-nutzen/",
       "query": "public support programmes",
       "source_id": "eu-data",
@@ -143,14 +143,6 @@
     {
       "title": "AGRICULTURAL PR",
       "url": "http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-ea56a9e6-f60f-4a84-bbd4-01b2f39ca536",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "AKVAKULTÚRA-EGYSÉGEK – N. AEGEAN MEZŐGAZDASÁGI ÜGYEKÉRT FELELŐS IGAZGATÓSÁG – RÉSZLETEK 2026",
-      "url": "https://data.gov.gr/dataset/monades-ydatokalliergeion-dieythynsi-agrotikon-ypotheseon-v-aigaioy-stoicheia-2026",
       "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -216,6 +208,22 @@
       "title": "Beneficiaries of housing assistance — Sailly-Lez-Lannoy",
       "url": "https://www.data.gouv.fr/datasets/beneficiaires-dune-aide-au-logement-sailly-lez-lannoy",
       "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Best Agri-cultural trails in Languedoc-Roussillon (2014)",
+      "url": "https://atom.geo-ide.e2.rie.gouv.fr/atomArchive/GetResource?id=94a1f8e8-64ce-4981-b2af-9314befda26b&dataType=dataset",
+      "query": "agricultural funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "BPI ALAPÍTÓ JOG - ORGANOGRAM - MÓDOSÍTÁSOK - FELELŐSSÉG",
+      "url": "https://data.gov.gr/dataset/idrytikos-nomos-mfi-organogramma-tropopoihseis-armodiothtesn",
+      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -629,6 +637,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "HATÁROZAT A NEMZETI/EGYÜTT FINANSZÍROZOTT KÖRNYEZETEKRE VONATKOZÓ PROJEKTEK FINANSZÍROZÁSÁNAK FELOSZTÁSÁRÓL",
+      "url": "https://data.gov.gr/dataset/apofash-katanomhs-xrhmatodothshs-se-erga-e8nikoy-skeloys-sygxrhmatodotoymenoy-skeloys",
+      "query": "agricultural funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "HICP - housing",
       "url": "https://ec.europa.eu/eurostat/databrowser/product/page/teicp040",
       "query": "housing assistance",
@@ -773,14 +789,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "INSPIRE - Farm (Agricultural Holding)",
-      "url": "https://data.civis.bz.it/dataset/inspire-azienda-agricola-agricultural-holding#",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Inventories of subsidies - Actiris",
       "url": "https://datastore.brussels/web/data/dataset/3a9a6fc0-375d-4bca-aa64-3e226520f557",
       "query": "subsidies",
@@ -799,14 +807,6 @@
     {
       "title": "Inventories of subsidies - Auderghem",
       "url": "https://datastore.brussels/web/data/dataset/b669a55b-c07b-4b1e-b551-5d76e09d0515",
-      "query": "subsidies",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Inventories of subsidies - Brussels Environment",
-      "url": "https://datastore.brussels/web/data/dataset/73138534-dc38-40f9-b1d7-2bb7d8f0697a",
       "query": "subsidies",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1021,6 +1021,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "MIRRI_Subsidies 2022_HUSKROUA ENI_Schemes",
+      "url": "https://data.gov.sk/dataset/mirri-dotacie-2022-huskroua-eni-schemy",
+      "query": "subsidies",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Municipality of Barlassina - Subsidies, grants, subsidies, updated economic benefits",
       "url": "https://www.opendata.maggioli.cloud/dataset/comune-di-barlassina---sovvenzioni--contributi--sussidi--vantaggi-economici--aggiornati#",
       "query": "subsidies",
@@ -1086,7 +1094,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1094,7 +1102,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1215,14 +1223,6 @@
     {
       "title": "Scholarship Rules",
       "url": "https://dados.gov.pt/datasets/regulamento-de-atribuicao-de-bolsas-de-estudo",
-      "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Scholarship students in health and social training (Feb. 2009)",
-      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_fev_2009/",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",

@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-30T19:44:45.807580+00:00",
+  "generated_at": "2026-11-30T20:22:05.655314+00:00",
   "feeds_checked": 18,
-  "records_checked": 2213,
+  "records_checked": 2203,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2006,
+  "unverified_status": 2004,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 201,
-    "official_listing_candidate": 1923,
-    "unverified": 83,
-    "other": 6
+    "api_window_candidate": 188,
+    "official_listing_candidate": 1925,
+    "unverified": 79,
+    "other": 11
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 187,
-    "needs_verification": 2009,
-    "expired_or_closed": 17
+    "likely_available": 188,
+    "needs_verification": 2012,
+    "expired_or_closed": 3
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 201,
+      "records": 188,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 201,
+      "api_window_candidates": 188,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 6,
+      "records": 11,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 517,
+      "records": 518,
       "procurement_candidates": 0,
-      "unverified": 517,
+      "unverified": 518,
       "api_window_candidates": 0,
-      "official_listing_candidates": 517,
+      "official_listing_candidates": 518,
       "historical_archive_records": 0
     },
     {
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 6,
+      "records": 5,
       "procurement_candidates": 0,
-      "unverified": 6,
+      "unverified": 5,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 59,
+      "records": 56,
       "procurement_candidates": 0,
-      "unverified": 59,
+      "unverified": 56,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1373,
+      "records": 1374,
       "procurement_candidates": 0,
-      "unverified": 1373,
+      "unverified": 1374,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1373,
+      "official_listing_candidates": 1374,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 201,
+      "records_count": 188,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 6,
+      "records_count": 11,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 517,
+      "records_count": 518,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -257,17 +257,17 @@
     {
       "name": "EU — CAP Network",
       "file": "eu-cap-network-discovery.json",
-      "status": "checked",
+      "status": "temporarily-unavailable",
       "records_count": 4,
-      "http_status": null,
+      "http_status": 504,
       "freshness": "fresh",
-      "note": ""
+      "note": "Upstream fetch failed after 3 attempts (HTTPError); previous records retained and not represented as newly refreshed."
     },
     {
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 6,
+      "records_count": 5,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 59,
+      "records_count": 56,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1373,
+      "records_count": 1374,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -373,22 +373,22 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 6
+      "records": 5
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 59
+      "records": 56
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 248
+      "records": 256
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 269
+      "records": 262
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -398,22 +398,22 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 201
+      "records": 188
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 6
+      "records": 11
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 594
+      "records": 591
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 779
+      "records": 783
     }
   ],
   "review_queue_count": 50,
@@ -464,6 +464,26 @@
       "title": "GX地域共創補助金2026",
       "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003dVevUAE",
       "deadline": "2026-12-14T03:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDXkTMAX",
+      "title": "令和８年度展示会出展助成事業",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXkTMAX",
+      "deadline": "2026-12-14T07:00:00.000Z",
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
@@ -584,6 +604,106 @@
       "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】",
       "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003tCA5UAM",
       "deadline": "2026-12-15T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDYBxMAP",
+      "title": "INPIT事業再編計画支援事業補助金（令和８年度）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYBxMAP",
+      "deadline": "2026-12-18T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDdicMAD",
+      "title": "【徳島県】令和８年度_中小企業等海外展開支援事業費補助金（海外出願支援事業）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDdicMAD",
+      "deadline": "2026-12-18T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003wLYbUAM",
+      "title": "令和８年度　宿泊事業者向け省力化推進事業補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003wLYbUAM",
+      "deadline": "2026-12-18T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000004BTqnUAG",
+      "title": "令和８年度在宅医療現場における防犯機器等導入支援事業",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004BTqnUAG",
+      "deadline": "2026-12-19T00:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDa1bMAD",
+      "title": "令和８年度 脱炭素成長型経済構造移行推進対策費補助金 （業務用建築物の脱炭素改修加速化事業）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDa1bMAD",
+      "deadline": "2026-12-24T14:59:00.000Z",
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
@@ -779,6 +899,26 @@
       ]
     },
     {
+      "source_file": "spain-discovery.json",
+      "id": "945628",
+      "title": "Convocatoria de una beca de colaboración para Gestión de Redes Sociales, Difusión y Digitalización. Facultad de Relaciones Laborales y Recursos Humanos de la Universidad de Castilla-La Mancha (Albacete). Curso académico 2026/2027",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945628",
+      "deadline": "2026-12-03",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "15482COMPETITIVE_CALLen",
       "title": "NetZeroCities ECT2: Enabling City Transformation 2",
@@ -920,29 +1060,9 @@
     },
     {
       "source_file": "spain-discovery.json",
-      "id": "945320",
-      "title": "Convocatoria 11 becas-colaboración para la formación en técnicas de planificación, aplicación y análisis de encuestas en máster universitario y apoyo a Centros, Facultad Medicina Albacete, Escuela Ingeniería Minera e Industrial Almadén. 2º ",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945320",
-      "deadline": "2026-12-11",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "945334",
-      "title": "Convocatoria de 3 becas de colaboración en la Unidad Técnica de Acreditación, Seguimiento y Evaluación de la Universidad de Castilla-La Mancha Curso 2026-2027.",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945334",
+      "id": "945626",
+      "title": "BASES REGULADORAS CONVOCATORIA III CONCURSO ESCOLAR DE DECORACIÓN NAVIDEÑA.",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945626",
       "deadline": "2026-12-11",
       "deadline_state": "upcoming",
       "source_status": "official-api-window-current",
@@ -1140,9 +1260,9 @@
     },
     {
       "source_file": "spain-discovery.json",
-      "id": "945183",
-      "title": "Convocatoria Plan Provincial Extraordinario de Inversiones Municipales Financieramente Sostenibles en la provincia de Córdoba a ejecutar en los ejercicios 2026-2027",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945183",
+      "id": "945617",
+      "title": "Ayudas para Tratamientos Psicopedagógicos 2027",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945617",
       "deadline": "2026-12-15",
       "deadline_state": "upcoming",
       "source_status": "official-api-window-current",
@@ -1179,190 +1299,80 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYsRMAX",
-      "title": "森・川・海ごみ削減実践活動支援事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYsRMAX",
-      "deadline": "2026-11-30T14:45:00.000Z",
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "13903COMPETITIVE_CALLen",
+      "title": "WoodStock Grants to support climate-smart wood construction solutions",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45656490",
+      "deadline": "2026-12-15T17:00:00.000+0000",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "unclassified",
+      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDXvUMAX",
-      "title": "令和８年度東京都医療ＤＸ人材育成支援事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXvUMAX",
-      "deadline": "2026-11-30T14:59:00.000Z",
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17239COMPETITIVE_CALLen",
+      "title": "Seedbed Venture Catalyst Call for Startups",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719",
+      "deadline": "2026-12-16T12:00:00.000+0000",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "unclassified",
+      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDY36MAH",
-      "title": "令和８年度課題解決型製品・サービス等の販路拡大助成",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDY36MAH",
-      "deadline": "2026-11-30T14:59:00.000Z",
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "187897PROSPECTSEN",
+      "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
+      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187897",
+      "deadline": "2026-12-18T11:00:25.000+0000",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "unclassified",
+      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYUmMAP",
-      "title": "令和８年度多様な体験型観光推進事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYUmMAP",
-      "deadline": "2026-11-30T14:59:00.000Z",
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16821COMPETITIVE_CALLen",
+      "title": "European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48256791",
+      "deadline": "2026-12-21T17:00:00.000+0000",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDa1gMAD",
-      "title": "令和８年度二酸化炭素排出抑制対策事業費等補助金（運輸部門等の脱炭素化に向けた先進的システム社会実装促進事業のうち、農業機械の電動化促進事業）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDa1gMAD",
-      "deadline": "2026-11-30T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDdueMAD",
-      "title": "【岩手】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDdueMAD",
-      "deadline": "2026-11-30T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDe6YMAT",
-      "title": "【熊本】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDe6YMAT",
-      "deadline": "2026-11-30T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDe6cMAD",
-      "title": "【沖縄】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDe6cMAD",
-      "deadline": "2026-11-30T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDeYeMAL",
-      "title": "観光関連事業者のDX・経営力強化支援事業補助金（令和８年度第２回募集）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDeYeMAL",
-      "deadline": "2026-11-30T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003ot1BUAQ",
-      "title": "東京都商店街防災力向上緊急支援事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003ot1BUAQ",
-      "deadline": "2026-11-30T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
+      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1413,7 +1423,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 39,
+  "diagnostic_missing_urls": 40,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

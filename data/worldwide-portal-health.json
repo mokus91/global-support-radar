@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-11-30T14:41:18+00:00",
+  "checked_at": "2026-11-30T20:16:51+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 39,
-    "http_error": 7,
+    "connection_error": 40,
+    "http_error": 10,
     "not_found": 2,
-    "reachable": 235,
+    "reachable": 231,
     "restricted": 30
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -42,8 +42,9 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.moet.gov.ae/en/national-programme"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -272,7 +273,7 @@
       "id": "de-eu-funds-single-portal",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
+      "final_url": "https://validate.perfdrive.com/?ssa=84088c5a-d92d-47fc-891f-ff4f24ee4451&ssb=30705210133&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=88d54396-dxzy-4419-9349-a7e775487520&ssk=botmanager_support@radware.com&ssm=80359883736142961103287176678403&ssn=4c6728f4e02baba3edf6a47f4c3c36ef02e87c3ccf09-82f2-4837-aea75c&sso=9bd4a2aa-1fc821bbda94239950dc3714c49e2ee79d3cf4ca603158ad&ssp=56117263091796028914179603788223963&ssq=19911026971618344870669716365259973885131&ssr=NTIuMTY1LjI1MS4xNjQ=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZWJkZTAzZWYtNDM1MS00NGUwLTllMDctMGM4NTk0MzgxYThmMS0xNzk2MDY5NzE2MDU5MC0wMTA5MzFmMmY1NTMwYzlmMDAyMTAiLCJfX3V6bWYiOiI3ZjkwMDA3YzNjY2YwOS04MmYyLTQ4MzctYTJhYS0xZmM4MjFiYmRhOTQxLTE3OTYwNjk3MTYwNTkwLTAwMjBmMzMzYWRiMmU4MTNjNDQxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
     },
     {
       "id": "eu-national-funds-de",
@@ -511,14 +512,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr/"
     },
     {
       "id": "hk-bud-fund",
@@ -726,9 +727,8 @@
     },
     {
       "id": "lk-sarp-youth-agribusiness-grant",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://web.sarp.lk/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "eu-national-funds-lt",
@@ -803,7 +803,7 @@
     {
       "id": "national-mx-social-2",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.programasparaelbienestar.gob.mx/"
     },
     {
@@ -1153,14 +1153,14 @@
     },
     {
       "id": "eu-national-funds-se",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "http_error",
+      "http_status": 307,
       "final_url": "https://eufonder.se/"
     },
     {
       "id": "se-eu-funds-single-portal",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "http_error",
+      "http_status": 307,
       "final_url": "https://eufonder.se/"
     },
     {
@@ -1266,8 +1266,8 @@
     },
     {
       "id": "to-tupulaki-community-grants",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "http_error",
+      "http_status": 520,
       "final_url": "https://tonga.highcommission.gov.au/nkfa/DirectAidProgram.html"
     },
     {
@@ -1458,8 +1458,9 @@
     },
     {
       "id": "bw-lemang-dijo-crop-input-grant-2026",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.ndb.bw/lemang-dijo/"
     },
     {
       "id": "na-sme-fund-prosme-upcoming-calls-2026",
@@ -1469,15 +1470,13 @@
     },
     {
       "id": "na-ssc-development-fund-bursary-internship-2026",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://df.ssc.org.na/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "na-ssc-csr-community-project-fund-2026",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://csr.ssc.org.na/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "de-federal-funding-database",
@@ -1607,7 +1606,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {

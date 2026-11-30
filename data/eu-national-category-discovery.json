@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T14:43:26Z",
+  "generated_at": "2026-11-30T20:19:30Z",
   "source_id": "eu-national-funding-portals",
   "source_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en",
   "scope": "Category-related links discovered on 27 official EU national shared-management funding portals. Results are unverified leads, not confirmed open calls.",
   "portals_total": 27,
-  "portals_checked": 18,
-  "records_count": 59,
+  "portals_checked": 17,
+  "records_count": 56,
   "records": [
     {
       "id": "eu-cz-housing-1",
@@ -680,60 +680,18 @@
       "description": "Business-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
-      "id": "eu-se-employment-1",
-      "country_code": "SE",
-      "country_en": "Sweden",
-      "country_hu": "Svédország",
-      "category": "employment",
-      "title": "Samarbete mellan länder",
-      "official_url": "https://eufonder.se/eufonder/hittaeufinansiering/omraden/samarbetemellanlander.6417.html",
-      "portal_url": "https://eufonder.se/",
-      "publisher": "Official national EU funding portal",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Employment-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
-    },
-    {
-      "id": "eu-se-transport-1",
-      "country_code": "SE",
-      "country_en": "Sweden",
-      "country_hu": "Svédország",
-      "category": "transport",
-      "title": "Transport och resande",
-      "official_url": "https://eufonder.se/eufonder/hittaeufinansiering/omraden/transportresande.6425.html",
-      "portal_url": "https://eufonder.se/",
-      "publisher": "Official national EU funding portal",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Transport-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
-    },
-    {
-      "id": "eu-se-business-1",
-      "country_code": "SE",
-      "country_en": "Sweden",
-      "country_hu": "Svédország",
+      "id": "eu-sk-business-1",
+      "country_code": "SK",
+      "country_en": "Slovakia",
+      "country_hu": "Szlovákia",
       "category": "business",
-      "title": "S:t Olavsleden stärker turismen och samarbetet över gränsen",
-      "official_url": "https://eufonder.se/eufonder/finansieradeprojekt/projekt/projekt/stolavsledenstarkerturismenochsamarbetetovergransen.12816.html",
-      "portal_url": "https://eufonder.se/",
+      "title": "https://eurofondy.gov.sk/nove-muzeum-na-domasi-modernejsie-divadlo-aj-bezpecnejsie-chodniky-do-regionov-smeruje-viac-ako-1028-miliona-eur/",
+      "official_url": "https://eurofondy.gov.sk/nove-muzeum-na-domasi-modernejsie-divadlo-aj-bezpecnejsie-chodniky-do-regionov-smeruje-viac-ako-1028-miliona-eur/",
+      "portal_url": "https://www.eurofondy.gov.sk/",
       "publisher": "Official national EU funding portal",
       "verification_status": "unverified",
       "status": "unverified-directory-lead",
       "description": "Business-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
-    },
-    {
-      "id": "eu-se-employment-2",
-      "country_code": "SE",
-      "country_en": "Sweden",
-      "country_hu": "Svédország",
-      "category": "employment",
-      "title": "S:t Olavsleden stärker turismen och samarbetet över gränsen",
-      "official_url": "https://eufonder.se/eufonder/finansieradeprojekt/projekt/projekt/stolavsledenstarkerturismenochsamarbetetovergransen.12816.html",
-      "portal_url": "https://eufonder.se/",
-      "publisher": "Official national EU funding portal",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Employment-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
       "id": "eu-sk-energy-1",
@@ -750,7 +708,7 @@
       "description": "Energy-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
-      "id": "eu-sk-business-1",
+      "id": "eu-sk-business-2",
       "country_code": "SK",
       "country_en": "Slovakia",
       "country_hu": "Szlovákia",
@@ -764,7 +722,7 @@
       "description": "Business-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
-      "id": "eu-sk-business-2",
+      "id": "eu-sk-business-3",
       "country_code": "SK",
       "country_en": "Slovakia",
       "country_hu": "Szlovákia",
@@ -778,7 +736,7 @@
       "description": "Business-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
-      "id": "eu-sk-business-3",
+      "id": "eu-sk-business-4",
       "country_code": "SK",
       "country_en": "Slovakia",
       "country_hu": "Szlovákia",
@@ -792,7 +750,7 @@
       "description": "Business-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
-      "id": "eu-sk-business-4",
+      "id": "eu-sk-business-5",
       "country_code": "SK",
       "country_en": "Slovakia",
       "country_hu": "Szlovákia",
@@ -806,7 +764,7 @@
       "description": "Business-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
-      "id": "eu-sk-business-5",
+      "id": "eu-sk-business-6",
       "country_code": "SK",
       "country_en": "Slovakia",
       "country_hu": "Szlovákia",
@@ -870,6 +828,10 @@
     {
       "country_code": "RO",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "country_code": "SE",
+      "error": "HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nTemporary Redirect"
     }
   ]
 }
