@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-11-29T20:12:19+00:00",
+  "checked_at": "2026-11-30T02:32:39+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 39,
+    "connection_error": 34,
     "http_error": 7,
     "not_found": 2,
-    "reachable": 235,
+    "reachable": 240,
     "restricted": 30
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -42,8 +42,9 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.moet.gov.ae/en/national-programme"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -132,23 +133,27 @@
     },
     {
       "id": "br-bolsa-familia-2026",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/pt-br/servicos/receber-o-bolsa-familia"
     },
     {
       "id": "br-cadastro-unico-programmes",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/cadastro-unico"
     },
     {
       "id": "br-fomento-rural",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/acesso-a-alimentos-e-a-agua/programa-fomento-rural"
     },
     {
       "id": "br-social-programmes",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas"
     },
     {
       "id": "bw-poverty-eradication-enterprise-support",
@@ -193,8 +198,8 @@
     },
     {
       "id": "cl-fondos-gob",
-      "status": "restricted",
-      "http_status": 403,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://fondos.gob.cl/"
     },
     {
@@ -247,13 +252,13 @@
     {
       "id": "cy-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 202,
       "final_url": "https://eufunds.com.cy/"
     },
     {
       "id": "eu-national-funds-cy",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 202,
       "final_url": "https://eufunds.com.cy/"
     },
     {
@@ -278,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=2d56d8b6-cc5d-4c0f-97a5-12777bbbb0c7&ssb=10524282203&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=f6c231dc-dxzy-4375-a7c5-0618037d2b92&ssk=botmanager_support@radware.com&ssm=82881584710028706100873257221921&ssn=6407fef8fa149c3e2af1b43905983d9d050370af9a25-a76f-4342-81e6e7&sso=0d29c832-65197005412ad8d8f5fc68e7b399f6ce6323e24a5882afb7&ssp=63451967171795969070179599367364715&ssq=83608758303607112669583036963724239110062&ssr=MjAuNDYuMjM4Ljcz&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwNzBhZjlhMjUtYTc2Zi00MzQyLTg4MzItNjUxOTcwMDU0MTJhMS0xNzk1OTgzMDM2ODYyMC0wMDI4NTkyYzFhNTAxYzE3YWNmMTAiLCJ1em14IjoiN2ZjMDAwYmMxMzI3MjYtYmU1NC00NzkyLTkwYzgtNzgyYzBjY2I2YWJmMS0xNzk1OTgzMDM2ODYyMC0wMGYxZmI5YzczNTZjNTViNDcxMTAifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=8945d66c-ac03-401a-b58a-a39c33b2204e&ssb=37685201952&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=aea4ead3-dxzy-4635-9316-8830299a989f&ssk=botmanager_support@radware.com&ssm=34283064688944915103802520518974&ssn=1af8c8adca09abc55a6fe9f2ac2944dde0b90252a5b0-fb37-40c3-9d7ac0&sso=fb0cb329-f69a0bde31af980e6a39d4e3c8b26d0d8648ae20e701ec72&ssp=94984391231796055387179606883407548&ssq=16965490585190572301105851752214459160812&ssr=My40Mi4xNTcuMjU=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOWQyNjBlMGUtNDhiNi00MDVkLThmNjgtYjBhMmRiODc0Y2ExMS0xNzk2MDA1ODUxMzgzMC0wMTA5ZWFlNDAxNGQ4ZGZjZjc1MTAiLCJfX3V6bWYiOiI3ZjkwMDAwMjUyYTViMC1mYjM3LTQwYzMtOTMyOS1mNjlhMGJkZTMxYWYxLTE3OTYwMDU4NTEzODMwLTAwMmM3OWEwYmNiODVhOTMxNWQxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -369,9 +374,9 @@
     },
     {
       "id": "eu-national-single-portals",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
+      "status": "restricted",
+      "http_status": 429,
+      "final_url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
       "id": "eu-step-funding",
@@ -470,19 +475,19 @@
     {
       "id": "gh-leap",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://leap.mogcsp.gov.gh/"
     },
     {
       "id": "gh-leap-cash-transfer",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://leap.mogcsp.gov.gh/statement-on-implementation-of-emergency-leap/"
     },
     {
       "id": "gh-leap-cash-transfer-2026",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://leap.mogcsp.gov.gh/home/"
     },
     {
@@ -511,19 +516,19 @@
     },
     {
       "id": "eu-national-funds-gr",
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr"
+    },
+    {
+      "id": "gr-eu-funds-single-portal",
       "status": "connection_error",
       "error": "RemoteDisconnected"
     },
     {
-      "id": "gr-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr/"
-    },
-    {
       "id": "hk-bud-fund",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.bud.hkpc.org/"
     },
     {
@@ -672,13 +677,13 @@
     {
       "id": "ke-yedf-youth-enterprise-finance",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.portal.youthfund.go.ke/"
     },
     {
       "id": "ke-youth-enterprise-development-fund",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.portal.youthfund.go.ke/"
     },
     {
@@ -756,13 +761,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -1553,7 +1558,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {

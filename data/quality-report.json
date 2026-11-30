@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-30T02:03:36.589120+00:00",
+  "generated_at": "2026-11-30T02:36:43.884912+00:00",
   "feeds_checked": 18,
-  "records_checked": 2186,
+  "records_checked": 2234,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1973,
+  "unverified_status": 2019,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 208,
-    "official_listing_candidate": 1892,
-    "unverified": 81,
-    "other": 5
+    "api_window_candidate": 209,
+    "official_listing_candidate": 1942,
+    "unverified": 77,
+    "other": 6
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 208,
-    "needs_verification": 1977,
+    "likely_available": 209,
+    "needs_verification": 2024,
     "expired_or_closed": 1
   },
   "verification_dimensions": {
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 208,
+      "records": 209,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 208,
+      "api_window_candidates": 209,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 5,
+      "records": 6,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 487,
+      "records": 537,
       "procurement_candidates": 0,
-      "unverified": 487,
+      "unverified": 537,
       "api_window_candidates": 0,
-      "official_listing_candidates": 487,
+      "official_listing_candidates": 537,
       "historical_archive_records": 0
     },
     {
@@ -110,9 +110,9 @@
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 57,
+      "records": 53,
       "procurement_candidates": 0,
-      "unverified": 57,
+      "unverified": 53,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 208,
+      "records_count": 209,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 5,
+      "records_count": 6,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 487,
+      "records_count": 537,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 57,
+      "records_count": 53,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "temporarily-unavailable",
+      "status": "checked",
       "records_count": 9,
       "http_status": null,
       "freshness": "fresh",
-      "note": "<urlopen error timed out>"
+      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
     },
     {
       "name": "Worldwide — portal reachability",
@@ -378,17 +378,17 @@
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 57
+      "records": 53
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 240
+      "records": 256
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 247
+      "records": 281
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -398,12 +398,12 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 208
+      "records": 209
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 5
+      "records": 6
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -804,26 +804,6 @@
       "title": "経営力強化に向けた創意工夫チャレンジ促進事業助成金（賃上げ重点コース）【令和8年度第3回】",
       "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003rcVFUAY",
       "deadline": "2026-12-14T07:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003ao2zUAA",
-      "title": "令和８年度 第３回 事業承継支援助成金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003ao2zUAA",
-      "deadline": "2026-12-15T08:00:00.000Z",
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
@@ -1417,6 +1397,26 @@
       "missing_details": [
         "eligibility"
       ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "945183",
+      "title": "Convocatoria Plan Provincial Extraordinario de Inversiones Municipales Financieramente Sostenibles en la provincia de Córdoba a ejecutar en los ejercicios 2026-2027",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945183",
+      "deadline": "2026-12-15",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
     }
   ],
   "non_opportunity_records": 5,
@@ -1425,7 +1425,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 39,
+  "diagnostic_missing_urls": 34,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

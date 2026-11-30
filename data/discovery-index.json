@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T20:12:35.339479+00:00",
+  "generated_at": "2026-11-30T02:32:51.923645+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 183,
+  "discovered_datasets_count": 184,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -61,6 +61,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "[F1] ÜZLETI KERESÉS",
+      "url": "https://data.gov.gr/dataset/st1-anazhthsh-epixeirhsewn",
+      "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "A 2023–2024-ES KEPEA-PROGRAMOK",
       "url": "https://data.gov.gr/dataset/programmata-kepea-2023-2024",
       "query": "public support programmes",
@@ -109,15 +117,15 @@
       "verification_status": "unverified"
     },
     {
-      "title": "A KÖRFORGALMI MEZŐGAZDASÁGI GYÓGYSZERKEZETI KERESKEDELMI TÁROLÁS TÁBLÁZATA",
-      "url": "https://data.gov.gr/dataset/http-www-pnai-gov-gr",
+      "title": "A MEZŐGAZDASÁGI GYÓGYSZERÉSZETI ÁRUOSZTÁLYOK NYILVÁNTARTÁSBA VÉTELE FTIÓTIÁBAN",
+      "url": "https://data.gov.gr/dataset/eggrafh-sto-mhtrwo-katasthmatwn-gewrgikwn-farmakwn-pe-f8iwtidas",
       "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
     },
     {
-      "title": "Advertising medium Punkt Wien",
+      "title": "Advertising medium line Vienna",
       "url": "https://www.data.gv.at/infos/geowebservices-potenzial-besser-nutzen/",
       "query": "public support programmes",
       "source_id": "eu-data",
@@ -135,6 +143,14 @@
     {
       "title": "AGRICULTURAL PR",
       "url": "http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-ea56a9e6-f60f-4a84-bbd4-01b2f39ca536",
+      "query": "agricultural funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "AKVAKULTÚRA-EGYSÉGEK – N. AEGEAN MEZŐGAZDASÁGI ÜGYEKÉRT FELELŐS IGAZGATÓSÁG – RÉSZLETEK 2026",
+      "url": "https://data.gov.gr/dataset/monades-ydatokalliergeion-dieythynsi-agrotikon-ypotheseon-v-aigaioy-stoicheia-2026",
       "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -213,14 +229,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "BPI ALAPÍTÓ JOG - ORGANOGRAM - MÓDOSÍTÁSOK - FELELŐSSÉG",
-      "url": "https://data.gov.gr/dataset/idrytikos-nomos-mfi-organogramma-tropopoihseis-armodiothtesn",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Business Park Street",
       "url": "https://dadosabertos.cm-agueda.pt/dataset/rua-do-parque-empresarial",
       "query": "business funding",
@@ -231,14 +239,6 @@
     {
       "title": "Business premises restructuring fund",
       "url": "https://www.data.gouv.fr/datasets/fonds-de-restructuration-des-locaux-dactivite",
-      "query": "business funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "business R&D; sources of funding for own R&D activities; Every two years in 2007",
-      "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FtgForskFinansSUM",
       "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -309,14 +309,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Comparison of cities - Business 2022",
-      "url": "https://open-data.dortmund.de/explore/dataset/stadtevergleich-gewerbe-2022/",
-      "query": "business funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Conservatories – CD92 Grants",
       "url": "https://data.seineouest.fr/explore/dataset/conservatoires-subventions-du-conseil-departemental-des-hauts-de-seine/",
       "query": "government grants",
@@ -336,6 +328,14 @@
       "title": "Contribution rates Autoferrotranvieri Fund I",
       "url": "https://opendata.inps.it/opendata/dataset/aliquote-contributive-fondo-autoferrotranvieri-i#",
       "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Cost of advertising media (€) of companies",
+      "url": "https://www.ine.pt/xurl/indx/0006846",
+      "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -629,9 +629,9 @@
       "verification_status": "unverified"
     },
     {
-      "title": "HEBEU40 - Energy efficiency installations in place in the home",
-      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HEBEU40/JSON-stat/2.0/en",
-      "query": "energy efficiency support",
+      "title": "HATÁROZAT A NEMZETI/EGYÜTT FINANSZÍROZOTT KÖRNYEZETEKRE VONATKOZÓ PROJEKTEK FINANSZÍROZÁSÁNAK FELOSZTÁSÁRÓL",
+      "url": "https://data.gov.gr/dataset/apofash-katanomhs-xrhmatodothshs-se-erga-e8nikoy-skeloys-sygxrhmatodotoymenoy-skeloys",
+      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -677,6 +677,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Housing Affordable Housing Scheme 2009_FCC",
+      "url": "https://data.smartdublin.ie/dataset/housing-affordable-housing-scheme-2009_fcc",
+      "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Housing Solidarity Fund (FSL): assistance with access to housing in Loire-Atlantique",
       "url": "https://data.loire-atlantique.fr/explore/dataset/224400028_nb-fonds-solidarite-logement-acces-logement-loire-atlantique/",
       "query": "housing assistance",
@@ -711,6 +719,22 @@
     {
       "title": "HOUSING_Car",
       "url": "https://www.data.gouv.fr/datasets/logement-voiture",
+      "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Housing_Former Social Housing Sold in 2009_FCC",
+      "url": "https://data.smartdublin.ie/dataset/housing_former-social-housing-sold-in-2009_fcc",
+      "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Housing_Social Housing 2009_2016_FCC",
+      "url": "https://data.smartdublin.ie/dataset/housing_social-housing-2009_2016_fcc",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1013,14 +1037,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Number of end-of-quarter beneficiaries of housing assistance by type",
-      "url": "https://www.data.gouv.fr/datasets/nombre-de-beneficiaires-de-fin-de-trimestre-d-une-aide-au-logement-selon-le-type-cors",
-      "query": "housing assistance",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Number of scholarship students on scholarship API by COG",
       "url": "https://www.data.gouv.fr/datasets/nombre-detudiants-boursiers-sur-api-boursier-par-cog",
       "query": "scholarships",
@@ -1070,7 +1086,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1078,7 +1094,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1189,16 +1205,16 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Scholarship Rules",
-      "url": "https://dados.gov.pt/datasets/regulamento-de-atribuicao-de-bolsas-de-estudo",
-      "query": "scholarships",
+      "title": "Sale of advertising media (€) of Companies",
+      "url": "https://www.ine.pt/xurl/indx/0006845",
+      "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
     },
     {
-      "title": "Scholarship students in health and social training (Feb. 2009)",
-      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_fev_2009/",
+      "title": "Scholarship Rules",
+      "url": "https://dados.gov.pt/datasets/regulamento-de-atribuicao-de-bolsas-de-estudo",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1439,14 +1455,6 @@
     {
       "title": "VCA02 - Agricultural Output in Europe",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/VCA02/JSON-stat/2.0/en",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "VCA03 - Exports of Irish Agricultural Products",
-      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/VCA03/JSON-stat/2.0/en",
       "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",

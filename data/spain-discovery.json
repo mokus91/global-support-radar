@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T20:13:18.409965+00:00",
+  "generated_at": "2026-11-30T02:33:41.601113+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 5,
+  "records_count": 6,
   "query_errors": [],
   "records": [
     {
@@ -180,6 +180,42 @@
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945194",
       "application_url": "https://sede.dipucr.es/",
       "legal_bases_url": "https://dipucr.transparencialocal.gob.es/es_ES/buscar/contenido/articulo/articulo-30519-aprobacion-definitiva-de-modificacion-del-reglamento-regulador-del-plan-de-asistencia-economica-y-cooperacion-municipal",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "945183",
+      "country_code": "ES",
+      "title_original": "Convocatoria Plan Provincial Extraordinario de Inversiones Municipales Financieramente Sostenibles en la provincia de Córdoba a ejecutar en los ejercicios 2026-2027",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE CÓRDOBA · DIPUTACIÓN PROVINCIAL DE CÓRDOBA",
+      "regions": [
+        "ES613 - Córdoba"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Infraestructuras",
+      "start_date": "2026-11-30",
+      "deadline": "2026-12-15",
+      "indefinite_open": false,
+      "total_call_budget": 5000000,
+      "total_call_budget_original": 5000000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "all"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945183",
+      "application_url": "https://sede.dipucordoba.es/diputacion/tramites",
+      "legal_bases_url": "https://sede.dipucordoba.es/diputacion",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
