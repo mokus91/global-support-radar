@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-11-30T02:32:39+00:00",
+  "checked_at": "2026-11-30T09:01:38+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 34,
+    "connection_error": 41,
     "http_error": 7,
     "not_found": 2,
-    "reachable": 240,
+    "reachable": 233,
     "restricted": 30
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -42,9 +42,8 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.moet.gov.ae/en/national-programme"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -252,13 +251,13 @@
     {
       "id": "cy-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 202,
+      "http_status": 200,
       "final_url": "https://eufunds.com.cy/"
     },
     {
       "id": "eu-national-funds-cy",
       "status": "reachable",
-      "http_status": 202,
+      "http_status": 200,
       "final_url": "https://eufunds.com.cy/"
     },
     {
@@ -283,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=8945d66c-ac03-401a-b58a-a39c33b2204e&ssb=37685201952&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=aea4ead3-dxzy-4635-9316-8830299a989f&ssk=botmanager_support@radware.com&ssm=34283064688944915103802520518974&ssn=1af8c8adca09abc55a6fe9f2ac2944dde0b90252a5b0-fb37-40c3-9d7ac0&sso=fb0cb329-f69a0bde31af980e6a39d4e3c8b26d0d8648ae20e701ec72&ssp=94984391231796055387179606883407548&ssq=16965490585190572301105851752214459160812&ssr=My40Mi4xNTcuMjU=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOWQyNjBlMGUtNDhiNi00MDVkLThmNjgtYjBhMmRiODc0Y2ExMS0xNzk2MDA1ODUxMzgzMC0wMTA5ZWFlNDAxNGQ4ZGZjZjc1MTAiLCJfX3V6bWYiOiI3ZjkwMDAwMjUyYTViMC1mYjM3LTQwYzMtOTMyOS1mNjlhMGJkZTMxYWYxLTE3OTYwMDU4NTEzODMwLTAwMmM3OWEwYmNiODVhOTMxNWQxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
+      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -474,27 +473,23 @@
     },
     {
       "id": "gh-leap",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://leap.mogcsp.gov.gh/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "gh-leap-cash-transfer",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://leap.mogcsp.gov.gh/statement-on-implementation-of-emergency-leap/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "gh-leap-cash-transfer-2026",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://leap.mogcsp.gov.gh/home/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "gh-sif-gwyesco-women-youth-2026",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://apply.sifinghana.gov.gh/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "global-eeas-grants",
@@ -677,13 +672,13 @@
     {
       "id": "ke-yedf-youth-enterprise-finance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.portal.youthfund.go.ke/"
     },
     {
       "id": "ke-youth-enterprise-development-fund",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.portal.youthfund.go.ke/"
     },
     {
@@ -761,13 +756,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -1539,9 +1534,8 @@
     },
     {
       "id": "it-inps-benefits",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://www.inps.it/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "it-family-department",
@@ -1551,9 +1545,8 @@
     },
     {
       "id": "it-cliclavoro",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://cliclavoro.gov.it/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "it-agriculture-masaf",
@@ -1612,7 +1605,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {

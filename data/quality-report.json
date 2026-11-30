@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-30T08:19:28.773632+00:00",
+  "generated_at": "2026-11-30T09:06:05.452007+00:00",
   "feeds_checked": 18,
-  "records_checked": 2234,
+  "records_checked": 2197,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2019,
+  "unverified_status": 1990,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 209,
-    "official_listing_candidate": 1942,
-    "unverified": 77,
+    "api_window_candidate": 201,
+    "official_listing_candidate": 1906,
+    "unverified": 84,
     "other": 6
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 204,
-    "needs_verification": 2024,
-    "expired_or_closed": 6
+    "likely_available": 201,
+    "needs_verification": 1995,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 209,
+      "records": 201,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 209,
+      "api_window_candidates": 201,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 537,
+      "records": 501,
       "procurement_candidates": 0,
-      "unverified": 537,
+      "unverified": 501,
       "api_window_candidates": 0,
-      "official_listing_candidates": 537,
+      "official_listing_candidates": 501,
       "historical_archive_records": 0
     },
     {
@@ -110,9 +110,9 @@
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 53,
+      "records": 60,
       "procurement_candidates": 0,
-      "unverified": 53,
+      "unverified": 60,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 209,
+      "records_count": 201,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 537,
+      "records_count": 501,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 53,
+      "records_count": 60,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -378,17 +378,17 @@
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 53
+      "records": 60
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 256
+      "records": 253
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 281
+      "records": 248
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -398,7 +398,7 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 209
+      "records": 201
     },
     {
       "source_file": "spain-discovery.json",
@@ -418,66 +418,6 @@
   ],
   "review_queue_count": 50,
   "review_queue": [
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDXyuMAH",
-      "title": "令和8年度　資源循環分野の脱炭素化促進事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXyuMAH",
-      "deadline": "2026-11-30T08:30:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYzVMAX",
-      "title": "産業車両等の脱炭素化促進事業のうち、空港における脱炭素化促進事業① 空港における再エネ活用型GPU等導入支援（二酸化炭素排出抑制対策事業費等補助金）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYzVMAX",
-      "deadline": "2026-11-30T09:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDZ04MAH",
-      "title": "産業車両等の脱炭素化促進事業のうち、港湾における脱炭素化促進事業（二酸化炭素排出抑制対策事業費等補助金）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDZ04MAH",
-      "deadline": "2026-11-30T09:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
     {
       "source_file": "jgrants-discovery.json",
       "id": "a0WJ200000CDYsRMAX",
@@ -543,6 +483,26 @@
       "id": "a0WJ200000CDYUmMAP",
       "title": "令和８年度多様な体験型観光推進事業補助金",
       "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYUmMAP",
+      "deadline": "2026-11-30T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 80,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDa1gMAD",
+      "title": "令和８年度二酸化炭素排出抑制対策事業費等補助金（運輸部門等の脱炭素化に向けた先進的システム社会実装促進事業のうち、農業機械の電動化促進事業）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDa1gMAD",
       "deadline": "2026-11-30T14:59:00.000Z",
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
@@ -724,6 +684,106 @@
       "title": "経営力強化に向けた創意工夫チャレンジ促進事業助成金（賃上げ重点コース）【令和8年度第3回】",
       "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003rcVFUAY",
       "deadline": "2026-12-14T07:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003ao2zUAA",
+      "title": "令和８年度 第３回 事業承継支援助成金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003ao2zUAA",
+      "deadline": "2026-12-15T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003iibVUAQ",
+      "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和８年熊本地震）＞２次公募【商工会議所地区】",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003iibVUAQ",
+      "deadline": "2026-12-15T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003kEuHUAU",
+      "title": "小規模事業者持続化補助金＜創業型＞ 第４回受付締切",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003kEuHUAU",
+      "deadline": "2026-12-15T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003lu8IUAQ",
+      "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003lu8IUAQ",
+      "deadline": "2026-12-15T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003tCA5UAM",
+      "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003tCA5UAM",
+      "deadline": "2026-12-15T08:00:00.000Z",
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
@@ -1339,76 +1399,20 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDa1gMAD",
-      "title": "令和８年度二酸化炭素排出抑制対策事業費等補助金（運輸部門等の脱炭素化に向けた先進的システム社会実装促進事業のうち、農業機械の電動化促進事業）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDa1gMAD",
-      "deadline": "2026-11-30T03:00:00.000Z",
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16381COMPETITIVE_CALLen",
+      "title": "VIC FSTP – UNINT Advanced Training Programme Scholarships 2026-2027",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
+      "deadline": "2026-12-15T13:00:00.000+0000",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003ohEXUAY",
-      "title": "【第３回】中東情勢による原材料価格高騰に伴う経営基盤安定化緊急対策事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003ohEXUAY",
-      "deadline": "2026-11-30T07:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYfxMAH",
-      "title": "古賀市中小企業等向け太陽光発電設備導入補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYfxMAH",
-      "deadline": "2026-11-30T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ0000046qPpUAI",
-      "title": "【島根県】令和8年度_中小企業等海外展開支援事業費補助金（海外出願支援事業）（第７回公募）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ0000046qPpUAI",
-      "deadline": "2026-11-30T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
+      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1421,7 +1425,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 34,
+  "diagnostic_missing_urls": 41,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
