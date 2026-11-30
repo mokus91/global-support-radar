@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-30T13:59:43.936636+00:00",
+  "generated_at": "2026-11-30T14:45:06.014658+00:00",
   "feeds_checked": 18,
-  "records_checked": 2197,
+  "records_checked": 2213,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1990,
+  "unverified_status": 2006,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 201,
-    "official_listing_candidate": 1906,
-    "unverified": 84,
+    "official_listing_candidate": 1923,
+    "unverified": 83,
     "other": 6
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 201,
-    "needs_verification": 1995,
-    "expired_or_closed": 1
+    "likely_available": 199,
+    "needs_verification": 2011,
+    "expired_or_closed": 3
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 501,
+      "records": 517,
       "procurement_candidates": 0,
-      "unverified": 501,
+      "unverified": 517,
       "api_window_candidates": 0,
-      "official_listing_candidates": 501,
+      "official_listing_candidates": 517,
       "historical_archive_records": 0
     },
     {
@@ -110,20 +110,20 @@
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 60,
+      "records": 59,
       "procurement_candidates": 0,
-      "unverified": 60,
+      "unverified": 59,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1372,
+      "records": 1373,
       "procurement_candidates": 0,
-      "unverified": 1372,
+      "unverified": 1373,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1372,
+      "official_listing_candidates": 1373,
       "historical_archive_records": 0
     },
     {
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 501,
+      "records_count": 517,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 60,
+      "records_count": 59,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1372,
+      "records_count": 1373,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -378,17 +378,17 @@
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 60
+      "records": 59
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 253
+      "records": 248
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 248
+      "records": 269
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -413,31 +413,11 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 778
+      "records": 779
     }
   ],
   "review_queue_count": 50,
   "review_queue": [
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYsRMAX",
-      "title": "森・川・海ごみ削減実践活動支援事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYsRMAX",
-      "deadline": "2026-11-30T14:45:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
     {
       "source_file": "jgrants-discovery.json",
       "id": "a0WJ200000CDXvUMAX",
@@ -1080,26 +1060,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "187975PROSPECTSEN",
-      "title": "ROOTS Zambia - Rights, oversight and transparency for Zambia's sustainable development",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187975",
-      "deadline": "2026-12-08T17:00:41.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "16181COMPETITIVE_CALLen",
       "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Incoming, Cycle 1 – Academic Year 2026/2027",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
@@ -1224,6 +1184,26 @@
       "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
       "deadline": "2026-12-11T02:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "187975PROSPECTSEN",
+      "title": "ROOTS Zambia - Rights, oversight and transparency for Zambia's sustainable development",
+      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187975",
+      "deadline": "2026-12-11T07:00:43.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
@@ -1417,6 +1397,25 @@
       "missing_details": [
         "eligibility"
       ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDYsRMAX",
+      "title": "森・川・海ごみ削減実践活動支援事業補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYsRMAX",
+      "deadline": "2026-11-30T14:45:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
     }
   ],
   "non_opportunity_records": 5,
@@ -1425,7 +1424,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 41,
+  "diagnostic_missing_urls": 39,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
