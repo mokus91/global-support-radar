@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T20:17:03.228901+00:00",
+  "generated_at": "2026-12-01T03:25:46.307553+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 185,
+  "discovered_datasets_count": 188,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -117,6 +117,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "A KÖRFORGALMI MEZŐGAZDASÁGI GYÓGYSZERKEZETI KERESKEDELMI TÁROLÁS TÁBLÁZATA",
+      "url": "https://data.gov.gr/dataset/http-www-pnai-gov-gr",
+      "query": "agricultural funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "A MEZŐGAZDASÁGI GYÓGYSZERÉSZETI ÁRUOSZTÁLYOK NYILVÁNTARTÁSBA VÉTELE FTIÓTIÁBAN",
       "url": "https://data.gov.gr/dataset/eggrafh-sto-mhtrwo-katasthmatwn-gewrgikwn-farmakwn-pe-f8iwtidas",
       "query": "agricultural funding",
@@ -143,6 +151,14 @@
     {
       "title": "AGRICULTURAL PR",
       "url": "http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-ea56a9e6-f60f-4a84-bbd4-01b2f39ca536",
+      "query": "agricultural funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "AKVAKULTÚRA-EGYSÉGEK – N. AEGEAN MEZŐGAZDASÁGI ÜGYEKÉRT FELELŐS IGAZGATÓSÁG – RÉSZLETEK 2026",
+      "url": "https://data.gov.gr/dataset/monades-ydatokalliergeion-dieythynsi-agrotikon-ypotheseon-v-aigaioy-stoicheia-2026",
       "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -223,7 +239,7 @@
     {
       "title": "BPI ALAPÍTÓ JOG - ORGANOGRAM - MÓDOSÍTÁSOK - FELELŐSSÉG",
       "url": "https://data.gov.gr/dataset/idrytikos-nomos-mfi-organogramma-tropopoihseis-armodiothtesn",
-      "query": "business funding",
+      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -637,14 +653,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "HATÁROZAT A NEMZETI/EGYÜTT FINANSZÍROZOTT KÖRNYEZETEKRE VONATKOZÓ PROJEKTEK FINANSZÍROZÁSÁNAK FELOSZTÁSÁRÓL",
-      "url": "https://data.gov.gr/dataset/apofash-katanomhs-xrhmatodothshs-se-erga-e8nikoy-skeloys-sygxrhmatodotoymenoy-skeloys",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "HICP - housing",
       "url": "https://ec.europa.eu/eurostat/databrowser/product/page/teicp040",
       "query": "housing assistance",
@@ -807,6 +815,14 @@
     {
       "title": "Inventories of subsidies - Auderghem",
       "url": "https://datastore.brussels/web/data/dataset/b669a55b-c07b-4b1e-b551-5d76e09d0515",
+      "query": "subsidies",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Inventories of subsidies - Brussels Environment",
+      "url": "https://datastore.brussels/web/data/dataset/73138534-dc38-40f9-b1d7-2bb7d8f0697a",
       "query": "subsidies",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1021,14 +1037,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "MIRRI_Subsidies 2022_HUSKROUA ENI_Schemes",
-      "url": "https://data.gov.sk/dataset/mirri-dotacie-2022-huskroua-eni-schemy",
-      "query": "subsidies",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Municipality of Barlassina - Subsidies, grants, subsidies, updated economic benefits",
       "url": "https://www.opendata.maggioli.cloud/dataset/comune-di-barlassina---sovvenzioni--contributi--sussidi--vantaggi-economici--aggiornati#",
       "query": "subsidies",
@@ -1094,7 +1102,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1102,7 +1110,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1229,6 +1237,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Scholarship students in health and social training (Feb. 2009)",
+      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_fev_2009/",
+      "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Scholarship students in health and social training (Feb. 2012)",
       "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_fev_2012/",
       "query": "scholarships",
@@ -1239,6 +1255,22 @@
     {
       "title": "Scholarship students in health and social training (Feb. 2014)",
       "url": "https://data.iledefrance.fr/explore/dataset/etudiants-boursiers-des-formations-sanitaires-et-sociales-fev-2014/",
+      "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Scholarship students in health and social training (Sept. 2008)",
+      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_sept_2008/",
+      "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Scholarship students in health and social training (Sept. 2009)",
+      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_sept_2009/",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1343,14 +1375,6 @@
     {
       "title": "Subsidies (applications) - Department of State Support and Technical Assistance for EU Programmes at 30. 11. 2023",
       "url": "https://data.gov.sk/dataset/dotacie-ziadosti-odbor-statnych-podpor-a-technickej-pomoci-programov-eu-k-30-11-2023",
-      "query": "public support programmes",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Subsidies (calls) - Department of State Support and Technical Assistance for EU Programmes as of 16. 12. 2022",
-      "url": "https://data.gov.sk/dataset/dotacie-vyzvy-odbor-statnych-podpor-a-technickej-pomoci-programov-eu",
       "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",

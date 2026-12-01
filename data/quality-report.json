@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-01T02:47:51.564009+00:00",
+  "generated_at": "2026-12-01T03:29:25.302596+00:00",
   "feeds_checked": 18,
-  "records_checked": 2203,
-  "expired_deadlines": 19,
+  "records_checked": 2167,
+  "expired_deadlines": 16,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2004,
+  "unverified_status": 1963,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 188,
-    "official_listing_candidate": 1925,
-    "unverified": 79,
-    "other": 11
+    "api_window_candidate": 190,
+    "official_listing_candidate": 1879,
+    "unverified": 84,
+    "other": 14
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 188,
-    "needs_verification": 1976,
-    "expired_or_closed": 39
+    "likely_available": 190,
+    "needs_verification": 1940,
+    "expired_or_closed": 37
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 188,
+      "records": 190,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 188,
+      "api_window_candidates": 190,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 11,
+      "records": 14,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 518,
+      "records": 471,
       "procurement_candidates": 0,
-      "unverified": 518,
+      "unverified": 471,
       "api_window_candidates": 0,
-      "official_listing_candidates": 518,
+      "official_listing_candidates": 471,
       "historical_archive_records": 0
     },
     {
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 5,
+      "records": 6,
       "procurement_candidates": 0,
-      "unverified": 5,
+      "unverified": 6,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 56,
+      "records": 60,
       "procurement_candidates": 0,
-      "unverified": 56,
+      "unverified": 60,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1374,
+      "records": 1375,
       "procurement_candidates": 0,
-      "unverified": 1374,
+      "unverified": 1375,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1374,
+      "official_listing_candidates": 1375,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 188,
+      "records_count": 190,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 11,
+      "records_count": 14,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 518,
+      "records_count": 471,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -257,17 +257,17 @@
     {
       "name": "EU — CAP Network",
       "file": "eu-cap-network-discovery.json",
-      "status": "temporarily-unavailable",
+      "status": "checked",
       "records_count": 4,
-      "http_status": 504,
+      "http_status": null,
       "freshness": "fresh",
-      "note": "Upstream fetch failed after 3 attempts (HTTPError); previous records retained and not represented as newly refreshed."
+      "note": ""
     },
     {
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 5,
+      "records_count": 6,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 56,
+      "records_count": 60,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1374,
+      "records_count": 1375,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -373,22 +373,22 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 5
+      "records": 6
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 56
+      "records": 60
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 256
+      "records": 233
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 262
+      "records": 238
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -398,12 +398,12 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 188
+      "records": 190
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 11
+      "records": 14
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -413,7 +413,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 783
+      "records": 784
     }
   ],
   "review_queue_count": 50,
@@ -779,6 +779,26 @@
       ]
     },
     {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDddWMAT",
+      "title": "【山形県】令和8年度山形県再生可能エネルギー(小水力発電)事業可能性調査事業費補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDddWMAT",
+      "deadline": "2026-12-25T08:15:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "14881COMPETITIVE_CALLen",
       "title": "The NCC-IS Cybersecurity Grant (FSTP)",
@@ -1120,46 +1140,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "187975PROSPECTSEN",
-      "title": "ROOTS Zambia - Rights, oversight and transparency for Zambia's sustainable development",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187975",
-      "deadline": "2026-12-11T07:00:43.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "187757PROSPECTSEN",
-      "title": "Support to Civil Society Organisations (CSOs) and Support to Human Rights and Democracy (HR&D)",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187757",
-      "deadline": "2026-12-11T10:00:26.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "16481COMPETITIVE_CALLen",
       "title": "SoS2LearnDBS 1st Open Call for Transition Agendas (OC-TAg1-SoS2LearnDBS-2026)",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46939903",
@@ -1273,6 +1253,26 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "945604",
+      "title": "I Edición del \"Concurso de Escaparates Navideños de Comercios de Huelva\" 2026",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945604",
+      "deadline": "2026-12-15",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1424,7 +1424,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 40,
+  "diagnostic_missing_urls": 38,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

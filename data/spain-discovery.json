@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T20:17:55.697671+00:00",
+  "generated_at": "2026-12-01T03:26:31.118153+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 11,
+  "records_count": 14,
   "query_errors": [],
   "records": [
     {
@@ -225,6 +225,42 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
+      "id": "945604",
+      "country_code": "ES",
+      "title_original": "I Edición del \"Concurso de Escaparates Navideños de Comercios de Huelva\" 2026",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · HUELVA · AYUNTAMIENTO DE HUELVA",
+      "regions": [
+        "ES615 - Huelva"
+      ],
+      "eligible_beneficiaries_original": [
+        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-12-01",
+      "deadline": "2026-12-15",
+      "indefinite_open": false,
+      "total_call_budget": 4323,
+      "total_call_budget_original": 4323,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "business"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945604",
+      "application_url": null,
+      "legal_bases_url": "https://www.huelva.es/portal/paginas/presupuestos-municipales-2026",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
       "id": "945594",
       "country_code": "ES",
       "title_original": "Convocatoria de movilidad internacional Erasmus+ KA131 para estudiantes de grado y máster en la modalidad de prácticas curriculares. Curso académico 2027/28.",
@@ -335,6 +371,43 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
+      "id": "945458",
+      "country_code": "ES",
+      "title_original": "CONVOCATORIA DE AYUDAS DIRECTAS EN FAVOR DE PERSONAS PENSIONISTAS, JUBILADAS Y DESEMPLEADAS. ANUALIDAD 2026",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · ALFÀS DEL PI, L' · AYUNTAMIENTO DE ALFÀS DEL PI, L'",
+      "regions": [
+        "ES521 - Alicante / Alacant"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": "2026-12-01",
+      "deadline": "2026-12-30",
+      "indefinite_open": false,
+      "total_call_budget": 15000,
+      "total_call_budget_original": 15000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "employment",
+        "social_support"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945458",
+      "application_url": null,
+      "legal_bases_url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009251.pdf",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
       "id": "945451",
       "country_code": "ES",
       "title_original": "CONCURSO OFICIAL DE ROMANCEROS DEL CARNAVAL DE CÁDIZ 2027",
@@ -400,6 +473,42 @@
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945384",
       "application_url": null,
       "legal_bases_url": "https://aguimes.es/deportes/",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "945373",
+      "country_code": "ES",
+      "title_original": "BASES Y CONVOCATORIA DE LA CAMPAÑA DE PROMOCIÓN COMERCIAL NAVIDAD 2027 “PASAPORTE DE LA NAVIDAD”",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · CHIVA · AYUNTAMIENTO DE CHIVA",
+      "regions": [
+        "ES52 - COMUNIDAD VALENCIANA"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-12-01",
+      "deadline": "2027-01-15",
+      "indefinite_open": false,
+      "total_call_budget": 3000,
+      "total_call_budget_original": 3000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "business"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945373",
+      "application_url": null,
+      "legal_bases_url": "https://chiva.sedelectronica.es/",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
