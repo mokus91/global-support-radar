@@ -1,11 +1,50 @@
 {
-  "generated_at": "2026-12-01T03:26:31.118153+00:00",
+  "generated_at": "2026-12-01T10:02:35.166801+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
   "records_count": 14,
   "query_errors": [],
   "records": [
+    {
+      "id": "945681",
+      "country_code": "ES",
+      "title_original": "SUBVENCIÓN ANUAL A LA CONGREGACIÓN DE LA MARE DE DÉU DELS DOLORS DE VIC",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · VIC · AYUNTAMIENTO DE VIC",
+      "regions": [
+        "ES511 - Barcelona"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-01-01",
+      "deadline": "2026-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 3000,
+      "total_call_budget_original": 3000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "healthcare",
+        "social_support",
+        "business"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945681",
+      "application_url": null,
+      "legal_bases_url": "https://bop.diba.cat/anunci/3002539/aprovacio-definitiva-de-l-ordenanca-general-de-subvencions-ajuntament-de-vic",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
     {
       "id": "945663",
       "country_code": "ES",
@@ -473,42 +512,6 @@
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945384",
       "application_url": null,
       "legal_bases_url": "https://aguimes.es/deportes/",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "945373",
-      "country_code": "ES",
-      "title_original": "BASES Y CONVOCATORIA DE LA CAMPAÑA DE PROMOCIÓN COMERCIAL NAVIDAD 2027 “PASAPORTE DE LA NAVIDAD”",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · CHIVA · AYUNTAMIENTO DE CHIVA",
-      "regions": [
-        "ES52 - COMUNIDAD VALENCIANA"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Comercio, Turismo y Pymes",
-      "start_date": "2026-12-01",
-      "deadline": "2027-01-15",
-      "indefinite_open": false,
-      "total_call_budget": 3000,
-      "total_call_budget_original": 3000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "business"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945373",
-      "application_url": null,
-      "legal_bases_url": "https://chiva.sedelectronica.es/",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

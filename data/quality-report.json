@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-01T09:11:21.446062+00:00",
+  "generated_at": "2026-12-01T10:06:43.847398+00:00",
   "feeds_checked": 18,
-  "records_checked": 2167,
-  "expired_deadlines": 16,
+  "records_checked": 2142,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1963,
+  "unverified_status": 1935,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 190,
-    "official_listing_candidate": 1879,
+    "api_window_candidate": 193,
+    "official_listing_candidate": 1851,
     "unverified": 84,
     "other": 14
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 189,
-    "needs_verification": 1940,
-    "expired_or_closed": 38
+    "likely_available": 193,
+    "needs_verification": 1928,
+    "expired_or_closed": 21
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 190,
+      "records": 193,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 190,
+      "api_window_candidates": 193,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 471,
+      "records": 458,
       "procurement_candidates": 0,
-      "unverified": 471,
+      "unverified": 458,
       "api_window_candidates": 0,
-      "official_listing_candidates": 471,
+      "official_listing_candidates": 458,
       "historical_archive_records": 0
     },
     {
@@ -119,11 +119,11 @@
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1375,
+      "records": 1360,
       "procurement_candidates": 0,
-      "unverified": 1375,
+      "unverified": 1360,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1375,
+      "official_listing_candidates": 1360,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 190,
+      "records_count": 193,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 471,
+      "records_count": 458,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1375,
+      "records_count": 1360,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "checked",
+      "status": "temporarily-unavailable",
       "records_count": 9,
       "http_status": null,
       "freshness": "fresh",
-      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
+      "note": "<urlopen error timed out>"
     },
     {
       "name": "Worldwide — portal reachability",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 233
+      "records": 220
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -398,7 +398,7 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 190
+      "records": 193
     },
     {
       "source_file": "spain-discovery.json",
@@ -413,7 +413,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 784
+      "records": 769
     }
   ],
   "review_queue_count": 50,
@@ -779,20 +779,40 @@
       ]
     },
     {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "14881COMPETITIVE_CALLen",
-      "title": "The NCC-IS Cybersecurity Grant (FSTP)",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367",
-      "deadline": "2026-12-01T17:00:00.000+0000",
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDddXMAT",
+      "title": "【山形県】令和8年度地域主導型再生可能エネルギー導入支援事業費補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDddXMAT",
+      "deadline": "2026-12-25T08:15:00.000Z",
       "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
       "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
+        "likely_available",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "funding_candidate",
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDXjxMAH",
+      "title": "【福井県】令和８年度 Ｖ２Ｈ充放電設備設置支援事業補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXjxMAH",
+      "deadline": "2026-12-25T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -884,26 +904,6 @@
       "title": "NOSTRADAMUS - Open Call #1: Funding Digital Applications for Sustainable and Efficient Agriculture",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45657640",
       "deadline": "2026-12-02T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "187639PROSPECTSEN",
-      "title": "Transatlantic Perspectives: Strengthening the Partnership with Think Tanks in the US",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187639",
-      "deadline": "2026-12-02T22:59:31.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
@@ -1120,6 +1120,46 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
+      "id": "187975PROSPECTSEN",
+      "title": "ROOTS Zambia - Rights, oversight and transparency for Zambia's sustainable development",
+      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187975",
+      "deadline": "2026-12-11T07:00:43.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "187757PROSPECTSEN",
+      "title": "Support to Civil Society Organisations (CSOs) and Support to Human Rights and Democracy (HR&D)",
+      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187757",
+      "deadline": "2026-12-11T10:00:26.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
       "id": "16481COMPETITIVE_CALLen",
       "title": "SoS2LearnDBS 1st Open Call for Transition Agendas (OC-TAg1-SoS2LearnDBS-2026)",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46939903",
@@ -1320,26 +1360,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "17239COMPETITIVE_CALLen",
-      "title": "Seedbed Venture Catalyst Call for Startups",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719",
-      "deadline": "2026-12-16T12:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "187897PROSPECTSEN",
       "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
       "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187897",
@@ -1392,25 +1412,6 @@
         "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYR2MAP",
-      "title": "令和８年度海外商標対策支援助成事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYR2MAP",
-      "deadline": "2026-12-01T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
