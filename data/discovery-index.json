@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T10:01:42.699833+00:00",
+  "generated_at": "2026-12-02T21:21:43.564405+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 185,
+  "discovered_datasets_count": 187,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -117,14 +117,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "A KÖRFORGALMI MEZŐGAZDASÁGI GYÓGYSZERKEZETI KERESKEDELMI TÁROLÁS TÁBLÁZATA",
-      "url": "https://data.gov.gr/dataset/http-www-pnai-gov-gr",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Advertising medium line Vienna",
       "url": "https://www.data.gv.at/infos/geowebservices-potenzial-besser-nutzen/",
       "query": "public support programmes",
@@ -223,14 +215,6 @@
     {
       "title": "Best Agri-cultural trails in Languedoc-Roussillon (2014)",
       "url": "https://atom.geo-ide.e2.rie.gouv.fr/atomArchive/GetResource?id=94a1f8e8-64ce-4981-b2af-9314befda26b&dataType=dataset",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "BPI ALAPÍTÓ JOG - ORGANOGRAM - MÓDOSÍTÁSOK - FELELŐSSÉG",
-      "url": "https://data.gov.gr/dataset/idrytikos-nomos-mfi-organogramma-tropopoihseis-armodiothtesn",
       "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -469,6 +453,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Energy Efficiency Label Named Authority List",
+      "url": "https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/energy-efficiency-label",
+      "query": "energy efficiency support",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Energy Efficiency Public Buildings",
       "url": "https://dati.regione.umbria.it/dataset/efficientamento_energetico_edifici_pubblici#",
       "query": "energy efficiency support",
@@ -504,14 +496,6 @@
       "title": "Families relocated under public resettlement programmes (N.º)",
       "url": "https://www.ine.pt/xurl/indx/0009015",
       "query": "public support programmes",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "FINANSZÍROZÁSI ELOSZTÁSOK",
-      "url": "https://data.gov.gr/dataset/katanomes-xrhmatodothsewn",
-      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -645,6 +629,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "HATÁROZAT A NEMZETI/EGYÜTT FINANSZÍROZOTT KÖRNYEZETEKRE VONATKOZÓ PROJEKTEK FINANSZÍROZÁSÁNAK FELOSZTÁSÁRÓL",
+      "url": "https://data.gov.gr/dataset/apofash-katanomhs-xrhmatodothshs-se-erga-e8nikoy-skeloys-sygxrhmatodotoymenoy-skeloys",
+      "query": "agricultural funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "HICP - housing",
       "url": "https://ec.europa.eu/eurostat/databrowser/product/page/teicp040",
       "query": "housing assistance",
@@ -679,6 +671,14 @@
     {
       "title": "HOUSING - Evolution_number",
       "url": "https://www.data.gouv.fr/datasets/logement-evolution-nombre",
+      "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Housing Affordable Housing Scheme 2009_FCC",
+      "url": "https://data.smartdublin.ie/dataset/housing-affordable-housing-scheme-2009_fcc",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -893,6 +893,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Inventories of subsidies - Woluwe-Saint-Pierre",
+      "url": "https://datastore.brussels/web/data/dataset/501bb958-d10f-44da-a90f-8d0451d8713e",
+      "query": "subsidies",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Inventories of subventions - Koekelberg",
       "url": "https://datastore.brussels/web/data/dataset/ddfd820a-b31d-4970-a12f-68e52b35684c",
       "query": "subsidies",
@@ -904,14 +912,6 @@
       "title": "Inventory of subventions - Etterbeek",
       "url": "https://datastore.brussels/web/data/dataset/f5a2ea96-88e2-4ec7-82ae-ade6e47ee930",
       "query": "subsidies",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "IPA03 - Structural business statistics",
-      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/IPA03/JSON-stat/2.0/en",
-      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -1037,14 +1037,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Number of end-of-quarter beneficiaries of housing assistance by type",
-      "url": "https://www.data.gouv.fr/datasets/nombre-de-beneficiaires-de-fin-de-trimestre-d-une-aide-au-logement-selon-le-type-cors",
-      "query": "housing assistance",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Number of scholarship students on scholarship API by COG",
       "url": "https://www.data.gouv.fr/datasets/nombre-detudiants-boursiers-sur-api-boursier-par-cog",
       "query": "scholarships",
@@ -1093,9 +1085,9 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
-      "query": "housing assistance",
+      "title": "Political funding",
+      "url": "https://politikfinanzierung.efk.admin.ch/",
+      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -1103,6 +1095,14 @@
     {
       "title": "Population covered by housing assistance — Gironde",
       "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
+      "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Population covered by housing assistance — Gironde",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1229,6 +1229,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Scholarship students in health and social training (Feb. 2009)",
+      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_fev_2009/",
+      "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Scholarship students in health and social training (Feb. 2012)",
       "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_fev_2012/",
       "query": "scholarships",
@@ -1245,6 +1253,22 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Scholarship students in health and social training (Sept. 2008)",
+      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_sept_2008/",
+      "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Scholarship students in health and social training (Sept. 2009)",
+      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_sept_2009/",
+      "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Scholarship students in health and social training (Sept. 2012)",
       "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_sept_2012/",
       "query": "scholarships",
@@ -1255,14 +1279,6 @@
     {
       "title": "Scholarships for reimbursement of expenses",
       "url": "https://www.dati.gov.it/view-dataset/dataset_id/borse-di-studio-per-rimborso-spese#",
-      "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Scholarships for university students of Lazio",
-      "url": "http://dati.lazio.it/catalog/dataset/d3a64343-4f62-4052-8924-fd0dadb3f961#",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
