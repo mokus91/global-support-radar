@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:00:12.622480+00:00",
+  "generated_at": "2026-12-02T09:10:42.248959+00:00",
   "feeds_checked": 18,
   "records_checked": 2142,
   "expired_deadlines": 32,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 193,
-    "needs_verification": 1917,
-    "expired_or_closed": 32
+    "needs_verification": 1916,
+    "expired_or_closed": 33
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -880,26 +880,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "12843COMPETITIVE_CALLen",
-      "title": "Innovation Funding for Estonian Cybersecurity Companies for developing innovative, high value-added products and services",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367",
-      "deadline": "2026-12-02T04:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "15661COMPETITIVE_CALLen",
       "title": "ForestPathways – Building Knowledge and Solutions for Resilient Forests and Sustainable Forest-Based Futures",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48213468",
@@ -1411,6 +1391,25 @@
       "priority_reasons": [
         "needs_verification",
         "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "12843COMPETITIVE_CALLen",
+      "title": "Innovation Funding for Estonian Cybersecurity Companies for developing innovative, high value-added products and services",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367",
+      "deadline": "2026-12-02T04:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
