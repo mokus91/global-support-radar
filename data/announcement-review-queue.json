@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T08:44:24.535896+00:00",
+  "generated_at": "2026-12-02T08:45:52.533446+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 14,
-  "pending_review": 125,
+  "new_candidates": 12,
+  "pending_review": 137,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 37,
+      "fetched": 38,
       "status": "ok"
     },
     {
@@ -67,6 +67,199 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "e1132d448c22a576e2ad",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Software developers providing entry summary declaration support",
+      "url": "https://www.gov.uk/guidance/software-developers-providing-entry-summary-declaration-support",
+      "published_at": "2026-12-02T08:15:18+00:00",
+      "summary": "Find software developers that can help with entry summary declarations including safety and security declarations for imports.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "28ade838cad5203526cb",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Launch of new National Cloud Infrastructure Programme",
+      "url": "https://www.gov.uk/government/news/launch-of-new-national-cloud-infrastructure-programme",
+      "published_at": "2026-12-02T07:00:00+00:00",
+      "summary": "Government plans to bring cloud buying together to improve value for taxpayers, strengthen resilience and create more opportunities for British technology businesses.",
+      "matched_keywords": [
+        "programme",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "b0ee217cfeafbbe6a1e8",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "British AI to strengthen defence and cut government costs",
+      "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+      "published_at": "2026-12-02T00:01:03+00:00",
+      "summary": "Minister for AI Kanishka Narayan has announced the first two winners of a scheme which backs British AI companies to develop cutting-edge technology",
+      "matched_keywords": [
+        "scheme"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "5a9254b0bf8cef536581",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Free training to help small businesses support employee health and tackle workplace sickness",
+      "url": "https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness",
+      "published_at": "2026-12-01T23:45:00+00:00",
+      "summary": "People will be better supported to stay in work as a result of free training for managers in small and medium sized businesses to support their team’s health and wellbeing",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "a3f1329610ed65b70e7a",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Transforming Northern Food Security",
+      "url": "https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2026/12/transforming-northern-food-security.html",
+      "published_at": "2026-12-01T21:29:09+00:00",
+      "summary": "The Government of Canada is expanding its approach to food security in the North in response to recommendations from Indigenous partners, program evaluations, engagement activities, and the Special Representative's submission.",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "6716b8f6997150ec500d",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Remarks by the Honourable François-Philippe Champagne, Minister of Finance and National Revenue of Canada on the signing of the founding Articles of Agreement of the Defence, Security and Resilience Bank",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/remarks-by-the-honourable-francois-philippe-champagne-minister-of-finance-and-national-revenue-of-canada.html",
+      "published_at": "2026-12-01T20:30:11+00:00",
+      "summary": "What we are signing today is more than an agreement to establish a new financial institution. It is a commitment to invest together in our security, strengthen the industries that support it, and build greater resilience among our allies and partners.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ec3148cbadd77efe057b",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Library and Archives Canada announces the launch of a call for applications for the 2027 Creator in residence program",
+      "url": "https://www.canada.ca/en/library-archives/news/2026/12/library-and-archives-canada-announces-the-launch-of-a-call-for-applications-for-the-2027-creator-in-residence-program.html",
+      "published_at": "2026-12-01T19:24:12+00:00",
+      "summary": "Library and Archives Canada (LAC) invites interdisciplinary creators to draw inspiration from its collections to develop, produce, and share new creative work.",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "4f9750ba965acc90e9af",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Giving Tuesday: Secretary of State Adam van Koeverden launches new initiative",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/giving-tuesday-secretary-of-state-adam-van-koeverden-launches-new-initiative.html",
+      "published_at": "2026-12-01T18:28:33+00:00",
+      "summary": "As Canada’s year of sport comes to a close, and with more people cheering on Team Canada than ever before, the federal government is meeting the moment with a new initiative that supports national-level sport organizations in welcoming new fans and growing fundraising capacity.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "c3efe65c9f29167914f9",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Thompson to announce a new fund to support the future of Atlantic salmon",
+      "url": "https://www.canada.ca/en/fisheries-oceans/news/2026/12/minister-thompson-to-announce-a-new-program-to-support-the-future-of-atlantic-salmon.html",
+      "published_at": "2026-12-01T18:12:39+00:00",
+      "summary": "The Honourable Joanne Thompson, Minister of Fisheries, will announce the launch of a new fund to support the future of Atlantic salmon.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "bd36e4d2d4e551d4d051",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Message from the Minister of Health and the Minister of Indigenous Services on World AIDS Day and Indigenous Peoples and HIV/AIDS Awareness Week",
+      "url": "https://www.canada.ca/en/public-health/news/2026/11/message-from-the-minister-of-health-and-the-minister-of-indigenous-services-on-world-aids-day-and-indigenous-peoples-and-hivaids-awareness-week.html",
+      "published_at": "2026-12-01T15:00:25+00:00",
+      "summary": "As we mark World AIDS Day and the beginning of Indigenous Peoples and HIV/AIDS Awareness Week, we remember those who have lost their lives to AIDS-related illnesses and recognize the strength, leadership, and resilience of people living with HIV whose contributions continue to shape Canada's response. This year’s theme, “Ending AIDS starts with access,” highlights the importance of providing everyone with equitable access to the services, treatment, and resources they need. We stand in solidarity with communities in Canada and around the world working to advance HIV prevention, testing, treatment, care, and support for all.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "89d2fe139371d9219fa4",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Cooking up growth in Alberta’s food market",
+      "url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/cooking-up-growth-in-albertas-food-market.html",
+      "published_at": "2026-12-01T14:11:25+00:00",
+      "summary": "Federal and provincial support is helping Nisku-based Aliya’s Foods bring food production and jobs back to Alberta.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "7bbd85b0b46dc65df66f",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Secretary of State van Koeverden announces support to strengthen sport hosting in Canada",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/11/secretary-of-state-van-koeverden-announces-support-to-strengthen-sport-hosting-in-canada.html",
+      "published_at": "2026-12-01T13:00:00+00:00",
+      "summary": "Canada is the best sport-hosting nation in the world, and the Government of Canada is supporting international sporting events across the country, bringing our communities together and building Canada Strong from playground to podium.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "f44579513f0339a477b8",
       "country_code": "CA",
