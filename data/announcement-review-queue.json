@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T08:45:52.533446+00:00",
+  "generated_at": "2026-12-03T08:51:24.655699+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 12,
-  "pending_review": 137,
+  "new_candidates": 9,
+  "pending_review": 146,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 4,
+      "fetched": 3,
       "status": "ok"
     },
     {
@@ -67,6 +67,155 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "0e0890ee3c1fe1e174ac",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Oil & Gas: decommissioning of offshore installations & pipelines",
+      "url": "https://www.gov.uk/guidance/oil-and-gas-decommissioning-of-offshore-installations-and-pipelines",
+      "published_at": "2026-12-03T08:46:57+00:00",
+      "summary": "Decommissioning programmes, including dates, locations, installations decommissioned, method of decommissioning and close-out reports where available.",
+      "matched_keywords": [
+        "programme",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "485701aaaf027f8521d1",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Christmas crackdown on drug drivers as government supports thousands of extra roadside tests",
+      "url": "https://www.gov.uk/government/news/christmas-crackdown-on-drug-drivers-as-government-supports-thousands-of-extra-roadside-tests",
+      "published_at": "2026-12-03T07:00:06+00:00",
+      "summary": "Drug-driving kills and injures hundreds of innocent people every year - expect to be caught if you risk it this Christmas.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ac1762fc87d9966760d3",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Fisheries and Oceans Canada announcement with Contact Nature",
+      "url": "https://www.canada.ca/en/fisheries-oceans/news/2026/12/fisheries-and-oceans-canada-announcement-with-contact-nature.html",
+      "published_at": "2026-12-02T20:44:59+00:00",
+      "summary": "On behalf of the Honourable Joanne Thompson, Minister of Fisheries, Daniel Gobeil, Parliamentary Secretary to the Minister of Agriculture and Agri-Food and Member of Parliament for Chicoutimi—Le Fjord, will make an announcement to support the development of knowledge on groundfish in the Saguenay Fjord.",
+      "matched_keywords": [
+        "support",
+        "agriculture"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ca7059e4c6db8416057a",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Invitation to media – Daniel Gobeil to announce Government of Canada support for Mashteuiatsh business",
+      "url": "https://www.canada.ca/en/economic-development-quebec-regions/news/2026/12/invitation-to-media--daniel-gobeil-to-announce-government-of-canada-support-for-mashteuiatsh-business.html",
+      "published_at": "2026-12-02T18:58:58+00:00",
+      "summary": "Media representatives are invited to join Daniel Gobeil, Member of Parliament for Chicoutimi–Le Fjord and Parliamentary Secretary to the Minister of Agriculture and Agri-Food, for a tour of a regional Indigenous business’s creative workshop.",
+      "matched_keywords": [
+        "support",
+        "agriculture"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "52a6dcfee3739b54f81a",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Invitation to media – MP Daniel Gobeil to announce Government of Canada support for Dolbeau-Mistassini organization",
+      "url": "https://www.canada.ca/en/economic-development-quebec-regions/news/2026/11/invitation-to-media--mp-daniel-gobeil-to-announce-government-of-canada-support-for-dolbeau-mistassini-organization.html",
+      "published_at": "2026-12-02T18:28:00+00:00",
+      "summary": "Media representatives are invited to tour a specialized training centre for forestry and agricultural sector entrepreneurs in Dolbeau-Mistassini, along with Daniel Gobeil, Member of Parliament for Chicoutimi—Le Fjord.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "5c79999e74eed37269b2",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Guidance: Find software and IT that works with DVSA earned recognition",
+      "url": "https://www.gov.uk/government/publications/dvsa-earned-recognition-it-or-software-you-need",
+      "published_at": "2026-12-02T17:40:26+00:00",
+      "summary": "Find driver and vehicle software and IT systems that can report on performance measures for the DVSA earned recognition scheme for vehicle operators.",
+      "matched_keywords": [
+        "scheme"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "d983ba5fd4dec4de314e",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Federal government invests in water resiliency on Salt Spring Island",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-water-resiliency-on-salt-spring-island.html",
+      "published_at": "2026-12-02T16:30:00+00:00",
+      "summary": "Improved access to more reliable water services will support housing development across Salt Spring Island after an investment of more than $6.7 million from the federal government.",
+      "matched_keywords": [
+        "support",
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "be43c2438cb3ae0e2563",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Competition benefits consumers through lower prices, better quality, and greater innovation",
+      "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-benefits-consumers-through-lower-prices-better-quality-and-greater-innovation.html",
+      "published_at": "2026-12-02T16:04:30+00:00",
+      "summary": "Competition benefits consumers through lower prices, better quality, and greater innovation.",
+      "matched_keywords": [
+        "benefit",
+        "benefits"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "49dc59b3544597a2686a",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Valdez to announce funding for the Women Entrepreneurship Knowledge Hub and launch the 2026 State of Women’s Entrepreneurship in Canada report",
+      "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/minister-valdez-to-announce-funding-for-the-women-entrepreneurship-knowledge-hub-and-launch-the-2026-state-of-womens-entrepreneurship-in-canada-report.html",
+      "published_at": "2026-12-02T13:08:05+00:00",
+      "summary": "Minister Valdez to announce funding for the Women Entrepreneurship Knowledge Hub and launch the 2026 State of Women’s Entrepreneurship in Canada report",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "e1132d448c22a576e2ad",
       "country_code": "GB",
