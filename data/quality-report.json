@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:07:16.278581+00:00",
+  "generated_at": "2026-12-03T15:00:37.985898+00:00",
   "feeds_checked": 18,
   "records_checked": 2191,
   "expired_deadlines": 1,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 190,
-    "needs_verification": 2000,
-    "expired_or_closed": 1
+    "needs_verification": 1999,
+    "expired_or_closed": 2
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -935,26 +935,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "15482COMPETITIVE_CALLen",
-      "title": "NetZeroCities ECT2: Enabling City Transformation 2",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48400288",
-      "deadline": "2026-12-03T12:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "16301COMPETITIVE_CALLen",
       "title": "ZMINA:Resilience. Second call for co-creation funding of international cooperation projects",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47365856",
@@ -1406,6 +1386,25 @@
       "priority_reasons": [
         "needs_verification",
         "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "15482COMPETITIVE_CALLen",
+      "title": "NetZeroCities ECT2: Enabling City Transformation 2",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48400288",
+      "deadline": "2026-12-03T12:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
