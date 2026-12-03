@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-03T03:53:03+00:00",
+  "checked_at": "2026-12-03T10:02:11+00:00",
   "records_count": 313,
   "summary": {
     "connection_error": 34,
     "http_error": 7,
     "not_found": 2,
-    "reachable": 240,
-    "restricted": 30
+    "reachable": 239,
+    "restricted": 31
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -282,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=5246e578-cac1-4a35-92a8-4cecfefeac87&ssb=00497265684&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=ed79c608-dxzy-4931-8530-8f027ba11f9b&ssk=botmanager_support@radware.com&ssm=11183518083583352100668065573509&ssn=106208b897dcd1bc5850b8b3d609a191c9b56c816e13-29b2-4bfd-86246b&sso=bb339fe7-2475fe3d7a5e003f754d6327011405f9dd66b096b7732896&ssp=17922636471796280280179624411639508&ssq=40954926989374298673169893574056478964494&ssr=MTcyLjIwNi45NS40Mg==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNTUwOTFjN2YtZWZmNS00MzZlLWJmMjgtMmNlYjc3N2YwYTY2MS0xNzk2MjY5ODkzMjcwMC0wMTAwYzc0MTBiZjg2NDNkZjgzMTAiLCJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwNmM4MTZlMTMtMjliMi00YmZkLThmZTctMjQ3NWZlM2Q3YTVlMS0xNzk2MjY5ODkzMjcwMC0wMDJmM2M4YjRhNDkxOGJkZWViMTAifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=b168f584-ebb3-4190-b052-8b53e2575250&ssb=41757214019&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=003377a9-dxzy-4287-8e8e-0c8ec2c073e8&ssk=botmanager_support@radware.com&ssm=56318882602276961104143506044485&ssn=306243eff89ea5e41dc2b5674dc89aabf7641b7cd202-20a9-40c5-898bca&sso=086a5923-3be0452c5b872c26eaf085811e634e44a0a5c88df08c0ba2&ssp=71294461571796295763179629000649736&ssq=13350149203598120977592035870805129029235&ssr=NC4yNDIuNDUuMTEy&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwMWI3Y2QyMDItMjBhOS00MGM1LTg5MjMtM2JlMDQ1MmM1Yjg3MS0xNzk2MjkyMDM1NDU1MC0wMDIyNDYzNDYyYjg1YTk0YjBiMTAiLCJ1em14IjoiN2ZjMDAwYjdkYjU4ZGUtNTllMS00MTcwLTlmMDctZGQyN2U5NTA1NGZhMS0xNzk2MjkyMDM1NDU1MC0wMTAwZGRlMjI2OWMxYmRmOWFlMTAifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -807,7 +807,7 @@
     {
       "id": "national-mx-social-2",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.programasparaelbienestar.gob.mx/"
     },
     {
@@ -885,7 +885,7 @@
     {
       "id": "ng-smedan-adep-agribusiness-support",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://smedan.gov.ng/our-programs/adep/"
     },
     {
@@ -932,7 +932,7 @@
     {
       "id": "np-social-security-allowance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
     },
     {
@@ -1193,8 +1193,8 @@
     },
     {
       "id": "sg-oursg-grants",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "restricted",
+      "http_status": 403,
       "final_url": "https://www.oursggrants.gov.sg/grants/new"
     },
     {
@@ -1612,7 +1612,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
