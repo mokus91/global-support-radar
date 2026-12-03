@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T21:22:37.816366+00:00",
+  "generated_at": "2026-12-03T03:54:46.392914+00:00",
   "source_id": "eu-cap-network",
   "source_url": "https://eu-cap-network.ec.europa.eu/eip-agri-innovation-cooperation-funding/funding-opportunities_en",
   "purpose": "Featured agriculture and rural innovation funding leads from the official EU CAP Network. Expired dated calls are excluded; all records require manual verification on the original call page.",
-  "records_count": 4,
+  "records_count": 3,
   "records": [
     {
       "id": "agroecology-partnership",
@@ -20,7 +20,7 @@
       "record_type": "agriculture-funding-discovery-candidate",
       "verification_status": "unverified",
       "status": "planned-announcement-not-open",
-      "last_discovered_at": "2026-12-02T21:22:37.811529+00:00"
+      "last_discovered_at": "2026-12-03T03:54:46.354325+00:00"
     },
     {
       "id": "biodiversa",
@@ -37,24 +37,7 @@
       "record_type": "agriculture-funding-discovery-candidate",
       "verification_status": "unverified",
       "status": "unverified-directory-lead",
-      "last_discovered_at": "2026-12-02T21:22:37.811550+00:00"
-    },
-    {
-      "id": "forest-partnership-joint-call-2026",
-      "title": "Forest Partnership joint call 2026",
-      "description": "Proposals are invited under four topics. Deadline: 2 December 2026 (13:00 CET)",
-      "official_url": "https://forest-partnership.eu/jointcall2026",
-      "deadline": "2026-12-02",
-      "country_code": "EU",
-      "categories": [
-        "agriculture",
-        "business"
-      ],
-      "source_id": "eu-cap-network",
-      "record_type": "agriculture-funding-discovery-candidate",
-      "verification_status": "unverified",
-      "status": "deadline-in-future-unverified",
-      "last_discovered_at": "2026-12-02T21:22:37.816335+00:00"
+      "last_discovered_at": "2026-12-03T03:54:46.354350+00:00"
     },
     {
       "id": "interreg-calls-on-greener-europe",
@@ -71,7 +54,7 @@
       "record_type": "agriculture-funding-discovery-candidate",
       "verification_status": "unverified",
       "status": "unverified-directory-lead",
-      "last_discovered_at": "2026-12-02T21:22:37.816364+00:00"
+      "last_discovered_at": "2026-12-03T03:54:46.392905+00:00"
     }
   ]
 }

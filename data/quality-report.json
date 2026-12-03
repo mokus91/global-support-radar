@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-03T03:13:49.055929+00:00",
+  "generated_at": "2026-12-03T03:57:18.271447+00:00",
   "feeds_checked": 18,
-  "records_checked": 1937,
-  "expired_deadlines": 13,
+  "records_checked": 2199,
+  "expired_deadlines": 8,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1740,
+  "unverified_status": 2004,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 193,
-    "official_listing_candidate": 1654,
+    "api_window_candidate": 190,
+    "official_listing_candidate": 1918,
     "unverified": 86,
-    "other": 4
+    "other": 5
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 190,
-    "needs_verification": 1731,
-    "expired_or_closed": 16
+    "needs_verification": 2001,
+    "expired_or_closed": 8
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 193,
+      "records": 190,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 193,
+      "api_window_candidates": 190,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 4,
+      "records": 5,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,20 +83,20 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 267,
+      "records": 532,
       "procurement_candidates": 0,
-      "unverified": 267,
+      "unverified": 532,
       "api_window_candidates": 0,
-      "official_listing_candidates": 267,
+      "official_listing_candidates": 532,
       "historical_archive_records": 0
     },
     {
       "file": "eu-cap-network-discovery.json",
-      "records": 4,
+      "records": 3,
       "procurement_candidates": 0,
-      "unverified": 4,
+      "unverified": 3,
       "api_window_candidates": 0,
-      "official_listing_candidates": 4,
+      "official_listing_candidates": 3,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 193,
+      "records_count": 190,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 4,
+      "records_count": 5,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -239,26 +239,26 @@
     {
       "name": "EU — Funding & Tenders API audit",
       "file": "eu-funding-discovery.json",
-      "status": "temporarily-unavailable",
+      "status": "audit-summary",
       "records_count": 0,
       "http_status": null,
       "freshness": "fresh",
-      "note": "HTTP Error 404: Not Found"
+      "note": "Audit summary only; candidate records are stored in eu-open-calls-discovery.json."
     },
     {
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
-      "status": "temporarily-unavailable",
-      "records_count": 267,
+      "status": "checked",
+      "records_count": 532,
       "http_status": null,
       "freshness": "fresh",
-      "note": "HTTP Error 404: Not Found"
+      "note": ""
     },
     {
       "name": "EU — CAP Network",
       "file": "eu-cap-network-discovery.json",
       "status": "checked",
-      "records_count": 4,
+      "records_count": 3,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -357,11 +357,6 @@
   "source_status_summary": [
     {
       "source_file": "eu-cap-network-discovery.json",
-      "source_status": "deadline-in-future-unverified",
-      "records": 1
-    },
-    {
-      "source_file": "eu-cap-network-discovery.json",
       "source_status": "planned-announcement-not-open",
       "records": 1
     },
@@ -383,12 +378,12 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 151
+      "records": 237
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 116
+      "records": 295
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -398,12 +393,12 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 193
+      "records": 190
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 4
+      "records": 5
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -939,46 +934,6 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDbpCMAT",
-      "title": "【久留米市】久留米市小規模事業者デジタル化支援補助金（令和８年度）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDbpCMAT",
-      "deadline": "2026-12-28T08:15:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYUQMA5",
-      "title": "令和８年度フィンテック企業に対する海外進出支援事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYUQMA5",
-      "deadline": "2026-12-28T14:45:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "15482COMPETITIVE_CALLen",
       "title": "NetZeroCities ECT2: Enabling City Transformation 2",
@@ -1144,6 +1099,46 @@
       "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
       "deadline": "2026-12-11T02:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "187975PROSPECTSEN",
+      "title": "ROOTS Zambia - Rights, oversight and transparency for Zambia's sustainable development",
+      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187975",
+      "deadline": "2026-12-11T07:00:43.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "187757PROSPECTSEN",
+      "title": "Support to Civil Society Organisations (CSOs) and Support to Human Rights and Democracy (HR&D)",
+      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187757",
+      "deadline": "2026-12-11T10:00:26.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
@@ -1359,6 +1354,26 @@
       ]
     },
     {
+      "source_file": "spain-discovery.json",
+      "id": "946346",
+      "title": "Convocatoria de ayudas para realizar estancias predoctorales en Universidades y Centros de Investigación extranjeros para estudiantes de doctorado de la UCLM, año 2027.",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946346",
+      "deadline": "2026-12-17",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "187897PROSPECTSEN",
       "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
@@ -1384,26 +1399,6 @@
       "title": "European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48256791",
       "deadline": "2026-12-21T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16801COMPETITIVE_CALLen",
-      "title": "Call for proposals for large grants No. 4/SPLOT/GD/2026",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639",
-      "deadline": "2026-12-28T12:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",

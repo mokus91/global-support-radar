@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:21:43.564405+00:00",
+  "generated_at": "2026-12-03T03:53:16.028246+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
   "discovered_datasets_count": 187,
@@ -61,14 +61,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "[F1] ÜZLETI KERESÉS",
-      "url": "https://data.gov.gr/dataset/st1-anazhthsh-epixeirhsewn",
-      "query": "business funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "A 2023–2024-ES KEPEA-PROGRAMOK",
       "url": "https://data.gov.gr/dataset/programmata-kepea-2023-2024",
       "query": "public support programmes",
@@ -112,6 +104,14 @@
       "title": "A GÖRÖGORSZÁGI TEIS TELJESÍTMÉNYI ISKOLÁK ELOSZTÁSA (2011–2012)",
       "url": "https://data.gov.gr/dataset/katanomh-8esewn-ypotrofiwn-epidoshs-sta-tei-ths-elladas-2011-12",
       "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "A MEZŐGAZDASÁGI GYÓGYSZERÉSZETI ÁRUOSZTÁLYOK NYILVÁNTARTÁSBA VÉTELE FTIÓTIÁBAN",
+      "url": "https://data.gov.gr/dataset/eggrafh-sto-mhtrwo-katasthmatwn-gewrgikwn-farmakwn-pe-f8iwtidas",
+      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -349,6 +349,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Data from European-funded projects retrieved from Funding and Tenders",
+      "url": "https://www.data.gouv.fr/datasets/donnees-des-projets-finances-par-leurope-recuperees-du-site-funding-and-tenders",
+      "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Dataset Grants",
       "url": "https://www.data.gouv.fr/datasets/jeu-de-donnees-subventions",
       "query": "government grants",
@@ -453,14 +461,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Energy Efficiency Label Named Authority List",
-      "url": "https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/energy-efficiency-label",
-      "query": "energy efficiency support",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Energy Efficiency Public Buildings",
       "url": "https://dati.regione.umbria.it/dataset/efficientamento_energetico_edifici_pubblici#",
       "query": "energy efficiency support",
@@ -503,14 +503,6 @@
     {
       "title": "FSS - Scholarship students by grade and by training sector",
       "url": "https://data.iledefrance.fr/explore/dataset/fss_-_etudiants_boursiers_par_echelon_et_par_secteur_de_formation/",
-      "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "FSS — Scholarship students by level and sector of training",
-      "url": "https://www.data.gouv.fr/datasets/fss-etudiants-boursiers-par-echelon-et-par-secteur-de-formation-idf",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -631,7 +623,7 @@
     {
       "title": "HATÁROZAT A NEMZETI/EGYÜTT FINANSZÍROZOTT KÖRNYEZETEKRE VONATKOZÓ PROJEKTEK FINANSZÍROZÁSÁNAK FELOSZTÁSÁRÓL",
       "url": "https://data.gov.gr/dataset/apofash-katanomhs-xrhmatodothshs-se-erga-e8nikoy-skeloys-sygxrhmatodotoymenoy-skeloys",
-      "query": "agricultural funding",
+      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -917,6 +909,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "IPA03 - Structural business statistics",
+      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/IPA03/JSON-stat/2.0/en",
+      "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "IPA04 - Structural Business Statistics",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/IPA04/JSON-stat/2.0/en",
       "query": "business funding",
@@ -1037,6 +1037,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Number of end-of-quarter beneficiaries of housing assistance by type",
+      "url": "https://www.data.gouv.fr/datasets/nombre-de-beneficiaires-de-fin-de-trimestre-d-une-aide-au-logement-selon-le-type-cors",
+      "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Number of scholarship students on scholarship API by COG",
       "url": "https://www.data.gouv.fr/datasets/nombre-detudiants-boursiers-sur-api-boursier-par-cog",
       "query": "scholarships",
@@ -1080,14 +1088,6 @@
       "title": "PoliS - Lombardy Grants subsidies economic advantages - Grants Scholarships -",
       "url": "https://www.dati.gov.it/view-dataset/dataset_id/polis-lombardia-sovvenzioni-sussidi-vantaggi-economici-contributi-borse-di-studio#",
       "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Political funding",
-      "url": "https://politikfinanzierung.efk.admin.ch/",
-      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"

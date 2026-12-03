@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-02T21:21:32+00:00",
+  "checked_at": "2026-12-03T03:53:03+00:00",
   "records_count": 313,
   "summary": {
     "connection_error": 34,
-    "http_error": 8,
+    "http_error": 7,
     "not_found": 2,
-    "reachable": 239,
+    "reachable": 240,
     "restricted": 30
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -208,8 +208,8 @@
     },
     {
       "id": "national-cl-business-1",
-      "status": "http_error",
-      "http_status": 503,
+      "status": "reachable",
+      "http_status": 206,
       "final_url": "https://www.chileemprende.gob.cl/"
     },
     {
@@ -282,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
+      "final_url": "https://validate.perfdrive.com/?ssa=5246e578-cac1-4a35-92a8-4cecfefeac87&ssb=00497265684&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=ed79c608-dxzy-4931-8530-8f027ba11f9b&ssk=botmanager_support@radware.com&ssm=11183518083583352100668065573509&ssn=106208b897dcd1bc5850b8b3d609a191c9b56c816e13-29b2-4bfd-86246b&sso=bb339fe7-2475fe3d7a5e003f754d6327011405f9dd66b096b7732896&ssp=17922636471796280280179624411639508&ssq=40954926989374298673169893574056478964494&ssr=MTcyLjIwNi45NS40Mg==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNTUwOTFjN2YtZWZmNS00MzZlLWJmMjgtMmNlYjc3N2YwYTY2MS0xNzk2MjY5ODkzMjcwMC0wMTAwYzc0MTBiZjg2NDNkZjgzMTAiLCJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwNmM4MTZlMTMtMjliMi00YmZkLThmZTctMjQ3NWZlM2Q3YTVlMS0xNzk2MjY5ODkzMjcwMC0wMDJmM2M4YjRhNDkxOGJkZWViMTAifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -761,13 +761,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -807,7 +807,7 @@
     {
       "id": "national-mx-social-2",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.programasparaelbienestar.gob.mx/"
     },
     {
@@ -885,7 +885,7 @@
     {
       "id": "ng-smedan-adep-agribusiness-support",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://smedan.gov.ng/our-programs/adep/"
     },
     {
@@ -1558,7 +1558,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1612,7 +1612,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
