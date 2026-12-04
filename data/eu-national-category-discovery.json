@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T10:04:39Z",
+  "generated_at": "2026-12-04T20:23:27Z",
   "source_id": "eu-national-funding-portals",
   "source_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en",
   "scope": "Category-related links discovered on 27 official EU national shared-management funding portals. Results are unverified leads, not confirmed open calls.",
   "portals_total": 27,
   "portals_checked": 18,
-  "records_count": 60,
+  "records_count": 57,
   "records": [
     {
       "id": "eu-cz-housing-1",
@@ -316,20 +316,6 @@
       "description": "Energy-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
-      "id": "eu-ie-education-1",
-      "country_code": "IE",
-      "country_en": "Ireland",
-      "country_hu": "Írország",
-      "category": "education",
-      "title": "School Exchange Partnership",
-      "official_url": "https://www.eufunds.ie/story/school-exchange-partnership/",
-      "portal_url": "https://www.eufunds.ie/",
-      "publisher": "Official national EU funding portal",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Education-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
-    },
-    {
       "id": "eu-ie-housing-1",
       "country_code": "IE",
       "country_en": "Ireland",
@@ -372,7 +358,7 @@
       "description": "Housing-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
-      "id": "eu-ie-education-2",
+      "id": "eu-ie-education-1",
       "country_code": "IE",
       "country_en": "Ireland",
       "country_hu": "Írország",
@@ -547,34 +533,6 @@
       "category": "employment",
       "title": "Van akker tot brood: Europese samenwerking voor duurzamer brood Een Duitse boer, een Belgische molen en een Limburgse bakker werken met Europese steun samen aan gezonder en duurzamer brood. Lees verder",
       "official_url": "https://www.europaomdehoek.nl/projecten/van-akker-tot-brood-europese-samenwerking-voor-duurzamer-brood",
-      "portal_url": "https://www.europaomdehoek.nl/",
-      "publisher": "Official national EU funding portal",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Employment-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
-    },
-    {
-      "id": "eu-nl-business-1",
-      "country_code": "NL",
-      "country_en": "Netherlands",
-      "country_hu": "Hollandia",
-      "category": "business",
-      "title": "Europese subsidie brengt Utrechtse sportcampus in beweging Dankzij Europese subsidie werken sportverenigingen, onderwijs en ondernemers in Utrecht samen aan slimme ideeën voor sport en gezondheid. Beeld: Evert Doorn Fotografie Lees verder",
-      "official_url": "https://www.europaomdehoek.nl/projecten/europese-subsidie-brengt-utrechtse-sportcampus-in-beweging",
-      "portal_url": "https://www.europaomdehoek.nl/",
-      "publisher": "Official national EU funding portal",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Business-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
-    },
-    {
-      "id": "eu-nl-employment-2",
-      "country_code": "NL",
-      "country_en": "Netherlands",
-      "country_hu": "Hollandia",
-      "category": "employment",
-      "title": "Europese subsidie brengt Utrechtse sportcampus in beweging Dankzij Europese subsidie werken sportverenigingen, onderwijs en ondernemers in Utrecht samen aan slimme ideeën voor sport en gezondheid. Beeld: Evert Doorn Fotografie Lees verder",
-      "official_url": "https://www.europaomdehoek.nl/projecten/europese-subsidie-brengt-utrechtse-sportcampus-in-beweging",
       "portal_url": "https://www.europaomdehoek.nl/",
       "publisher": "Official national EU funding portal",
       "verification_status": "unverified",

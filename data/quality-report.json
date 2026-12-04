@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-04T19:46:34.280356+00:00",
+  "generated_at": "2026-12-04T20:25:08.227089+00:00",
   "feeds_checked": 18,
-  "records_checked": 2191,
-  "expired_deadlines": 6,
+  "records_checked": 2197,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1996,
+  "unverified_status": 2002,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 190,
-    "official_listing_candidate": 1910,
-    "unverified": 86,
+    "official_listing_candidate": 1919,
+    "unverified": 83,
     "other": 5
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 189,
-    "needs_verification": 1995,
-    "expired_or_closed": 7
+    "likely_available": 190,
+    "needs_verification": 2006,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 532,
+      "records": 531,
       "procurement_candidates": 0,
-      "unverified": 532,
+      "unverified": 531,
       "api_window_candidates": 0,
-      "official_listing_candidates": 532,
+      "official_listing_candidates": 531,
       "historical_archive_records": 0
     },
     {
@@ -110,20 +110,20 @@
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 60,
+      "records": 57,
       "procurement_candidates": 0,
-      "unverified": 60,
+      "unverified": 57,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1346,
+      "records": 1356,
       "procurement_candidates": 0,
-      "unverified": 1346,
+      "unverified": 1356,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1346,
+      "official_listing_candidates": 1356,
       "historical_archive_records": 0
     },
     {
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 532,
+      "records_count": 531,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 60,
+      "records_count": 57,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1346,
+      "records_count": 1356,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "temporarily-unavailable",
+      "status": "checked",
       "records_count": 9,
       "http_status": null,
       "freshness": "fresh",
-      "note": "<urlopen error timed out>"
+      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
     },
     {
       "name": "Worldwide — portal reachability",
@@ -373,7 +373,7 @@
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 60
+      "records": 57
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 295
+      "records": 294
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -403,12 +403,12 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 587
+      "records": 575
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 759
+      "records": 781
     }
   ],
   "review_queue_count": 50,
@@ -934,26 +934,6 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDbpCMAT",
-      "title": "【久留米市】久留米市小規模事業者デジタル化支援補助金（令和８年度）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDbpCMAT",
-      "deadline": "2026-12-28T08:15:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "16301COMPETITIVE_CALLen",
       "title": "ZMINA:Resilience. Second call for co-creation funding of international cooperation projects",
@@ -974,11 +954,31 @@
       ]
     },
     {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "187862PROSPECTSEN",
+      "title": "Estamos Juntos: joining forces for civic engagement\nStrengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola",
+      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862",
+      "deadline": "2026-12-08T11:00:38.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "spain-discovery.json",
-      "id": "946242",
-      "title": "BASES REGULADORAS Y CONVOCATORIA PARA CONCESIÓN DE SUBVENCIONES A ASOCIACIONES DE MADRES Y PADRES DE ALUMNOS Y ALUMNAS DE LOS CENTROS DE EDUCACIÓN INFANTIL, PRIMARIA, SECUNDARIA, BACHILLERATO Y CILOS FORMATIVOS DEL TÉRMINO MUNICIPAL DE MAZA",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946242",
-      "deadline": "2026-12-07",
+      "id": "946889",
+      "title": "Convocatoria de beca de colaboración para la creación, edición y difusión del material audiovisual y soporte a las actividades relacionadas de la Escuela Superior de Informática de Ciudad Real de la Universidad de Castilla-La Mancha. Curso ",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946889",
+      "deadline": "2026-12-10",
       "deadline_state": "upcoming",
       "source_status": "official-api-window-current",
       "application_state": "needs_verification",
@@ -994,20 +994,20 @@
       ]
     },
     {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "187862PROSPECTSEN",
-      "title": "Estamos Juntos: joining forces for civic engagement\nStrengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862",
-      "deadline": "2026-12-08T11:00:38.000+0000",
+      "source_file": "spain-discovery.json",
+      "id": "946920",
+      "title": "Convocatoria de la subvención a asociaciones, clubes deportivos y juntas administrativas del término municipal de Berantevilla por la realización de acciones para la promoción de la cultura y el deporte, año 2026",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946920",
+      "deadline": "2026-12-10",
       "deadline_state": "upcoming",
-      "source_status": "31094502",
+      "source_status": "official-api-window-current",
       "application_state": "needs_verification",
       "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
         "deadline_within_7_days"
       ],
-      "opportunity_type": "funding_candidate",
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1314,26 +1314,6 @@
       ]
     },
     {
-      "source_file": "spain-discovery.json",
-      "id": "946338",
-      "title": "Subvenciones para apoyar la modernización, la innovación y el desarrollo tecnológico de las industrias culturales para el año 2026",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946338",
-      "deadline": "2026-12-16",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "17239COMPETITIVE_CALLen",
       "title": "Seedbed Venture Catalyst Call for Startups",
@@ -1354,31 +1334,11 @@
       ]
     },
     {
-      "source_file": "spain-discovery.json",
-      "id": "946346",
-      "title": "Convocatoria de ayudas para realizar estancias predoctorales en Universidades y Centros de Investigación extranjeros para estudiantes de doctorado de la UCLM, año 2027.",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946346",
-      "deadline": "2026-12-17",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "187897PROSPECTSEN",
       "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
       "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187897",
-      "deadline": "2026-12-18T11:00:25.000+0000",
+      "deadline": "2026-12-18T11:00:12.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
@@ -1412,6 +1372,46 @@
       "missing_details": [
         "eligibility"
       ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "946899",
+      "title": "CONVOCATORIA DE AYUDAS ECONÓMICAS PARA ACTIVIDADES EXTRAESCOLARES DE LOS NIÑOS Y JÓVENES EMPADRONADOS Y RESIDENTES EN EL MUNICIPIO DE NAUT ARAN, AÑO 2026",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946899",
+      "deadline": "2026-12-23",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "947036",
+      "title": "Concesión de subvenciones en régimen de libre concurrencia del Ayuntamiento de Naut Aran para el ejercicio 2026",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947036",
+      "deadline": "2026-12-23",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
     }
   ],
   "non_opportunity_records": 5,
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 34,
+  "diagnostic_missing_urls": 32,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
