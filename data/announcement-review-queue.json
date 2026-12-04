@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T08:51:24.655699+00:00",
+  "generated_at": "2026-12-04T07:43:30.602403+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 9,
-  "pending_review": 146,
+  "new_candidates": 21,
+  "pending_review": 167,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 38,
+      "fetched": 40,
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "feed_id": "us-grantsgov-modified-opportunities-category",
       "country_code": "US",
       "status": "error",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+      "error": "not well-formed (invalid token): line 4, column 97"
     },
     {
       "feed_id": "australia-social-services-news",
@@ -59,7 +59,7 @@
     },
     {
       "feed_id": "us-grantsgov-modified-opportunities-category",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+      "error": "not well-formed (invalid token): line 4, column 97"
     },
     {
       "feed_id": "australia-social-services-news",
@@ -67,6 +67,352 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "569d4b454c84aa35d4e5",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Research: UK nuclear testing programme: blood and urine testing policy",
+      "url": "https://www.gov.uk/government/publications/uk-nuclear-testing-programme-blood-and-urine-testing-policy",
+      "published_at": "2026-12-04T07:25:14+00:00",
+      "summary": "A discovery exercise into blood and urine testing policy during the UK's nuclear testing programme (1952 - 1967).",
+      "matched_keywords": [
+        "programme",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "a23f460440b82c408a7e",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Valdez announces funding for the Women Entrepreneurship Knowledge Hub and launches the 2026 State of Women’s Entrepreneurship in Canada report",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-valdez-announces-funding-for-the-women-entrepreneurship-knowledge-hub-and-launches-the-2026-state-of-womens-entrepreneurship-in-canada-report.html",
+      "published_at": "2026-12-03T23:02:10+00:00",
+      "summary": "As Canadian businesses navigate economic uncertainty, shifting trade relationships and rapid technological change, supporting entrepreneurs here at home is essential to building a stronger and more resilient economy.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "7ee11ae56b1d3bed0df5",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Thompson announces funding for Wallace Small Craft Harbour in Nova Scotia",
+      "url": "https://www.canada.ca/en/fisheries-oceans/news/2026/12/minister-thompson-announces-funding-for-wallace-small-craft-harbour-in-nova-scotia.html",
+      "published_at": "2026-12-03T21:15:09+00:00",
+      "summary": "Small craft harbours are vital infrastructure for coastal and rural communities, supporting fishing, transportation, and the local economies built around them.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1648bbd87aff49006a5b",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Statement from the Honourable Jill McKnight, Minister of Veterans Affairs and Associate Minister of National Defence",
+      "url": "https://www.canada.ca/en/veterans-affairs-canada/news/2026/12/statement-from-the-honourable-jill-mcknight-minister-of-veterans-affairs-and-associate-minister-of-national-defence.html",
+      "published_at": "2026-12-03T21:13:05+00:00",
+      "summary": "The Honourable Jill McKnight, Minister of Veterans Affairs and Associate Minister of National Defence, issued the following statement today: “Yesterday, I was informed of recently introduced changes to the administration of the Health-related Travel (HRT) Program available to Veterans. These changes affected three reimbursable expenses a Veteran might claim when travelling to and / or from their medical appointments. When I learned of these changes, including how they could affect Veterans and the reimbursement of their medical claims, I directed my officials to reverse these changes effective immediately.\"",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "0af2bb39985bd475c016",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada to announce federal support for the forestry sector in Saskatchewan",
+      "url": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-to-announce-federal-support-for-the-forestry-sector-in-saskatchewan.html",
+      "published_at": "2026-12-03T20:30:00+00:00",
+      "summary": "The Honourable Buckley Belanger, Secretary of State for Rural Development, on behalf of the Honourable Eleanor Olszewski, Minister of Emergency Management and Community Resilience and Minister responsible for Prairies Economic Development Canada (PrairiesCan), will be available to media regarding new federal funding in support of forestry in Northern Saskatchewan.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "c2b778c98c6de2f947bd",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Joly to announce support for Canada’s automobile industry",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-to-announce-support-for-canadas-automobile-industry.html",
+      "published_at": "2026-12-03T20:20:29+00:00",
+      "summary": "The Honourable Mélanie Joly, Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions, will announce funding to support auto manufacturing in Sainte-Thérèse, Quebec.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1e52ae5e6054cb5d10c2",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Statement from the Taxpayers’ Ombudsperson on improving access to benefits and CRA services for persons with disabilities",
+      "url": "https://www.canada.ca/en/taxpayers-ombudsperson/news/2026/12/statement-from-the-taxpayers-ombudsperson-on-improving-access-to-benefits-and-cra-services-for-persons-with-disabilities.html",
+      "published_at": "2026-12-03T19:30:09+00:00",
+      "summary": "OTTAWA, December 3, 2026 – As the Taxpayers’ Ombudsperson, my mandate is to assist, advise and inform the Minister of Finance and National Revenue about any matter relating to services provided to a taxpayer by the Canada Revenue Agency (CRA). In simple terms, the Office of the Taxpayers’ Ombudsperson (OTO) works to help make sure that the CRA is offering the level of service that taxpayers expect and deserve.",
+      "matched_keywords": [
+        "benefit",
+        "benefits"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "3c3c860a5f51f110b7be",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Parliamentary Secretary Noormohamed to highlight Budget 2026 federal support in Vancouver",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/parliamentary-secretary-noormohamed-to-highlight-budget-2026-federal-support-in-vancouver.html",
+      "published_at": "2026-12-03T19:00:01+00:00",
+      "summary": "Taleeb Noormohamed, Parliamentary Secretary to the Minister of Artificial Intelligence and Digital Innovation, will host an event in Vancouver to highlight Budget 2026 investments to build a healthy and secure future in British Columbia.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "f9476356a7bb469fd169",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "New funding to help persons with disabilities to find and keep good jobs",
+      "url": "https://www.canada.ca/en/employment-social-development/news/2026/12/new-funding-to-help-persons-with-disabilities-to-find-and-keep-good-jobs.html",
+      "published_at": "2026-12-03T18:52:45+00:00",
+      "summary": "New funding to help persons with disabilities to find and keep good jobs",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "cc7425ec7f79a3bc00b9",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Resale right for artists introduced to strengthen economic support for Canadian artists and creators at home and abroad",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/resale-right-for-artists-introduced-to-strengthen-economic-support-for-canadian-artists-and-creators-at-home-and-abroad.html",
+      "published_at": "2026-12-03T18:30:55+00:00",
+      "summary": "Resale right would benefit visual artists and their heirs when their works of art are resold publicly in Canada and in many countries abroad.",
+      "matched_keywords": [
+        "benefit",
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ae3b9245ee74fbbf6554",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Federal government invests in active transportation infrastructure in New Westminster",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-active-transportation-infrastructure-in-new-westminster.html",
+      "published_at": "2026-12-03T18:02:06+00:00",
+      "summary": "The City of New Westminster will benefit from safer active transportation, enhanced accessibility, improved neighbourhood connectivity after an investment of up to $4.3 million from the federal government.",
+      "matched_keywords": [
+        "benefit"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "59df5c427afffb19b1a6",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Building Canada Strong through sport: Secretary of State van Koeverden launches new funding guidelines",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/building-canada-strong-through-sport-secretary-of-state-van-koeverden-launches-new-funding-guidelines.html",
+      "published_at": "2026-12-03T17:55:00+00:00",
+      "summary": "The Government of Canada is launching new Sport Support Program guidelines. For the first time, how well national-level sport organizations advance participation will help determine the federal funding they receive.",
+      "matched_keywords": [
+        "support",
+        "funding",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ac37b820266d382332d1",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Quota use statistics",
+      "url": "https://www.gov.uk/government/statistical-data-sets/quota-use-statistics",
+      "published_at": "2026-12-03T17:18:38+00:00",
+      "summary": "UK quota management spreadsheets showing uptake of fish catches by each producer organisation against their allocations for the year.",
+      "matched_keywords": [
+        "allocation"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "8c9c495de8c62cc15469",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "UK jobs and security boost as Norway chooses British helicopters to hunt Russian submarines",
+      "url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines",
+      "published_at": "2026-12-03T17:02:17+00:00",
+      "summary": "2,000 British jobs will be supported as Norway chooses UK-built helicopters to operate alongside its British-made Type 26 frigates, strengthening the two countries’ ability to hunt Russian submarines and protect the North Atlantic.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "a7bcd1ce3236cb0a8815",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "FedNor to announce support for investor-ready start-ups and fast-growth businesses across Northern Ontario",
+      "url": "https://www.canada.ca/en/fednor/news/2026/12/fednor-to-announce-support-for-investor-ready-start-ups-and-fast-growth-businesses-across-northern-ontario.html",
+      "published_at": "2026-12-03T16:47:52+00:00",
+      "summary": "Viviane Lapointe, Member of Parliament for Sudbury, will announce FedNor support to help maximize business development opportunities and grow the regional economy.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1f5726d746c9a1d9e613",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada to announce support for businesses in Peel Region",
+      "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/government-of-canada-to-announce-support-for-businesses-in-peel-region.html",
+      "published_at": "2026-12-03T15:35:14+00:00",
+      "summary": "The Honourable Ruby Sahota, Secretary of State for Combatting Crime, and Member of Parliament for Brampton North—Caledon, on behalf of the Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario (FedDev Ontario), will make an important announcement highlighting investments that are supporting business growth, innovation and competitiveness across Peel Region.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "723318a6641180e61b96",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Thompson launches new $60 million fund to support the conservation of wild salmon in Atlantic Canada and Quebec",
+      "url": "https://www.canada.ca/en/fisheries-oceans/news/2026/12/minister-thompson-launches-new-60-million-fund-to-support-the-conservation-of-wild-salmon-in-atlantic-canada-and-quebec.html",
+      "published_at": "2026-12-03T15:30:32+00:00",
+      "summary": "Few species are as deeply connected to the identity and natural heritage of Atlantic Canada and Quebec as the wild Atlantic salmon.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "8fe551081c83117f8de2",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Housing Announcement in Edmonton",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/housing-announcement-in-edmonton.html",
+      "published_at": "2026-12-03T14:30:00+00:00",
+      "summary": "Members of the media are invited to a housing announcement with Matt Jeneroux, Member of Parliament for Edmonton Riverbend, Andrew Knack, Mayor of Edmonton, Melody Lepine, Chief of the Mikisew Cree First Nation, Jeff Epp, CEO Mikisew Group, and Nigel Furgus, President and CEO - Paragon Living.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1db794b0eb25c8244165",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Heading abroad this winter? Be prepared before you go!",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/heading-abroad-this-winter-be-prepared-before-you-go.html",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "summary": "From warm-weather getaways to winter recreation and family visits, Canadians travel abroad for many reasons during the winter months. While making plans to head abroad, the Government of Canada encourages Canadians to consult Travel.gc.ca before travelling to help ensure a safe and successful trip.",
+      "matched_keywords": [
+        "family"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "84cafe0a0f30c5ebad55",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Backgrounder: Canadian funding to strengthen Ukraine’s security and protect civilians",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/backgrounder-canadian-funding-to-strengthen-ukraines-security-and-protect-civilians.html",
+      "published_at": "2026-12-03T08:57:07+00:00",
+      "summary": "Canada is providing $8.32 million for three projects to strengthen Ukraine’s security and protect civilians affected by Russia’s war of aggression. This new funding supports Ukraine’s long-term resilience and Euro-Atlantic security and stability, reinforcing the shared security interests of Canada and its Allies.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "f93afa31848a297e6780",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Anand announces new funding to strengthen Ukraine’s security and protect civilians",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-announces-new-funding-to-strengthen-ukraines-security-and-protect-civilians.html",
+      "published_at": "2026-12-03T08:56:59+00:00",
+      "summary": "The Honourable Anita Anand, Minister of Foreign Affairs, today announced $8.32 million in new funding to strengthen Ukraine’s capacity to respond to chemical threats, protect civilians, and maintain public safety in communities affected by Russia’s war of aggression.",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "0e0890ee3c1fe1e174ac",
       "country_code": "GB",
