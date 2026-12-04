@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T20:42:37.628008+00:00",
+  "generated_at": "2026-12-04T02:53:44.177098+00:00",
   "feeds_checked": 18,
   "records_checked": 2191,
-  "expired_deadlines": 1,
+  "expired_deadlines": 6,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 190,
-    "needs_verification": 1999,
-    "expired_or_closed": 2
+    "needs_verification": 1995,
+    "expired_or_closed": 6
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -422,10 +422,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -934,6 +934,26 @@
       ]
     },
     {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDbpCMAT",
+      "title": "【久留米市】久留米市小規模事業者デジタル化支援補助金（令和８年度）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDbpCMAT",
+      "deadline": "2026-12-28T08:15:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "16301COMPETITIVE_CALLen",
       "title": "ZMINA:Resilience. Second call for co-creation funding of international cooperation projects",
@@ -1082,10 +1102,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1102,10 +1122,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1122,10 +1142,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1142,10 +1162,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1162,10 +1182,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1386,25 +1406,6 @@
       "priority_reasons": [
         "needs_verification",
         "deadline_within_30_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "15482COMPETITIVE_CALLen",
-      "title": "NetZeroCities ECT2: Enabling City Transformation 2",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48400288",
-      "deadline": "2026-12-03T12:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
