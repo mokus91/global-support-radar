@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T20:25:08.227089+00:00",
+  "generated_at": "2026-12-05T02:08:24.761434+00:00",
   "feeds_checked": 18,
   "records_checked": 2197,
-  "expired_deadlines": 1,
+  "expired_deadlines": 9,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 190,
-    "needs_verification": 2006,
-    "expired_or_closed": 1
+    "needs_verification": 1998,
+    "expired_or_closed": 9
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -934,20 +934,20 @@
       ]
     },
     {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16301COMPETITIVE_CALLen",
-      "title": "ZMINA:Resilience. Second call for co-creation funding of international cooperation projects",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47365856",
-      "deadline": "2026-12-04T22:59:00.000+0000",
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDbpCMAT",
+      "title": "【久留米市】久留米市小規模事業者デジタル化支援補助金（令和８年度）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDbpCMAT",
+      "deadline": "2026-12-28T08:15:00.000Z",
       "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
       "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
+        "likely_available",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "funding_candidate",
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1202,10 +1202,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
