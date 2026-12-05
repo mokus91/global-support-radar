@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-04T20:21:12+00:00",
+  "checked_at": "2026-12-05T02:38:48+00:00",
   "records_count": 313,
   "summary": {
     "connection_error": 32,
-    "http_error": 7,
+    "http_error": 9,
     "not_found": 2,
-    "reachable": 241,
+    "reachable": 239,
     "restricted": 31
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -283,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=f1534295-1dcc-4229-8ea5-fa1c2f7a3a12&ssb=10629299780&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=b347686b-dxzy-4701-b79f-b642ef87e8e1&ssk=botmanager_support@radware.com&ssm=58087109358803325102390524072044&ssn=742175c5f216ddbd81f748cc61b69450bfad8fe05570-ccf7-4958-912d9c&sso=dc2acc52-1b2207e7815a710bf4b8a744c74d3b81e928304de4cbf1c6&ssp=84612305291796420124179649107033119&ssq=30387881558322571119415583474932958839870&ssr=MTcyLjIxNC4xMDIuMjM2&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTY4YmQ0YmMtZWFiNi00ZmJiLWJhZTctZGNiN2JiMWJhNDAwMS0xNzk2NDE1NTgzNTgxMC0wMTAxYWEyNGYzMTg3MTQxZTA4MTAiLCJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwOGZlMDU1NzAtY2NmNy00OTU4LTljNTItMWIyMjA3ZTc4MTVhMS0xNzk2NDE1NTgzNTgxMC0wMDJlMjBhMThlMWJjMDdjNWJjMTAifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=48d96df4-8f4d-425a-880d-5a5da954447a&ssb=69078260037&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=7ace3fde-dxzy-4740-938a-82dd31459b24&ssk=botmanager_support@radware.com&ssm=87890753731658812104894243140550&ssn=eb0b62d64b393f4de6fa3ca23b57d907b078e7d0e00e-86e0-4c41-ab6a43&sso=168196ab-94911c0f9d0bf01cc27289b7cd7e8c6acde6c82affb3ac4d&ssp=90634613451796484610179643828413073&ssq=12595623823192556788638231601770562180183&ssr=MTQ1LjEzMi4xMDIuMTAz&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBlN2QwZTAwZS04NmUwLTRjNDEtYTZhYi05NDkxMWMwZjlkMGIxLTE3OTY0MzgyMzEzODcwLTAwMjg5YzdiY2ZkYmNjMGE5YTQxMCIsInV6bXgiOiI3ZmMwMDBiZDkwN2Y3NS1kYjFjLTRkMDgtOTg3Zi01ZTAyNmNhNjY5YzExLTE3OTY0MzgyMzEzODcwLTAxMGIzMjk4YmI3OTZiNTA3MDgxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -516,14 +516,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr/"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "hk-bud-fund",
@@ -1158,14 +1158,14 @@
     },
     {
       "id": "eu-national-funds-se",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "http_error",
+      "http_status": 307,
       "final_url": "https://eufonder.se/"
     },
     {
       "id": "se-eu-funds-single-portal",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "http_error",
+      "http_status": 307,
       "final_url": "https://eufonder.se/"
     },
     {
@@ -1560,7 +1560,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {

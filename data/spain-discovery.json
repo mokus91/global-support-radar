@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T20:21:59.628560+00:00",
+  "generated_at": "2026-12-05T02:39:40.316221+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 5,
+  "records_count": 6,
   "query_errors": [],
   "records": [
     {
@@ -36,6 +36,45 @@
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947036",
       "application_url": "https://seu.nautaran.org/catala/Tramites/10FAC0EDE0794DD59C621E04A3697F61.asp",
       "legal_bases_url": "https://www.nautaran.org/es/doc/ayudas-y-subvenciones-naut-aran-y-emds/ayudas-y-subvenciones-naut-aran/libre-concurrencia/subvenciones-de-libre-concurrencia-ejercicio-2026/",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "947027",
+      "country_code": "ES",
+      "title_original": "CAMPAÑA COMERCIAL FIESTAS DE NAVIDAD 2026-2027",
+      "coofficial_title": "CAMPANYA COMERCIAL FESTES DE NADAL 2026-2027",
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · BEGUES · AYUNTAMIENTO DE BEGUES",
+      "regions": [
+        "ES511 - Barcelona"
+      ],
+      "eligible_beneficiaries_original": [
+        "GRAN EMPRESA",
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-12-05",
+      "deadline": "2027-01-05",
+      "indefinite_open": false,
+      "total_call_budget": 10000,
+      "total_call_budget_original": 10000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "business"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947027",
+      "application_url": null,
+      "legal_bases_url": "https://tauler.seu-e.cat/detall?idEns=802070005&idEdicte=ANU20261204121603",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

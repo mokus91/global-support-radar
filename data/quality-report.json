@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-05T02:08:24.761434+00:00",
+  "generated_at": "2026-12-05T02:42:20.281189+00:00",
   "feeds_checked": 18,
-  "records_checked": 2197,
-  "expired_deadlines": 9,
+  "records_checked": 2192,
+  "expired_deadlines": 8,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2002,
+  "unverified_status": 1996,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 190,
-    "official_listing_candidate": 1919,
-    "unverified": 83,
-    "other": 5
+    "official_listing_candidate": 1918,
+    "unverified": 78,
+    "other": 6
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 190,
-    "needs_verification": 1998,
-    "expired_or_closed": 9
+    "needs_verification": 1994,
+    "expired_or_closed": 8
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 5,
+      "records": 6,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 531,
+      "records": 530,
       "procurement_candidates": 0,
-      "unverified": 531,
+      "unverified": 530,
       "api_window_candidates": 0,
-      "official_listing_candidates": 531,
+      "official_listing_candidates": 530,
       "historical_archive_records": 0
     },
     {
@@ -101,18 +101,18 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 8,
+      "records": 7,
       "procurement_candidates": 0,
-      "unverified": 8,
+      "unverified": 7,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 57,
+      "records": 53,
       "procurement_candidates": 0,
-      "unverified": 57,
+      "unverified": 53,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 5,
+      "records_count": 6,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 531,
+      "records_count": 530,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 8,
+      "records_count": 7,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 57,
+      "records_count": 53,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -368,12 +368,12 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 8
+      "records": 7
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 57
+      "records": 53
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 294
+      "records": 293
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -398,17 +398,17 @@
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 5
+      "records": 6
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 575
+      "records": 574
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 781
+      "records": 782
     }
   ],
   "review_queue_count": 50,
