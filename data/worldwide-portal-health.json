@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-05T14:23:45+00:00",
+  "checked_at": "2026-12-05T20:11:47+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 33,
-    "http_error": 10,
+    "connection_error": 35,
+    "http_error": 8,
     "not_found": 2,
     "reachable": 238,
     "restricted": 30
@@ -42,8 +42,9 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.moet.gov.ae/en/national-programme"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -220,8 +221,9 @@
     },
     {
       "id": "cn-shanghai-suishendui-business-policy-hub",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://english.shanghai.gov.cn/en-Business-BusinessFinancing/20260818/e878714f83c340bb93654b03ae299246.html"
     },
     {
       "id": "co-economia-popular-para-el-cambio",
@@ -281,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=90caadf0-c71e-4f08-bc80-7cbaf7b57118&ssb=67497216631&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=28251df5-dxzy-4498-839c-86c55848d001&ssk=botmanager_support@radware.com&ssm=62936356350865511108831878449147&ssn=bbdfae7d1193a50bef90ec5d47e5c7ef5859e1ec54c0-e3d4-478e-a04899&sso=634d9f75-dc0849fed470d0a4d44ff9f3bf2b5f27c2c4af691d383934&ssp=95646857281796468768179644955722855&ssq=92966088052821126069580528354980825881156&ssr=NC4xNTQuNzYuMTk=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwZTFlYzU0YzAtZTNkNC00NzhlLWFmNzUtZGMwODQ5ZmVkNDcwMS0xNzk2NDgwNTI4Njc4MC0wMDI3NjBjYzRkMGE1YmI1MTZkMTAiLCJ1em14IjoiN2ZjMDAwOGQxOTc3NWYtNjVmMy00ZjM0LThhNzYtNDIyZGNjNmMxN2ZhMS0xNzk2NDgwNTI4Njc4MC0wMTBkNWQzM2NlZWVkYWQ1ZjI2MTAifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=4f431993-bf45-49a4-bbab-ebb1fa546a55&ssb=45143284461&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=4f7107c4-dxzy-4228-983a-52d5f4798699&ssk=botmanager_support@radware.com&ssm=27429250159311236104523700820578&ssn=5f73694578191304f419044cb42ede69c3d186ec76b4-db66-4fac-ba03c0&sso=7c3ccdfc-123c065942293769f80dd2e539ad6df57f0d786413783543&ssp=72041687521796513014179655989073993&ssq=05884360140846096924101408075964014825277&ssr=MTMuODguNjAuMTE2&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwidXpteCI6IjdmYzAwMDg1NTE4YTkwLTUzOTUtNDhmMi1hMTNmLTEwOWZiZDc2ODQ4NTEtMTc5NjUwMTQwODU5NDAtMDEwMTc0MWJiOTBjNDhiN2JlZDEwIiwiX191em1mIjoiN2Y5MDAwODZlYzc2YjQtZGI2Ni00ZmFjLWJkZmMtMTIzYzA2NTk0MjI5MS0xNzk2NTAxNDA4NTk0MC0wMDJhYjZhNTdiZTBkMWUyMzY3MTAifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -355,9 +357,8 @@
     },
     {
       "id": "eu-access-finance",
-      "status": "http_error",
-      "http_status": 500,
-      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "eu-funding-guide",
@@ -515,14 +516,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr/"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "hk-bud-fund",
@@ -885,7 +886,7 @@
     {
       "id": "ng-smedan-adep-agribusiness-support",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://smedan.gov.ng/our-programs/adep/"
     },
     {
@@ -1139,8 +1140,8 @@
     },
     {
       "id": "sa-social-development-bank-business",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "http_error",
+      "http_status": 503,
       "final_url": "https://www.sdb.gov.sa/en/facilities-financing/"
     },
     {
@@ -1157,14 +1158,14 @@
     },
     {
       "id": "eu-national-funds-se",
-      "status": "http_error",
-      "http_status": 307,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://eufonder.se/"
     },
     {
       "id": "se-eu-funds-single-portal",
-      "status": "http_error",
-      "http_status": 307,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://eufonder.se/"
     },
     {
@@ -1383,9 +1384,8 @@
     },
     {
       "id": "za-agriculture-land-support-programmes",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://www.gov.za/zu/issues/land-and-agriculture"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "za-dsbd-msme-support-programmes",
@@ -1394,9 +1394,8 @@
     },
     {
       "id": "za-incentives",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://www.gov.za/services/business-incentives"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "za-sassa",
@@ -1418,9 +1417,8 @@
     },
     {
       "id": "za-social-grants",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://www.gov.za/services/services-residents/grants"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "zm-constituency-development-fund-grants-loans",
@@ -1559,7 +1557,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1613,13 +1611,13 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
       "id": "pl-social-assistance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/gov/skorzystaj-z-pomocy-spolecznej"
     },
     {
