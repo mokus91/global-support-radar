@@ -1,55 +1,63 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T02:42:20+00:00",
-  "events_count": 4,
+  "generated_at": "2026-12-05T08:33:01+00:00",
+  "events_count": 7,
   "events": [
     {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:947027",
-      "title": "CAMPAÑA COMERCIAL FIESTAS DE NAVIDAD 2026-2027",
-      "detected_at": "2026-12-05T02:42:20+00:00"
-    },
-    {
       "type": "removed_from_feed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:16301competitive_callen",
-      "title": "ZMINA:Resilience. Second call for co-creation funding of international cooperation projects",
-      "detected_at": "2026-12-05T02:42:20+00:00",
+      "feed": "us-grants-discovery.json",
+      "key": "id:355439",
+      "title": "NIH Research Software Engineer (RSE) Award (R50 Clinical Trials Not Allowed)",
+      "detected_at": "2026-12-05T08:33:01+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "changed",
+      "type": "removed_from_feed",
       "feed": "us-grants-discovery.json",
-      "key": "id:364134",
-      "title": "Residential Services for Unaccompanied Alien Children",
-      "before": {
-        "status": "posted",
-        "deadline": "2026-12-29",
-        "title": "Residential Services for Unaccompanied Alien Children"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-01-04",
-        "title": "Residential Services for Unaccompanied Alien Children"
-      },
-      "detected_at": "2026-12-05T02:42:20+00:00"
+      "key": "id:361876",
+      "title": "Specialty Crop Multi-State Grant Program 2026",
+      "detected_at": "2026-12-05T08:33:01+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "changed",
+      "type": "removed_from_feed",
       "feed": "us-grants-discovery.json",
-      "key": "id:363861",
-      "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
-      "before": {
-        "status": "forecasted",
-        "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-02-03",
-        "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)"
-      },
-      "detected_at": "2026-12-05T02:42:20+00:00"
+      "key": "id:363734",
+      "title": "Solar System Exploration Research Virtual Institute Cooperative Agreement Notice-5 (SSERVI CAN-5)",
+      "detected_at": "2026-12-05T08:33:01+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:348375",
+      "title": "Centers of Research Excellence in Science and Technology (CREST)",
+      "detected_at": "2026-12-05T08:33:01+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:363759",
+      "title": "ROSES 2025: A.16 Cryosphere",
+      "detected_at": "2026-12-05T08:33:01+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364176",
+      "title": "Cooperative Agreement for affiliated Partner with the Great Rivers Cooperative Ecosystem Studies Unit",
+      "detected_at": "2026-12-05T08:33:01+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:353055",
+      "title": "BRAIN Initiative: Preclinical Proof of Concept for Novel Recording and Modulation Technologies in the Human CNS (R18 - Clinical Trial Not Allowed)",
+      "detected_at": "2026-12-05T08:33:01+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."

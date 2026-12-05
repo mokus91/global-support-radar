@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-05T02:38:48+00:00",
+  "checked_at": "2026-12-05T08:28:23+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 32,
-    "http_error": 9,
+    "connection_error": 34,
+    "http_error": 7,
     "not_found": 2,
     "reachable": 239,
     "restricted": 31
@@ -283,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=48d96df4-8f4d-425a-880d-5a5da954447a&ssb=69078260037&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=7ace3fde-dxzy-4740-938a-82dd31459b24&ssk=botmanager_support@radware.com&ssm=87890753731658812104894243140550&ssn=eb0b62d64b393f4de6fa3ca23b57d907b078e7d0e00e-86e0-4c41-ab6a43&sso=168196ab-94911c0f9d0bf01cc27289b7cd7e8c6acde6c82affb3ac4d&ssp=90634613451796484610179643828413073&ssq=12595623823192556788638231601770562180183&ssr=MTQ1LjEzMi4xMDIuMTAz&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBlN2QwZTAwZS04NmUwLTRjNDEtYTZhYi05NDkxMWMwZjlkMGIxLTE3OTY0MzgyMzEzODcwLTAwMjg5YzdiY2ZkYmNjMGE5YTQxMCIsInV6bXgiOiI3ZmMwMDBiZDkwN2Y3NS1kYjFjLTRkMDgtOTg3Zi01ZTAyNmNhNjY5YzExLTE3OTY0MzgyMzEzODcwLTAxMGIzMjk4YmI3OTZiNTA3MDgxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
+      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -762,13 +762,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -1158,14 +1158,14 @@
     },
     {
       "id": "eu-national-funds-se",
-      "status": "http_error",
-      "http_status": 307,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://eufonder.se/"
     },
     {
       "id": "se-eu-funds-single-portal",
-      "status": "http_error",
-      "http_status": 307,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://eufonder.se/"
     },
     {
@@ -1476,15 +1476,13 @@
     },
     {
       "id": "na-ssc-development-fund-bursary-internship-2026",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://df.ssc.org.na/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "na-ssc-csr-community-project-fund-2026",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://csr.ssc.org.na/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "de-federal-funding-database",

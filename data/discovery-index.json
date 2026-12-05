@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T02:39:03.527135+00:00",
+  "generated_at": "2026-12-05T08:28:33.340507+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 186,
+  "discovered_datasets_count": 183,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -56,6 +56,14 @@
       "title": "[Challenge 4] Energy Efficiency & Public Buildings",
       "url": "https://www.data.gouv.fr/datasets/defi-4-efficacite-energetique-batiments-publics",
       "query": "energy efficiency support",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "[F1] ÜZLETI KERESÉS",
+      "url": "https://data.gov.gr/dataset/st1-anazhthsh-epixeirhsewn",
+      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -135,14 +143,6 @@
     {
       "title": "AGRICULTURAL PR",
       "url": "http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-ea56a9e6-f60f-4a84-bbd4-01b2f39ca536",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "AKVAKULTÚRA-EGYSÉGEK – N. AEGEAN MEZŐGAZDASÁGI ÜGYEKÉRT FELELŐS IGAZGATÓSÁG – RÉSZLETEK 2026",
-      "url": "https://data.gov.gr/dataset/monades-ydatokalliergeion-dieythynsi-agrotikon-ypotheseon-v-aigaioy-stoicheia-2026",
       "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -349,14 +349,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Data from European-funded projects retrieved from Funding and Tenders",
-      "url": "https://www.data.gouv.fr/datasets/donnees-des-projets-finances-par-leurope-recuperees-du-site-funding-and-tenders",
-      "query": "business funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Dataset Grants",
       "url": "https://www.data.gouv.fr/datasets/jeu-de-donnees-subventions",
       "query": "government grants",
@@ -367,14 +359,6 @@
     {
       "title": "Degree programmes",
       "url": "https://dati.unibo.it/dataset/8cbba6bd-1686-4828-b223-6f4dab477434#",
-      "query": "public support programmes",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "EDA43 - Early Start Pre-school Programmes",
-      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/EDA43/JSON-stat/2.0/en",
       "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -415,6 +399,14 @@
     {
       "title": "Energy Efficiency Action Plan (EEAP): glazing",
       "url": "http://walstat.iweps.be/walstat-catalogue.php?indicateur_id=811400&ordre=15#",
+      "query": "energy efficiency support",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Energy Efficiency Action Plan (EEAP): insulation",
+      "url": "http://walstat.iweps.be/walstat-catalogue.php?indicateur_id=811400&ordre=13#",
       "query": "energy efficiency support",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -469,14 +461,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Energy Efficiency Label Named Authority List",
-      "url": "https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/energy-efficiency-label",
-      "query": "energy efficiency support",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Energy Efficiency Public Buildings",
       "url": "https://dati.regione.umbria.it/dataset/efficientamento_energetico_edifici_pubblici#",
       "query": "energy efficiency support",
@@ -519,14 +503,6 @@
     {
       "title": "FSS - Scholarship students by grade and by training sector",
       "url": "https://data.iledefrance.fr/explore/dataset/fss_-_etudiants_boursiers_par_echelon_et_par_secteur_de_formation/",
-      "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "FSS — Scholarship students by level and sector of training",
-      "url": "https://www.data.gouv.fr/datasets/fss-etudiants-boursiers-par-echelon-et-par-secteur-de-formation-idf",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -648,6 +624,14 @@
       "title": "Guide to Scholarships-Awards-Grants of Public Benefit Properties",
       "url": "https://www1.gsis.gr/gspp/dhpe/faces/adf.task-flow?adf.tfDoc=%2FWEB-INF%2Fodhgos-task-flow.xml&adf.tfId=odhgos-task-flow",
       "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "HATÁROZAT A NEMZETI/EGYÜTT FINANSZÍROZOTT KÖRNYEZETEKRE VONATKOZÓ PROJEKTEK FINANSZÍROZÁSÁNAK FELOSZTÁSÁRÓL",
+      "url": "https://data.gov.gr/dataset/apofash-katanomhs-xrhmatodothshs-se-erga-e8nikoy-skeloys-sygxrhmatodotoymenoy-skeloys",
+      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -781,14 +765,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Ile-de-France Mobilités Grants",
-      "url": "https://data.iledefrance-mobilites.fr/explore/dataset/subventions-2017/",
-      "query": "government grants",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Inventories of subsidies - Actiris",
       "url": "https://datastore.brussels/web/data/dataset/3a9a6fc0-375d-4bca-aa64-3e226520f557",
       "query": "subsidies",
@@ -912,14 +888,6 @@
       "title": "Inventory of subventions - Etterbeek",
       "url": "https://datastore.brussels/web/data/dataset/f5a2ea96-88e2-4ec7-82ae-ade6e47ee930",
       "query": "subsidies",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "IPA03 - Structural business statistics",
-      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/IPA03/JSON-stat/2.0/en",
-      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -1080,6 +1048,14 @@
       "title": "Otwarte Dane - Programy Wsparcia - Automatyczny - Dane z iPFRON+",
       "url": "https://dane.gov.pl/pl/dataset/2873,otwarte-dane-programy-wsparcia-dane-z-ipfron",
       "query": "public support programmes",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "PACA4JOB Business Events",
+      "url": "https://www.data.gouv.fr/datasets/paca4job-business-events",
+      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
