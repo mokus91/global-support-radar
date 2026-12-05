@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T07:43:30.602403+00:00",
+  "generated_at": "2026-12-05T07:31:12.728119+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 21,
-  "pending_review": 167,
+  "new_candidates": 23,
+  "pending_review": 190,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 3,
+      "fetched": 6,
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 40,
+      "fetched": 42,
       "status": "ok"
     },
     {
@@ -67,6 +67,384 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "bb90bc90b04741b461a1",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Cosmetics Sandbox – Bioengineered Ingredients",
+      "url": "https://www.gov.uk/guidance/cosmetics-sandbox-bioengineered-ingredients",
+      "published_at": "2026-12-05T00:01:00+00:00",
+      "summary": "This is OPSS' first sandbox and is designed to support businesses developing innovative cosmetic ingredients using bioengineering approaches.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "afc9794f4552bd85accc",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada announces investment with PACCAR to strengthen heavy-duty truck manufacturing in Quebec",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-announces-investment-with-paccar-to-strengthen-heavy-duty-truck-manufacturing-in-quebec.html",
+      "published_at": "2026-12-04T21:16:29+00:00",
+      "summary": "Investment will modernize production lines, support new truck models and support auto sector jobs",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "5adc95f1577e98423bbc",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Build Canada Homes announces Builders for Griesbach’s Direct Build sites advancing housing delivery on public lands in Edmonton",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/build-canada-homes-announces-builders-for-griesbachs-direct-build-sites-advancing-housing-delivery-on-public-lands-in-edmonton.html",
+      "published_at": "2026-12-04T21:04:39+00:00",
+      "summary": "Build Canada Homes (BCH) announced Hopewell Residential as the proponent for Stage 1 and Synergy Projects Ltd. as the proponents for Stage 29 for Build Canada Homes’s Direct Build sites at the Village at Griesbach, marking a milestone in efforts to increase housing supply and affordability in Edmonton.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "64d8ff4f9eeed23ee12d",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Federal Government maintains Electric Vehicle Affordability Program incentive amounts in 2027",
+      "url": "https://www.canada.ca/en/transport-canada/news/2026/12/federal-government-maintains-electric-vehicle-affordability-program-incentive-amounts-in-2027.html",
+      "published_at": "2026-12-04T20:41:40+00:00",
+      "summary": "The Electric Vehicle Affordability Program (EVAP) has made acquiring an electric vehicle in Canada significantly easier and more affordable. EVAP is expected to receive well over 100,000 claims this year, enabling Canadians to save on the upfront cost of an electric vehicle, supporting Canada’s transition to a more sustainable transportation future.",
+      "matched_keywords": [
+        "support",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "978c33fed10af158c03f",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Backgrounder: Government of Canada supports growth of Saskatchewan forest sector",
+      "url": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/backgrounder-government-of-canada-supports-growth-of-saskatchewan-forest-sector.html",
+      "published_at": "2026-12-04T20:30:00+00:00",
+      "summary": "Backgrounder: Government of Canada supports growth of Saskatchewan forest sector",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "2ff57c27b856a5dd70fa",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada supports growth of Saskatchewan forest sector",
+      "url": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-supports-growth-of-saskatchewan-forest-sector.html",
+      "published_at": "2026-12-04T20:30:00+00:00",
+      "summary": "PrairiesCan is providing funding to diversify wood products and expand sawmill capacity in northern Saskatchewan",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "5bbcd811ac4472a0ac1d",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada supports Mikuniss Collection in developing its new ÉCONOMUSÉE® experience",
+      "url": "https://www.canada.ca/en/economic-development-quebec-regions/news/2026/12/government-of-canada-supports-mikuniss-collection-in-developing-its-new-economusee-experience.html",
+      "published_at": "2026-12-04T20:28:00+00:00",
+      "summary": "Mashteuiatsh business receives $96,000 in funding from CED.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "5db1e4b7de269dca8db5",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Joly to announce support for Canada’s automobile industry",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-to-announce-support-for-canadas-automobile-industry0.html",
+      "published_at": "2026-12-04T19:30:06+00:00",
+      "summary": "The Honourable Mélanie Joly, Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions, will announce funding to support auto manufacturing in Sainte-Thérèse, Quebec.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "348378dbf912e2a2a801",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada supports CEMR to help SMEs in MRC du Domaine-du-Roy and MRC de Maria-Chapdelaine",
+      "url": "https://www.canada.ca/en/economic-development-quebec-regions/news/2026/12/government-of-canada-supports-cemr-to-help-smes-in-mrc-du-domaine-du-roy-and-mrc-de-maria-chapdelaine.html",
+      "published_at": "2026-12-04T18:28:00+00:00",
+      "summary": "Organization in Dolbeau-Mistassini, Quebec, receives $222,000 in funding from CED.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "87ad34cdfba6ee02f2d5",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Building Canada strong by investing in the Yarmouth Golf and Curling Centre",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-yarmouth-golf-and-curling-centre.html",
+      "published_at": "2026-12-04T18:15:23+00:00",
+      "summary": "Building a strong Canada starts with investing in the modern and reliable infrastructure that makes it possible to increase housing supply and create resilient communities.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "86e40a7a814aafaf9aac",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Parliamentary Secretary Noormohamed highlights Government of Canada investments from Budget 2026: Masters of our destiny to support a healthy and secure future",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/parliamentary-secretary-noormohamed-highlights-government-of-canada-investments-from-budget-2026-masters-of-our-destiny-to-support-a-healthy-and-se.html",
+      "published_at": "2026-12-04T18:15:17+00:00",
+      "summary": "In a world reshaped by geopolitical competition, protectionism and rapidly evolving technologies, Canada stands apart.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "22a1356e5b58da2c78db",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Chancellor ends ‘decades-long injustice’ for former miners with £1.2bn pension scheme transfer",
+      "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
+      "published_at": "2026-12-04T17:18:29+00:00",
+      "summary": "Thousands of former mineworkers and their families are set to benefit from an agreement to transfer £1.2 billion to the Mineworkers’ Pension Scheme.",
+      "matched_keywords": [
+        "benefit",
+        "pension",
+        "scheme"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "bd90832211b92a19ad78",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Industry leaders join £35m Government drive to back the next generation of young entrepreneurs",
+      "url": "https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs",
+      "published_at": "2026-12-04T17:08:37+00:00",
+      "summary": "Budding entrepreneurs supported from first idea to first customer through Young Entrepreneurs Allowance and a new Youth Business Skills Partnership",
+      "matched_keywords": [
+        "support",
+        "allowance"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "8328cae5f200d33187e4",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Build Canada Homes supports Edmonton's largest Indigenous-led affordable housing developments",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/build-canada-homes-supports-edmontons-largest-indigenous-led-affordable-housing-developments.html",
+      "published_at": "2026-12-04T16:56:40+00:00",
+      "summary": "Through Build Canada Homes, the Government of Canada is taking action to increase housing supply and accelerate the construction of affordable homes for Canadians.",
+      "matched_keywords": [
+        "support",
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "7e36f62892a7df9c0806",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Official Statistics: Measures from the adult social care outcomes framework, England: 2025 to 2026",
+      "url": "https://www.gov.uk/government/statistics/announcements/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026",
+      "published_at": "2026-12-04T16:52:24+00:00",
+      "summary": "Findings from ASCOF, which measures how well care services achieve outcomes including quality of life and whether long-term support needs are being met. Due to a processing error and client level data (CLD) needing further quality assurance, we will publish the 6 CLD-based metrics (ASCOF 2A, 2B, 2C, 2D, 2E and 3D) at a later date. If you have any questions, contact asc.statistics@dhsc.gov.uk.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "eb77a133814b6ef3bfd0",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Guidance: Timber certification schemes (Category A evidence): evaluation criteria",
+      "url": "https://www.gov.uk/government/publications/timber-certification-schemes-category-a-evidence-evaluation-criteria",
+      "published_at": "2026-12-04T16:33:48+00:00",
+      "summary": "This framework sets out how we review schemes approved as ‘Category A evidence’ to check for compliance.",
+      "matched_keywords": [
+        "scheme"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "9b653e0aeb36a2b61a56",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Statutory guidance: Allergy safety in schools",
+      "url": "https://www.gov.uk/government/publications/allergy-safety-in-schools",
+      "published_at": "2026-12-04T16:27:00+00:00",
+      "summary": "Statutory guidance about the support that pupils with allergies must receive in schools.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "9ae729c71dfbc28710cc",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Fifteen businesses in Peel Region receive Government of Canada support to modernize operations, strengthen supply chain resilience and accelerate growth",
+      "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "published_at": "2026-12-04T16:08:54+00:00",
+      "summary": "Today, the Honourable Ruby Sahota, Secretary of State for Combating Crime, and Member of Parliament for Brampton North—Caledon, on behalf of the Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario (FedDev Ontario), announced a combined investment of over $23 million to support 15 businesses and organizations across Peel Region.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "df72bb5a68683af8c592",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada supports growth and competitiveness in Peel Region",
+      "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/government-of-canada-supports-growth-and-competitiveness-in-peel-region.html",
+      "published_at": "2026-12-04T16:08:42+00:00",
+      "summary": "FedDev Ontario invests over $23 million in 15 businesses and organizations to modernize operations, strengthen supply chain resilience and accelerate growth.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "4211f8e16bc041588735",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada strengthens access to oral health care in Saskatchewan",
+      "url": "https://www.canada.ca/en/health-canada/news/2026/12/government-of-canada-strengthens-access-to-oral-health-care-in-saskatchewan.html",
+      "published_at": "2026-12-04T15:20:00+00:00",
+      "summary": "Today, the Honourable Buckley Belanger, Secretary of State for Rural Development, on behalf of the Honourable Marjorie Michel, Minister of Health, announced more than $1.4 million in funding for two Oral Health Access Fund (OHAF) projects in Saskatchewan to strengthen access to dental care.",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "6ac063e37ac95fc898cd",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Federal and provincial governments invest in the Lake Milo Trail in Yarmouth",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-and-provincial-governments-invest-in-the-lake-milo-trail-in-yarmouth.html",
+      "published_at": "2026-12-04T15:15:13+00:00",
+      "summary": "Yarmouth County is becoming more connected, accessible, and pedestrian and cyclist friendly after an investment of more than $10.1 million from the federal, provincial, and municipal governments that will support active transportation in the community.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "68d32d8beb09341d6915",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada invests in Ontario’s electricity grid to enhance reliability and efficiency",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-ontarios-electricity-grid-to-enhance-reliability-and-efficiency.html",
+      "published_at": "2026-12-04T15:00:57+00:00",
+      "summary": "Today, the Honourable John Zerucelli, Secretary of State for Labour, announced nearly $9 million in funding from Natural Resources Canada’s Smart Renewables and Electrification Pathways Program (SREPs) to modernize Ontario’s electricity system.",
+      "matched_keywords": [
+        "funding",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "13bf6dbb6ea08565971d",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Fisheries and Oceans Canada authorizes the extension of the Atlantic Halibut Scientific Fishery Project in the Saguenay Fjord",
+      "url": "https://www.canada.ca/en/fisheries-oceans/news/2026/12/fisheries-and-oceans-canada-authorizes-the-extension-of-the-atlantic-halibut-scientific-fishery-project-in-the-saguenay-fjord.html",
+      "published_at": "2026-12-04T14:05:17+00:00",
+      "summary": "(La Baie, Quebec) – A better understanding of fish populations helps support informed decisions that promote both resource conservation and the prosperity of the communities that depend on them. Fisheries and Oceans Canada (DFO) supports collaborative initiatives that draw on local expertise.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "569d4b454c84aa35d4e5",
       "country_code": "GB",
