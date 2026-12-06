@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-05T20:11:47+00:00",
+  "checked_at": "2026-12-06T02:25:57+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 35,
-    "http_error": 8,
+    "connection_error": 32,
+    "http_error": 7,
     "not_found": 2,
-    "reachable": 238,
-    "restricted": 30
+    "reachable": 244,
+    "restricted": 28
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -283,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=4f431993-bf45-49a4-bbab-ebb1fa546a55&ssb=45143284461&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=4f7107c4-dxzy-4228-983a-52d5f4798699&ssk=botmanager_support@radware.com&ssm=27429250159311236104523700820578&ssn=5f73694578191304f419044cb42ede69c3d186ec76b4-db66-4fac-ba03c0&sso=7c3ccdfc-123c065942293769f80dd2e539ad6df57f0d786413783543&ssp=72041687521796513014179655989073993&ssq=05884360140846096924101408075964014825277&ssr=MTMuODguNjAuMTE2&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwidXpteCI6IjdmYzAwMDg1NTE4YTkwLTUzOTUtNDhmMi1hMTNmLTEwOWZiZDc2ODQ4NTEtMTc5NjUwMTQwODU5NDAtMDEwMTc0MWJiOTBjNDhiN2JlZDEwIiwiX191em1mIjoiN2Y5MDAwODZlYzc2YjQtZGI2Ni00ZmFjLWJkZmMtMTIzYzA2NTk0MjI5MS0xNzk2NTAxNDA4NTk0MC0wMDJhYjZhNTdiZTBkMWUyMzY3MTAifQ=="
+      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -618,14 +618,14 @@
     },
     {
       "id": "eu-national-funds-it",
-      "status": "restricted",
-      "http_status": 403,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://opencoesione.gov.it/it/"
     },
     {
       "id": "it-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://opencoesione.gov.it/it/"
     },
     {
@@ -886,7 +886,7 @@
     {
       "id": "ng-smedan-adep-agribusiness-support",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://smedan.gov.ng/our-programs/adep/"
     },
     {
@@ -1140,8 +1140,8 @@
     },
     {
       "id": "sa-social-development-bank-business",
-      "status": "http_error",
-      "http_status": 503,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://www.sdb.gov.sa/en/facilities-financing/"
     },
     {
@@ -1384,8 +1384,9 @@
     },
     {
       "id": "za-agriculture-land-support-programmes",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.za/zu/issues/land-and-agriculture"
     },
     {
       "id": "za-dsbd-msme-support-programmes",
@@ -1394,8 +1395,9 @@
     },
     {
       "id": "za-incentives",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.za/services/business-incentives"
     },
     {
       "id": "za-sassa",
@@ -1417,8 +1419,9 @@
     },
     {
       "id": "za-social-grants",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.za/services/services-residents/grants"
     },
     {
       "id": "zm-constituency-development-fund-grants-loans",
@@ -1498,7 +1501,7 @@
     {
       "id": "de-family-portal",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://familienportal.de/"
     },
     {
@@ -1611,7 +1614,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
