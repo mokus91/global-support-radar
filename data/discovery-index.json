@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T02:26:08.236178+00:00",
+  "generated_at": "2026-12-06T08:25:54.666196+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 186,
+  "discovered_datasets_count": 183,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -117,14 +117,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "A KÖRFORGALMI MEZŐGAZDASÁGI GYÓGYSZERKEZETI KERESKEDELMI TÁROLÁS TÁBLÁZATA",
-      "url": "https://data.gov.gr/dataset/http-www-pnai-gov-gr",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "A MEZŐGAZDASÁGI GYÓGYSZERÉSZETI ÁRUOSZTÁLYOK NYILVÁNTARTÁSBA VÉTELE FTIÓTIÁBAN",
       "url": "https://data.gov.gr/dataset/eggrafh-sto-mhtrwo-katasthmatwn-gewrgikwn-farmakwn-pe-f8iwtidas",
       "query": "agricultural funding",
@@ -133,7 +125,7 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Advertising medium line Vienna",
+      "title": "Advertising medium Punkt Wien",
       "url": "https://www.data.gv.at/infos/geowebservices-potenzial-besser-nutzen/",
       "query": "public support programmes",
       "source_id": "eu-data",
@@ -312,14 +304,6 @@
       "title": "Communal fund agricultural census in Corsica",
       "url": "https://georchestra.ac-corse.fr/geoserver/wfs?service=wfs&REQUEST=getcapabilities",
       "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Comparison of cities - Business 2022",
-      "url": "https://open-data.dortmund.de/explore/dataset/stadtevergleich-gewerbe-2022/",
-      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -509,14 +493,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "FSS — Scholarship students by level and sector of training",
-      "url": "https://www.data.gouv.fr/datasets/fss-etudiants-boursiers-par-echelon-et-par-secteur-de-formation-idf",
-      "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "FVG University Scholarships",
       "url": "https://www.dati.gov.it/view-dataset/dataset_id/borse-di-studio-universitarie-fvg#",
       "query": "scholarships",
@@ -679,14 +655,6 @@
     {
       "title": "HOUSING - Evolution_number",
       "url": "https://www.data.gouv.fr/datasets/logement-evolution-nombre",
-      "query": "housing assistance",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "HOUSING - Number_pieces",
-      "url": "https://www.data.gouv.fr/datasets/logement-nombre-pieces",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1271,6 +1239,14 @@
     {
       "title": "Scholarships for reimbursement of expenses",
       "url": "https://www.dati.gov.it/view-dataset/dataset_id/borse-di-studio-per-rimborso-spese#",
+      "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Scholarships for university students of Lazio",
+      "url": "http://dati.lazio.it/catalog/dataset/d3a64343-4f62-4052-8924-fd0dadb3f961#",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",

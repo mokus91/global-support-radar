@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-06T07:54:26.249377+00:00",
+  "generated_at": "2026-12-06T08:29:20.639144+00:00",
   "feeds_checked": 18,
-  "records_checked": 2227,
-  "expired_deadlines": 2,
+  "records_checked": 2189,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2031,
+  "unverified_status": 1993,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 190,
-    "official_listing_candidate": 1911,
-    "unverified": 120,
+    "official_listing_candidate": 1910,
+    "unverified": 83,
     "other": 6
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 190,
-    "needs_verification": 2035,
-    "expired_or_closed": 2
+    "needs_verification": 1998,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 19,
+      "records": 8,
       "procurement_candidates": 0,
-      "unverified": 19,
+      "unverified": 8,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 83,
+      "records": 57,
       "procurement_candidates": 0,
-      "unverified": 83,
+      "unverified": 57,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1349,
+      "records": 1348,
       "procurement_candidates": 0,
-      "unverified": 1349,
+      "unverified": 1348,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1349,
+      "official_listing_candidates": 1348,
       "historical_archive_records": 0
     },
     {
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 19,
+      "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 83,
+      "records_count": 57,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1349,
+      "records_count": 1348,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -368,12 +368,12 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 19
+      "records": 8
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 83
+      "records": 57
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -408,7 +408,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 775
+      "records": 774
     }
   ],
   "review_queue_count": 50,
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 32,
+  "diagnostic_missing_urls": 31,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

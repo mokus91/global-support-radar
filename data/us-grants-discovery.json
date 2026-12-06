@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T02:28:10.435941+00:00",
+  "generated_at": "2026-12-06T08:27:44.750008+00:00",
   "source_id": "us-grants-gov",
   "source_url": "https://www.grants.gov/",
   "api_url": "https://api.grants.gov/v1/api/search2",
   "purpose": "Posted and forecasted federal funding opportunities returned by the official public Grants.gov API. Forecasted items are not presented as currently open application windows. Posted status, deadlines, funding amounts and eligibility must be checked on each official detail page; the API search result alone does not verify applicant eligibility.",
-  "total_available": 1349,
-  "records_count": 1349,
+  "total_available": 1348,
+  "records_count": 1348,
   "records": [
     {
       "id": "355824",
@@ -26703,26 +26703,6 @@
       "amount_verified": false,
       "category_codes": [],
       "official_url": "https://www.grants.gov/search-results-detail/359656",
-      "source_id": "us-grants-gov",
-      "record_type": "official-api-discovery-candidate",
-      "verification_status": "unverified"
-    },
-    {
-      "id": "356620",
-      "title": "Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)",
-      "identifier": "PAR-25-020",
-      "agency": "HHS-NIH11",
-      "open_date": "2024-10-02",
-      "start_date": "2024-10-02",
-      "deadline": "2026-12-05",
-      "country_code": "US",
-      "source_language": "en",
-      "status": "posted",
-      "application_window_status": "posted_status_requires_detail_page_check",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "category_codes": [],
-      "official_url": "https://www.grants.gov/search-results-detail/356620",
       "source_id": "us-grants-gov",
       "record_type": "official-api-discovery-candidate",
       "verification_status": "unverified"
