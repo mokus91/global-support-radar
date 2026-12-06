@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T07:31:12.728119+00:00",
+  "generated_at": "2026-12-06T07:30:11.038760+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 23,
-  "pending_review": 190,
+  "new_candidates": 3,
+  "pending_review": 193,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 6,
+      "fetched": 4,
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 42,
+      "fetched": 43,
       "status": "ok"
     },
     {
@@ -67,6 +67,38 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "334908a376b464439b44",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Secretary of State van Koeverden to announce strengthened support for Canadian Deaf Sports Association",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/secretary-of-state-van-koeverden-to-announce-strengthened-support-for-canadian-deaf-sports-association.html",
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "summary": "Team Canada is preparing to compete at the 21st Winter Deaflympics, taking place from January 15 to 24, 2027 in Innsbruck, Seefeld and Tyrol, Austria.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "b0c3342b7d52d8e23af8",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation",
+      "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "published_at": "2026-12-05T09:00:03+00:00",
+      "summary": "New funding for eleven firms to help turn cutting-edge quantum research into game-changing technology",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "bb90bc90b04741b461a1",
       "country_code": "GB",
@@ -257,6 +289,24 @@
       "title": "Chancellor ends ‘decades-long injustice’ for former miners with £1.2bn pension scheme transfer",
       "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
       "published_at": "2026-12-04T17:18:29+00:00",
+      "summary": "Thousands of former mineworkers and their families are set to benefit from an agreement to transfer £1.2 billion to the Mineworkers’ Pension Scheme.",
+      "matched_keywords": [
+        "benefit",
+        "pension",
+        "scheme"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "d751b1522a8840073058",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Chancellor ends ‘decades-long injustice’ for former miners with £1.2bn pension scheme transfer",
+      "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
+      "published_at": "2026-12-04T17:18:00+00:00",
       "summary": "Thousands of former mineworkers and their families are set to benefit from an agreement to transfer £1.2 billion to the Mineworkers’ Pension Scheme.",
       "matched_keywords": [
         "benefit",
