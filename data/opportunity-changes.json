@@ -1,16 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T08:29:20+00:00",
-  "events_count": 1,
-  "events": [
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:356620",
-      "title": "Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)",
-      "detected_at": "2026-12-06T08:29:20+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    }
-  ],
+  "generated_at": "2026-12-06T14:23:00+00:00",
+  "events_count": 0,
+  "events": [],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."
 }
