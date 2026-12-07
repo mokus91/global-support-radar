@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T07:30:11.038760+00:00",
+  "generated_at": "2026-12-07T07:54:14.655623+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 3,
-  "pending_review": 193,
+  "new_candidates": 4,
+  "pending_review": 197,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
@@ -67,6 +67,71 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "121a9c6873725729ba46",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Guidance: Implementing the Concordat to Support Research Integrity within government",
+      "url": "https://www.gov.uk/government/publications/implementing-the-concordat-to-support-research-integrity-within-government",
+      "published_at": "2026-12-07T06:56:13+00:00",
+      "summary": "Guidance requiring all government research to be conducted in accordance with the Concordat to Support Research Integrity, which is a national framework for good research conduct and its governance.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "5806feafe03c31bf4133",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Ukraine's air force gets stronger with specialist UK training as Defence Secretary welcomes President Zelenskyy to RAF Brize Norton",
+      "url": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
+      "published_at": "2026-12-06T17:13:50+00:00",
+      "summary": "The next generation of Ukrainian military pilots are being trained with specialist RAF support, as the Defence Secretary welcomes President Zelenskyy to RAF Brize Norton today.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "7986eabb2dc0214a2cc1",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada and New Brunswick invest in essential wastewater infrastructure to support more housing in Bois-Joli",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-new-brunswick-invest-in-essential-wastewater-infrastructure-to-support-more-housing-in-bois-joli.html",
+      "published_at": "2026-12-06T15:15:00+00:00",
+      "summary": "Guillaume Deschênes-Thériault, Member of Parliament for Madawaska—Restigouche, the Honourable Gilles LePage, Minister of Environment and Climate Change and Minister responsible for the Regional Development Corporation, and His Worship Mario Pelletier, Mayor of the Village of Bois-Joli, announced a joint investment of more than $528,000 through the Canada Housing Infrastructure Fund (CHIF) Provincial and Territorial Agreement stream to improve the essential wastewater infrastructure needed to build more homes, faster. This investment will enable the development of 24 new housing units, including a planned 12-unit residential building.",
+      "matched_keywords": [
+        "support",
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "441e4334382e1496b6eb",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada supports Coopérative Radio Restigouche in its efforts to promote the French language",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/government-of-canada-supports-cooperative-radio-restigouche-in-its-efforts-to-promote-the-french-language.html",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "summary": "Government of Canada supports the Francophone community in Restigouche",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "334908a376b464439b44",
       "country_code": "CA",
