@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-06T20:12:00+00:00",
+  "checked_at": "2026-12-07T02:31:20+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 33,
+    "connection_error": 30,
     "http_error": 8,
     "not_found": 2,
-    "reachable": 241,
-    "restricted": 29
+    "reachable": 242,
+    "restricted": 31
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -375,9 +375,9 @@
     },
     {
       "id": "eu-national-single-portals",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
+      "status": "restricted",
+      "http_status": 429,
+      "final_url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
       "id": "eu-step-funding",
@@ -517,14 +517,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr/"
     },
     {
       "id": "hk-bud-fund",
@@ -750,24 +750,26 @@
     },
     {
       "id": "eu-national-funds-lu",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://fonds-europeens.public.lu/fr.html"
     },
     {
       "id": "lu-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://fonds-europeens.public.lu/fr.html"
     },
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -1265,8 +1267,9 @@
     },
     {
       "id": "to-trade-facilitation-project-implementation-grant",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.mted.gov.to/tnp/"
     },
     {
       "id": "to-tupulaki-community-grants",
@@ -1559,7 +1562,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1613,7 +1616,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {

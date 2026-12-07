@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T20:13:50Z",
+  "generated_at": "2026-12-07T02:32:43Z",
   "source_id": "eu-national-funding-portals",
   "source_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en",
   "scope": "Agriculture-related links discovered on the 27 official EU national shared-management funding portals. Results are unverified leads, not confirmed open calls.",
   "portals_total": 27,
-  "portals_checked": 17,
-  "records_count": 7,
+  "portals_checked": 18,
+  "records_count": 8,
   "records": [
     {
       "id": "national-agri-cz-1",
@@ -30,6 +30,21 @@
       "title": "EU's Garantifond for Landbruget og Landdistriktsfonden I perioden 2023-2027 udgør tildelingen til den danske CAP-plan 6,425 mia. kr. årligt fra Den Europæiske Garantifond for Landbruget og 566 mio. kr. årligt fra Den Europæiske Landbrugsfond for Udvikling af Landdistrikterne. Dertil kommer særskilte midler til frugt- og grøntsektoren på 57 mio. kr. årligt og til ordningen for biavlsprodukter på 2,2 mio. kr. årligt.",
       "official_url": "https://eufonde.dk/eu-garantifond-for-landbruget-og-landdistriktsfonden",
       "portal_url": "https://eufonde.dk/",
+      "publisher": "Official national EU funding portal",
+      "category": "agriculture",
+      "record_type": "national-agriculture-link-discovery",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Agriculture-related link discovered on the country official EU funding portal. Confirm the current call, eligibility and deadline on the linked page."
+    },
+    {
+      "id": "national-agri-lu-1",
+      "country_code": "LU",
+      "country_en": "Luxembourg",
+      "country_hu": "Luxemburg",
+      "title": "FEADER",
+      "official_url": "https://fonds-europeens.public.lu/fr/fonds-europeens/feader.html",
+      "portal_url": "https://fonds-europeens.public.lu/fr.html",
       "publisher": "Official national EU funding portal",
       "category": "agriculture",
       "record_type": "national-agriculture-link-discovery",
@@ -145,10 +160,6 @@
     {
       "country_code": "LT",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "country_code": "LU",
-      "error": "<urlopen error timed out>"
     },
     {
       "country_code": "RO",

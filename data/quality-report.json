@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-07T01:59:41.441244+00:00",
+  "generated_at": "2026-12-07T02:35:02.441128+00:00",
   "feeds_checked": 18,
-  "records_checked": 2185,
+  "records_checked": 2190,
   "expired_deadlines": 2,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1989,
+  "unverified_status": 1994,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 190,
     "official_listing_candidate": 1910,
-    "unverified": 79,
+    "unverified": 84,
     "other": 6
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 190,
-    "needs_verification": 1993,
+    "needs_verification": 1998,
     "expired_or_closed": 2
   },
   "verification_dimensions": {
@@ -101,18 +101,18 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 7,
+      "records": 8,
       "procurement_candidates": 0,
-      "unverified": 7,
+      "unverified": 8,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 54,
+      "records": 58,
       "procurement_candidates": 0,
-      "unverified": 54,
+      "unverified": 58,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 7,
+      "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 54,
+      "records_count": 58,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -368,12 +368,12 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 7
+      "records": 8
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 54
+      "records": 58
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 33,
+  "diagnostic_missing_urls": 30,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
