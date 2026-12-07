@@ -1,44 +1,112 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T09:06:39+00:00",
-  "events_count": 5,
+  "generated_at": "2026-12-07T14:42:24+00:00",
+  "events_count": 15,
   "events": [
     {
-      "type": "removed_from_feed",
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53086796topicsen",
+      "title": "Innovation Fund 2026 Auction - Hydrogen",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53086801topicsen",
+      "title": "Innovation Fund 2026 Auction - Hydrogen",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53086871topicsen",
+      "title": "Innovation Fund 2026 Auction - Heat",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53086876topicsen",
+      "title": "Innovation Fund 2026 Auction - Heat",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53086881topicsen",
+      "title": "Innovation Fund 2026 Auction - Heat",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53086817topicsen",
+      "title": "Innovation Fund 2026 – SME",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53086780topicsen",
+      "title": "Innovation Fund 2026 – Maritime",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53086834topicsen",
+      "title": "Innovation Fund 2026 Net Zero Technologies",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53086840topicsen",
+      "title": "Innovation Fund 2026 Net Zero Technologies",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53086846topicsen",
+      "title": "Innovation Fund 2026 Net Zero Technologies",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53086852topicsen",
+      "title": "Innovation Fund 2026 Net Zero Technologies",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
       "feed": "us-grants-discovery.json",
-      "key": "id:364240",
-      "title": "Strengthening Moldova&rsquo;s Energy and Trade Security",
-      "detected_at": "2026-12-07T09:06:39+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "key": "id:364349",
+      "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed)",
+      "detected_at": "2026-12-07T14:42:24+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364350",
+      "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)",
+      "detected_at": "2026-12-07T14:42:24+00:00"
     },
     {
       "type": "new",
       "feed": "ukri-discovery.json",
-      "key": "fallback:7a6bdfe7249cf593a02b615c960c06d52de0eddc387a40be7412e7c5822e75f0",
-      "title": "Doctoral focal award: UKRI venture doctorates: full stage",
-      "detected_at": "2026-12-07T09:06:39+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "ukri-discovery.json",
-      "key": "fallback:53014e98e8a1b37e0c5ed127a80251e205fbc0194e4fbbea7ce8c0ce1cc7c6d3",
-      "title": "Pre-announcement: improving multimodal stratification of brain disorders",
-      "detected_at": "2026-12-07T09:06:39+00:00"
+      "key": "fallback:97d2aaa4a6e43f549f6e53dee102cd3080ca384e0929237bd295616d900c01ee",
+      "title": "Engineering Biology Infrastructure Scale-Up Fund: phase one design",
+      "detected_at": "2026-12-07T14:42:24+00:00"
     },
     {
       "type": "removed_from_feed",
       "feed": "ukri-discovery.json",
-      "key": "fallback:0b7af234008a00973f337686e843d8244adf415e7ced242d35427af63a19ff7a",
-      "title": "ESRC postdoctoral fellowships",
-      "detected_at": "2026-12-07T09:06:39+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "ukri-discovery.json",
-      "key": "fallback:ff9df114ca7e6317dd0209518548e81181dd8e9ae9a535f7eb4d74f253366c37",
-      "title": "Open-source semiconductor security",
-      "detected_at": "2026-12-07T09:06:39+00:00",
+      "key": "fallback:6cdba7e64d03faf83c1d7af94a42f7a97f814b650e56ad1cf08b5767ccddcf7c",
+      "title": "Arctic frontier: shifts in science",
+      "detected_at": "2026-12-07T14:42:24+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],
