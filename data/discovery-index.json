@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T02:31:30.193556+00:00",
+  "generated_at": "2026-12-07T09:00:37.852078+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 185,
+  "discovered_datasets_count": 183,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -117,14 +117,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "A KÖRFORGALMI MEZŐGAZDASÁGI GYÓGYSZERKEZETI KERESKEDELMI TÁROLÁS TÁBLÁZATA",
-      "url": "https://data.gov.gr/dataset/http-www-pnai-gov-gr",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "A MEZŐGAZDASÁGI GYÓGYSZERÉSZETI ÁRUOSZTÁLYOK NYILVÁNTARTÁSBA VÉTELE FTIÓTIÁBAN",
       "url": "https://data.gov.gr/dataset/eggrafh-sto-mhtrwo-katasthmatwn-gewrgikwn-farmakwn-pe-f8iwtidas",
       "query": "agricultural funding",
@@ -133,7 +125,7 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Advertising medium Punkt Wien",
+      "title": "Advertising medium line Vienna",
       "url": "https://www.data.gv.at/infos/geowebservices-potenzial-besser-nutzen/",
       "query": "public support programmes",
       "source_id": "eu-data",
@@ -1015,14 +1007,6 @@
     {
       "title": "MIRRI_Subsidies 2022_HUSKROUA ENI_Schemes",
       "url": "https://data.gov.sk/dataset/mirri-dotacie-2022-huskroua-eni-schemy",
-      "query": "subsidies",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Municipality of Barlassina - Subsidies, grants, subsidies, updated economic benefits",
-      "url": "https://www.opendata.maggioli.cloud/dataset/comune-di-barlassina---sovvenzioni--contributi--sussidi--vantaggi-economici--aggiornati#",
       "query": "subsidies",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-07T02:31:20+00:00",
+  "checked_at": "2026-12-07T09:00:26+00:00",
   "records_count": 313,
   "summary": {
     "connection_error": 30,
@@ -252,13 +252,13 @@
     {
       "id": "cy-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 202,
       "final_url": "https://eufunds.com.cy/"
     },
     {
       "id": "eu-national-funds-cy",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 202,
       "final_url": "https://eufunds.com.cy/"
     },
     {
@@ -283,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
+      "final_url": "https://validate.perfdrive.com/?ssa=643fd214-9c00-426c-b154-d9c223492ebb&ssb=37282205086&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=c0518220-dxzy-4db1-bf4d-8d59b98b90dc&ssk=botmanager_support@radware.com&ssm=83696063012810417104801787297392&ssn=626f9478eb8ed0a435fc0495c769a7b7ef0fe1a4baa2-9f51-4e30-9384f1&sso=a1e8a74a-5050373bbd63b0f83399ff96d71dd315329fba93cb738d45&ssp=68679493271796687553179662972309201&ssq=64394483392852403276133928930881149053081&ssr=MjAuMjkuNjMuMTMw&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwZTFhNGJhYTItOWY1MS00ZTMwLTk3NGEtNTA1MDM3M2JiZDYzMS0xNzk2NjMzOTI4NTM5MC0wMDIzNTg5ZGQ3MmRiNjA4YzlmMTAiLCJ1em14IjoiN2ZjMDAwZmI1ZTc3MTAtMDAxZC00Y2ZiLThhYjAtY2QzMTlhZDkwZTliMS0xNzk2NjMzOTI4NTM5MC0wMTFhNDI3NGJlNzM0YmNlMWQ4MTAifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -763,13 +763,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -1616,7 +1616,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {

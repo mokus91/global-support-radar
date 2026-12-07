@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T02:33:21.677839+00:00",
+  "generated_at": "2026-12-07T09:02:42.819722+00:00",
   "source_id": "us-grants-gov",
   "source_url": "https://www.grants.gov/",
   "api_url": "https://api.grants.gov/v1/api/search2",
   "purpose": "Posted and forecasted federal funding opportunities returned by the official public Grants.gov API. Forecasted items are not presented as currently open application windows. Posted status, deadlines, funding amounts and eligibility must be checked on each official detail page; the API search result alone does not verify applicant eligibility.",
-  "total_available": 1348,
-  "records_count": 1348,
+  "total_available": 1347,
+  "records_count": 1347,
   "records": [
     {
       "id": "355824",
@@ -24223,26 +24223,6 @@
       "amount_verified": false,
       "category_codes": [],
       "official_url": "https://www.grants.gov/search-results-detail/364278",
-      "source_id": "us-grants-gov",
-      "record_type": "official-api-discovery-candidate",
-      "verification_status": "unverified"
-    },
-    {
-      "id": "364240",
-      "title": "Strengthening Moldova&rsquo;s Energy and Trade Security",
-      "identifier": "DFOP0019913",
-      "agency": "DOS-EUR",
-      "open_date": "2026-11-06",
-      "start_date": "2026-11-06",
-      "deadline": "2026-12-06",
-      "country_code": "US",
-      "source_language": "en",
-      "status": "posted",
-      "application_window_status": "posted_status_requires_detail_page_check",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "category_codes": [],
-      "official_url": "https://www.grants.gov/search-results-detail/364240",
       "source_id": "us-grants-gov",
       "record_type": "official-api-discovery-candidate",
       "verification_status": "unverified"

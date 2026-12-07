@@ -1,54 +1,12 @@
 {
-  "generated_at": "2026-12-07T02:33:18Z",
+  "generated_at": "2026-12-07T09:02:39Z",
   "source_id": "eu-national-funding-portals",
   "source_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en",
   "scope": "Category-related links discovered on 27 official EU national shared-management funding portals. Results are unverified leads, not confirmed open calls.",
   "portals_total": 27,
-  "portals_checked": 18,
-  "records_count": 58,
+  "portals_checked": 19,
+  "records_count": 55,
   "records": [
-    {
-      "id": "eu-cz-housing-1",
-      "country_code": "CZ",
-      "country_en": "Czechia",
-      "country_hu": "Csehország",
-      "category": "housing",
-      "title": "Bydlení",
-      "official_url": "https://www.dotaceeu.cz/Evropske-fondy-v-CR/Novinky?tagid=1260",
-      "portal_url": "https://www.dotaceeu.cz/cs/uvod",
-      "publisher": "Official national EU funding portal",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Housing-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
-    },
-    {
-      "id": "eu-cz-housing-2",
-      "country_code": "CZ",
-      "country_en": "Czechia",
-      "country_hu": "Csehország",
-      "category": "housing",
-      "title": "dostupné bydlení",
-      "official_url": "https://www.dotaceeu.cz/Evropske-fondy-v-CR/Novinky?tagid=1301",
-      "portal_url": "https://www.dotaceeu.cz/cs/uvod",
-      "publisher": "Official national EU funding portal",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Housing-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
-    },
-    {
-      "id": "eu-cz-housing-3",
-      "country_code": "CZ",
-      "country_en": "Czechia",
-      "country_hu": "Csehország",
-      "category": "housing",
-      "title": "Ministryně Zuzana Mrázová v Dublinu jednala o dostupném bydlení. Česko představilo FinHub i zkušenosti s prevencí bytové nouze 30. 11. 2026 Ministryně pro místní rozvoj Zuzana Mrázová se ve dnech 25. a 26. listopadu v irském Dublinu zúčastnila neformálního setkání evropských ministrů odpovědných za bydlení. Hlavními tématy jednání bylo řešení bytové krize, financování dostupného bydlení a prevence bezdomovectví. Česko představilo své... více",
-      "official_url": "https://www.dotaceeu.cz/cs/evropske-fondy-v-cr/novinky/ministryne-zuzana-mrazova-v-dublinu-jednala-o-dost",
-      "portal_url": "https://www.dotaceeu.cz/cs/uvod",
-      "publisher": "Official national EU funding portal",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Housing-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
-    },
     {
       "id": "eu-dk-business-1",
       "country_code": "DK",
@@ -828,10 +786,6 @@
     {
       "country_code": "BE",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-    },
-    {
-      "country_code": "CY",
-      "error": "HTTP Error 403: Forbidden"
     },
     {
       "country_code": "FR",
