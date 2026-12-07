@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-07T14:38:39+00:00",
+  "checked_at": "2026-12-07T20:41:47+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 30,
+    "connection_error": 32,
     "http_error": 8,
     "not_found": 2,
-    "reachable": 242,
+    "reachable": 240,
     "restricted": 31
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -42,9 +42,8 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.moet.gov.ae/en/national-programme"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -283,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=37c516a0-ea9f-4f50-8c0a-62a1a85101be&ssb=68746254269&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=307f48f2-dxzy-44f2-a43f-11bb26f57d88&ssk=botmanager_support@radware.com&ssm=62311920659481645107502897297064&ssn=107bdb7c6b93e1fee36a59ce615e926735a67d27e36b-24fa-4a20-a3dff0&sso=c383cd3b-fdfaaeee834546abadfa7a8cfdb87c7627bee2cc10e827cd&ssp=78064791681796684044179667693873094&ssq=06445135423547271871354235482536397041744&ssr=NjguMTU0LjM4LjIw&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3ZDI3ZTM2Yi0yNGZhLTRhMjAtYWQzYi1mZGZhYWVlZTgzNDUxLTE3OTY2NTQyMzU1MTcwLTAwMjFlNGJhYmQ0OWExOTg5MDYxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUiLCJ1em14IjoiN2ZjMDAwYjUwYTE5YWYtOWI3OS00YWE3LWI1MTUtNDI1ZDdkZWJlZTdjMS0xNzk2NjU0MjM1NTE3MC0wMTE3NmRmYWE1YTc1MDM0N2Q5MTAifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=97e1dd47-d390-475d-b8c0-42ca27188542&ssb=06291266286&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=9f521d06-dxzy-4188-8477-8c6a4584b376&ssk=botmanager_support@radware.com&ssm=70613900441113824100585506509779&ssn=4f01d0b9b4f154817ad5dba073f313d63b2f3a656731-01c5-4cee-90fa8b&sso=24c3bfc0-9df8e9d6810b2ba11adceb8fae0e5971ee5276630dcdaa9d&ssp=05170427241796673911179666543183413&ssq=00019517600809424192676008476752913848202&ssr=MTM0LjMzLjEwMC44NA==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwM2E2NTY3MzEtMDFjNS00Y2VlLTlmYzAtOWRmOGU5ZDY4MTBiMS0xNzk2Njc2MDA4MzY3MC0wMDI5MGVjMWJlNzU1MzMwYmVjMTAiLCJ1em14IjoiN2ZjMDAwNDZmMDkyMzEtNTk4OS00YTE4LTk1OGItOTVhZWViZmQ4NGY2MS0xNzk2Njc2MDA4MzY3MC0wMTFmOWEwZjlkN2U1ZTMyMWZjMTAifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -517,14 +516,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr/"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "hk-bud-fund",
@@ -763,13 +762,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -992,9 +991,8 @@
     },
     {
       "id": "national-ph-agriculture-2",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.da.gov.ph/services/agricultural-credit-and-financing-programs/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "national-ph-business-3",
@@ -1610,19 +1608,19 @@
     {
       "id": "pl-gov-family-benefits",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-benefits"
     },
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
       "id": "pl-social-assistance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/gov/skorzystaj-z-pomocy-spolecznej"
     },
     {

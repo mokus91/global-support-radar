@@ -1,112 +1,323 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T14:42:24+00:00",
-  "events_count": 15,
+  "generated_at": "2026-12-07T20:45:39+00:00",
+  "events_count": 24,
   "events": [
     {
       "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53086796topicsen",
-      "title": "Innovation Fund 2026 Auction - Hydrogen",
-      "detected_at": "2026-12-07T14:42:24+00:00"
+      "feed": "spain-discovery.json",
+      "key": "id:947152",
+      "title": "Convenio AFA FOLCH i Torres 2026",
+      "detected_at": "2026-12-07T20:45:39+00:00"
     },
     {
       "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53086801topicsen",
-      "title": "Innovation Fund 2026 Auction - Hydrogen",
-      "detected_at": "2026-12-07T14:42:24+00:00"
+      "feed": "spain-discovery.json",
+      "key": "id:947151",
+      "title": "Convenio La Descoordinadora 2026",
+      "detected_at": "2026-12-07T20:45:39+00:00"
     },
     {
       "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53086871topicsen",
-      "title": "Innovation Fund 2026 Auction - Heat",
-      "detected_at": "2026-12-07T14:42:24+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53086876topicsen",
-      "title": "Innovation Fund 2026 Auction - Heat",
-      "detected_at": "2026-12-07T14:42:24+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53086881topicsen",
-      "title": "Innovation Fund 2026 Auction - Heat",
-      "detected_at": "2026-12-07T14:42:24+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53086817topicsen",
-      "title": "Innovation Fund 2026 – SME",
-      "detected_at": "2026-12-07T14:42:24+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53086780topicsen",
-      "title": "Innovation Fund 2026 – Maritime",
-      "detected_at": "2026-12-07T14:42:24+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53086834topicsen",
-      "title": "Innovation Fund 2026 Net Zero Technologies",
-      "detected_at": "2026-12-07T14:42:24+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53086840topicsen",
-      "title": "Innovation Fund 2026 Net Zero Technologies",
-      "detected_at": "2026-12-07T14:42:24+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53086846topicsen",
-      "title": "Innovation Fund 2026 Net Zero Technologies",
-      "detected_at": "2026-12-07T14:42:24+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53086852topicsen",
-      "title": "Innovation Fund 2026 Net Zero Technologies",
-      "detected_at": "2026-12-07T14:42:24+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364349",
-      "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed)",
-      "detected_at": "2026-12-07T14:42:24+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364350",
-      "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)",
-      "detected_at": "2026-12-07T14:42:24+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "ukri-discovery.json",
-      "key": "fallback:97d2aaa4a6e43f549f6e53dee102cd3080ca384e0929237bd295616d900c01ee",
-      "title": "Engineering Biology Infrastructure Scale-Up Fund: phase one design",
-      "detected_at": "2026-12-07T14:42:24+00:00"
+      "feed": "spain-discovery.json",
+      "key": "id:947150",
+      "title": "Convenio Asociación de Comerciantes 2026",
+      "detected_at": "2026-12-07T20:45:39+00:00"
     },
     {
       "type": "removed_from_feed",
-      "feed": "ukri-discovery.json",
-      "key": "fallback:6cdba7e64d03faf83c1d7af94a42f7a97f814b650e56ad1cf08b5767ccddcf7c",
-      "title": "Arctic frontier: shifts in science",
-      "detected_at": "2026-12-07T14:42:24+00:00",
+      "feed": "spain-discovery.json",
+      "key": "id:946899",
+      "title": "CONVOCATORIA DE AYUDAS ECONÓMICAS PARA ACTIVIDADES EXTRAESCOLARES DE LOS NIÑOS Y JÓVENES EMPADRONADOS Y RESIDENTES EN EL MUNICIPIO DE NAUT ARAN, AÑO 2026",
+      "detected_at": "2026-12-07T20:45:39+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "spain-discovery.json",
+      "key": "id:946889",
+      "title": "Convocatoria de beca de colaboración para la creación, edición y difusión del material audiovisual y soporte a las actividades relacionadas de la Escuela Superior de Informática de Ciudad Real de la Universidad de Castilla-La Mancha. Curso Académico 26/27",
+      "detected_at": "2026-12-07T20:45:39+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:361205",
+      "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
+      "before": {
+        "status": "forecasted",
+        "title": "BRAIN Initiative: Brain-Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2028-10-13",
+        "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362313",
+      "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)",
+      "before": {
+        "status": "forecasted",
+        "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-02-09",
+        "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:359073",
+      "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
+      "before": {
+        "status": "forecasted",
+        "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2029-10-15",
+        "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362276",
+      "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
+      "before": {
+        "status": "forecasted",
+        "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2029-02-15",
+        "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364351",
+      "title": "F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants",
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:360622",
+      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)",
+      "before": {
+        "status": "forecasted",
+        "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-02-10",
+        "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:360621",
+      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)",
+      "before": {
+        "status": "forecasted",
+        "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-03-05",
+        "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:361452",
+      "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)",
+      "before": {
+        "status": "forecasted",
+        "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer&rsquo;s disease-related dementias (ADRD)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-02-19",
+        "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:359732",
+      "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)",
+      "before": {
+        "status": "posted",
+        "deadline": "2029-05-25",
+        "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2026-12-07",
+        "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:361451",
+      "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
+      "before": {
+        "status": "forecasted",
+        "title": "Exposomic Contributions to ADRD Pathology and Resilience"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-10-21",
+        "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:358821",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
+      "before": {
+        "status": "forecasted",
+        "title": "Forecast to Publish a Funding Opportunity Announcement for Copy of Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24) (Clinical Trial Optional)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-02-10",
+        "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:358827",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
+      "before": {
+        "status": "forecasted",
+        "title": "Forecast to Publish a Funding Opportunity Announcement for Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-02-10",
+        "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:358826",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
+      "before": {
+        "status": "forecasted",
+        "title": "Forecast to Publish a Funding Opportunity Announcement for Copy of Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24) (Clinical Trial Optional)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-02-10",
+        "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:360385",
+      "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+      "before": {
+        "status": "forecasted",
+        "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2028-09-28",
+        "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:363052",
+      "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
+      "before": {
+        "status": "forecasted",
+        "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2030-05-30",
+        "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:363684",
+      "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",
+      "before": {
+        "status": "posted",
+        "deadline": "2076-10-27",
+        "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2076-12-07",
+        "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362957",
+      "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)",
+      "before": {
+        "status": "forecasted",
+        "title": "Clinical Data, Safety and Statistical Centers (CDSSC)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-06-17",
+        "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)"
+      },
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364352",
+      "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program",
+      "detected_at": "2026-12-07T20:45:39+00:00"
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:359656",
+      "title": "National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)",
+      "detected_at": "2026-12-07T20:45:39+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],

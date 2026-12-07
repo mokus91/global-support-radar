@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-07T20:07:23.903785+00:00",
+  "generated_at": "2026-12-07T20:45:39.556962+00:00",
   "feeds_checked": 18,
-  "records_checked": 2202,
+  "records_checked": 2204,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2006,
+  "unverified_status": 2007,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 190,
-    "official_listing_candidate": 1922,
+    "official_listing_candidate": 1923,
     "unverified": 84,
-    "other": 6
+    "other": 7
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 190,
-    "needs_verification": 2011,
+    "needs_verification": 2013,
     "expired_or_closed": 1
   },
   "verification_dimensions": {
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 6,
+      "records": 7,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -119,11 +119,11 @@
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1349,
+      "records": 1350,
       "procurement_candidates": 0,
-      "unverified": 1349,
+      "unverified": 1350,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1349,
+      "official_listing_candidates": 1350,
       "historical_archive_records": 0
     },
     {
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 6,
+      "records_count": 7,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1349,
+      "records_count": 1350,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -398,17 +398,17 @@
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 6
+      "records": 7
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 576
+      "records": 562
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 773
+      "records": 788
     }
   ],
   "review_queue_count": 50,
@@ -954,6 +954,26 @@
       ]
     },
     {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDYUQMA5",
+      "title": "令和８年度フィンテック企業に対する海外進出支援事業補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYUQMA5",
+      "deadline": "2026-12-28T14:45:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "187862PROSPECTSEN",
       "title": "Estamos Juntos: joining forces for civic engagement\nStrengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola",
@@ -968,26 +988,6 @@
         "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "946889",
-      "title": "Convocatoria de beca de colaboración para la creación, edición y difusión del material audiovisual y soporte a las actividades relacionadas de la Escuela Superior de Informática de Ciudad Real de la Universidad de Castilla-La Mancha. Curso ",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946889",
-      "deadline": "2026-12-10",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1375,26 +1375,6 @@
     },
     {
       "source_file": "spain-discovery.json",
-      "id": "946899",
-      "title": "CONVOCATORIA DE AYUDAS ECONÓMICAS PARA ACTIVIDADES EXTRAESCOLARES DE LOS NIÑOS Y JÓVENES EMPADRONADOS Y RESIDENTES EN EL MUNICIPIO DE NAUT ARAN, AÑO 2026",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946899",
-      "deadline": "2026-12-23",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
       "id": "947036",
       "title": "Concesión de subvenciones en régimen de libre concurrencia del Ayuntamiento de Naut Aran para el ejercicio 2026",
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947036",
@@ -1412,6 +1392,26 @@
       "missing_details": [
         "eligibility"
       ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16801COMPETITIVE_CALLen",
+      "title": "Call for proposals for large grants No. 4/SPLOT/GD/2026",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639",
+      "deadline": "2026-12-28T12:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
     }
   ],
   "non_opportunity_records": 5,
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 30,
+  "diagnostic_missing_urls": 32,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
