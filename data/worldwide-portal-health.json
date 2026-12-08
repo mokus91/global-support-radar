@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-08T02:32:45+00:00",
+  "checked_at": "2026-12-08T08:42:28+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 31,
+    "connection_error": 35,
     "http_error": 7,
-    "not_found": 2,
-    "reachable": 242,
-    "restricted": 31
+    "not_found": 4,
+    "reachable": 238,
+    "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -42,9 +42,8 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.moet.gov.ae/en/national-programme"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -283,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=8a3d0758-c269-4007-ba2e-0210448abdc5&ssb=48990282549&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=8fc15b23-dxzy-4cb3-9660-bb3d35888965&ssk=botmanager_support@radware.com&ssm=56088881364005976106507618494447&ssn=add2e65b46a9f489cb58e9fe0375397df9a8e64f2ea3-4e2a-45b5-a120e8&sso=59e8690c-49f40ce421160d9480651e2a373249c0c32d5815af44e8ad&ssp=67510966401796691162179665965188286&ssq=29957649707228855958197072286185315882054&ssr=NDAuNzkuMjQ1LjIz&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwidXpteCI6IjdmYzAwMGQ3NTc3N2NhLTYyYTUtNGQ0MC05OGQ5LTdkMWEzNTZlM2FhODEtMTc5NjY5NzA3MjczNjAtMDExNDBlMTQ0ZjdhMTRlYWFhMTEwIiwiX191em1mIjoiN2Y5MDAwZTY0ZjJlYTMtNGUyYS00NWI1LWE5MGMtNDlmNDBjZTQyMTE2MS0xNzk2Njk3MDcyNzM2MC0wMDJlMjUzOWI3ZDhjZGYyM2Y3MTAifQ=="
+      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -376,7 +375,7 @@
       "id": "eu-national-single-portals",
       "status": "restricted",
       "http_status": 429,
-      "final_url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en"
+      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
       "id": "eu-step-funding",
@@ -516,14 +515,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr/"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "hk-bud-fund",
@@ -665,9 +664,8 @@
     },
     {
       "id": "ke-nyota-youth-opportunities",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.msme.go.ke/official-rollout-free-nyota-agpo-digital-training-program"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "ke-social-protection-ecitizen",
@@ -1243,9 +1241,8 @@
     },
     {
       "id": "sn-fsrp-cost-sharing-agriculture-call-2025",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://fsrp.sn/appel-a-projets-pour-le-financement-de-projetsagricoles-et-delevage-a-couts-partages/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "sn-senegalpme-financing-opportunities",
@@ -1290,14 +1287,14 @@
     },
     {
       "id": "tw-siir-grant",
-      "status": "restricted",
-      "http_status": 403,
+      "status": "not_found",
+      "http_status": 404,
       "final_url": "https://startup.sme.gov.tw/en/incentive"
     },
     {
       "id": "tw-startup-funding-finder",
-      "status": "restricted",
-      "http_status": 403,
+      "status": "not_found",
+      "http_status": 404,
       "final_url": "https://startup.sme.gov.tw/en/incentive"
     },
     {
@@ -1483,9 +1480,8 @@
     },
     {
       "id": "na-ssc-csr-community-project-fund-2026",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://csr.ssc.org.na/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "de-federal-funding-database",

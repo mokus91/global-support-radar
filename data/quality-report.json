@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08T08:02:14.852335+00:00",
+  "generated_at": "2026-12-08T08:48:21.580216+00:00",
   "feeds_checked": 18,
-  "records_checked": 2206,
-  "expired_deadlines": 19,
+  "records_checked": 2187,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2008,
+  "unverified_status": 1990,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 191,
-    "official_listing_candidate": 1924,
+    "api_window_candidate": 190,
+    "official_listing_candidate": 1906,
     "unverified": 84,
     "other": 7
   },
@@ -19,7 +19,7 @@
     "verified_open": 0,
     "likely_available": 190,
     "needs_verification": 1995,
-    "expired_or_closed": 21
+    "expired_or_closed": 2
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 191,
+      "records": 190,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 191,
+      "api_window_candidates": 190,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 9,
+      "records": 8,
       "procurement_candidates": 0,
-      "unverified": 9,
+      "unverified": 8,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 57,
+      "records": 58,
       "procurement_candidates": 0,
-      "unverified": 57,
+      "unverified": 58,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1351,
+      "records": 1333,
       "procurement_candidates": 0,
-      "unverified": 1351,
+      "unverified": 1333,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1351,
+      "official_listing_candidates": 1333,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 191,
+      "records_count": 190,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 9,
+      "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 57,
+      "records_count": 58,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1351,
+      "records_count": 1333,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "checked",
+      "status": "temporarily-unavailable",
       "records_count": 9,
       "http_status": null,
       "freshness": "fresh",
-      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
+      "note": "<urlopen error timed out>"
     },
     {
       "name": "Worldwide — portal reachability",
@@ -368,12 +368,12 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 9
+      "records": 8
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 57
+      "records": 58
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -393,7 +393,7 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 191
+      "records": 190
     },
     {
       "source_file": "spain-discovery.json",
@@ -408,7 +408,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 789
+      "records": 771
     }
   ],
   "review_queue_count": 50,
@@ -974,6 +974,26 @@
       ]
     },
     {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDYZ7MAP",
+      "title": "【久留米市】中小企業止水板等設置事業費補助金（令和8年度）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYZ7MAP",
+      "deadline": "2026-12-28T15:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "187862PROSPECTSEN",
       "title": "Estamos Juntos: joining forces for civic engagement\nStrengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola",
@@ -988,26 +1008,6 @@
         "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "946920",
-      "title": "Convocatoria de la subvención a asociaciones, clubes deportivos y juntas administrativas del término municipal de Berantevilla por la realización de acciones para la promoción de la cultura y el deporte, año 2026",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946920",
-      "deadline": "2026-12-10",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 31,
+  "diagnostic_missing_urls": 35,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

@@ -1,11 +1,49 @@
 {
-  "generated_at": "2026-12-08T02:33:35.898011+00:00",
+  "generated_at": "2026-12-08T08:43:28.897915+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
   "records_count": 7,
   "query_errors": [],
   "records": [
+    {
+      "id": "947244",
+      "country_code": "ES",
+      "title_original": "BASES ESPECÍFICAS REGULADORAS Y CONVOCATORIA PARA EL OTORGAMIENTO DE SUBVENCIONES DESTINADAS A CENTROS DE SERVICIOS SOCIALES, RECEPTORES DE PERSONAS USUARIAS DEL TRANSPORTE ADAPTADO. EJERCICIO 2025",
+      "coofficial_title": "BASES ESPECÍFIQUES REGULADORES I CONVOCATÒRIA PER A L’ATORGAMENT DE SUBVENCIONS DESTINADES A CENTRES DE SERVEIS SOCIALS, RECEPTORS DE PERSONES USUÀRIES DEL TRANSPORT ADAPTAT. \nEXERCICI 2025 \n",
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · RIPOLL · CONSORCI DE BENESTAR SOCIAL DEL RIPOLLÈS",
+      "regions": [
+        "ES512 - Girona"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": "2026-12-07",
+      "deadline": "2026-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 0,
+      "total_call_budget_original": 0,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "healthcare",
+        "transport",
+        "social_support"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947244",
+      "application_url": null,
+      "legal_bases_url": "https://www.cbsripolles.cat/subvencions/",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
     {
       "id": "947152",
       "country_code": "ES",
@@ -220,42 +258,6 @@
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946975",
       "application_url": null,
       "legal_bases_url": "https://imfe.malaga.eu/transparencia/contratos-convenios-y-subvenciones/subvenciones-y-ayudas-publicas/",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "946920",
-      "country_code": "ES",
-      "title_original": "Convocatoria de la subvención a asociaciones, clubes deportivos y juntas administrativas del término municipal de Berantevilla por la realización de acciones para la promoción de la cultura y el deporte, año 2026",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · BERANTEVILLA · AYUNTAMIENTO DE BERANTEVILLA",
-      "regions": [
-        "ES211 - Araba/Álava"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Cultura",
-      "start_date": "2026-10-16",
-      "deadline": "2026-12-10",
-      "indefinite_open": false,
-      "total_call_budget": 4000,
-      "total_call_budget_original": 4000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "all"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946920",
-      "application_url": null,
-      "legal_bases_url": "https://berantevilla.es/wp-content/uploads/2026/12/DECRETO-217-2026-APROBACION-DE-LA-CONVOCATORIA-DE-LA-SUBVENCION-A-ASOCIACIONES-CLUBES-DEPORTIVOS-Y-JUNTAS-ADMINISTRATIVAS-POR-LA-PROMOCION-DE-LA-CULTURA-Y-EL-DEPORTE-2026.pdf",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
