@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T07:54:14.655623+00:00",
+  "generated_at": "2026-12-08T07:39:19.222670+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 4,
-  "pending_review": 197,
+  "new_candidates": 8,
+  "pending_review": 205,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 4,
+      "fetched": 3,
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 43,
+      "fetched": 42,
       "status": "ok"
     },
     {
@@ -67,6 +67,120 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "57418f49636a97c3d22b",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "New domestic abuse courts to protect victims and hold abusers to account",
+      "url": "https://www.gov.uk/government/news/new-domestic-abuse-courts-to-protect-victims-and-hold-abusers-to-account",
+      "published_at": "2026-12-07T22:30:02+00:00",
+      "summary": "Better, more tailored support for victims of domestic abuse through new Domestic Abuse Support & Intervention Courts in two magistrates’ court locations.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "f8c1d9e76718acdd5035",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Building Canada Strong through sport: Government of Canada increases support for Canadian Deaf Sports Association",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/building-canada-strong-through-sport-government-of-canada-increases-support-for-canadian-deaf-sports-association.html",
+      "published_at": "2026-12-07T20:00:00+00:00",
+      "summary": "Team Canada is preparing to compete at the 21st Winter Deaflympics, from January 15 to 24, 2027 in Innsbruck, Seefeld and Tyrol, Austria",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "35142b33beb019ff9cd7",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Accessibility Standards Canada and the Canadian Home Builders’ Association team up to build industry capacity for accessible-ready housing",
+      "url": "https://www.canada.ca/en/accessibility-standards-canada/news/2026/12/accessibility-standards-canada-and-the-canadian-home-builders-association-team-up-to-build-industry-capacity-for-accessible-ready-housing.html",
+      "published_at": "2026-12-07T18:00:05+00:00",
+      "summary": "Accessibility Standards Canada and the Canadian Home Builders’ Association (CHBA) have signed a partnership agreement to strengthen their collaboration and help build industry capacity for accessible-ready housing across Canada.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "43d1d40df0a7abe1a017",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Multi-Sport Grassroots Facilities Programme projects: 2025 to 2026",
+      "url": "https://www.gov.uk/guidance/multi-sport-grassroots-facilities-programme-projects-2025-to-2026",
+      "published_at": "2026-12-07T17:22:22+00:00",
+      "summary": "Details of funding for multi-sport grassroots facilities projects in 2025 to 2026.",
+      "matched_keywords": [
+        "funding",
+        "programme",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "9fed6bd2f6157a0ffec1",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Mental health support for British nationals in Sri Lanka",
+      "url": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-sri-lanka",
+      "published_at": "2026-12-07T17:18:08+00:00",
+      "summary": "Information about support for British nationals experiencing mental health difficulties in Sri Lanka",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "a179ceed437af6eeec23",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "The Honourable Jenna Sudds to highlight federal government investments in Kanata",
+      "url": "https://www.canada.ca/en/public-services-procurement/news/2026/12/the-honourable-jenna-sudds-to-highlight-federal-government-investments-in-kanata.html",
+      "published_at": "2026-12-07T15:50:57+00:00",
+      "summary": "The Honourable Jenna Sudds, Parliamentary Secretary to the Minister of Government Transformation, Public Works and Procurement and to the Secretary of State (Defence Procurement), will host an event in Kanata to highlight federal government investments in innovative Canadian small and medium-sized enterprises provided through the National Research Council of Canada Industrial Research Assistance Program’s Defence Industry Assist initiative.",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "0fe6c1e2522d726f55bd",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada strengthens protections for Southern Resident Killer Whales: 1,000-metre approach distance in effect permanently",
+      "url": "https://www.canada.ca/en/fisheries-oceans/news/2026/12/canada-strengthens-protections-for-southern-resident-killer-whales-1000-metre-approach-distance-in-effect-permanently.html",
+      "published_at": "2026-12-07T15:00:33+00:00",
+      "summary": "Southern Resident killer whales are an iconic population of whales, and recovery is an important priority for the Government of Canada. To help reduce pressure and support the long-term recovery of this iconic population, the Government of Canada is strengthening measures to protect them.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "121a9c6873725729ba46",
       "country_code": "GB",
@@ -275,6 +389,22 @@
       "matched_keywords": [
         "support",
         "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "e4655d37c16f21340df2",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Secretary Long launches multi-year strategy to transform CRA service with a suite of tax simplification measures for small businesses",
+      "url": "https://www.canada.ca/en/revenue-agency/news/2026/12/cra-announces-one-agency-perspective-to-improve-service-including-a-suite-of-initiatives-to-make-life-easier-for-small-businesses.html",
+      "published_at": "2026-12-04T19:56:11+00:00",
+      "summary": "Today, the Canada Revenue Agency (CRA) announced Unlocking Potential: A One Agency Perspective for 2028–29, a multi-year strategy to improve service, strengthen the integrity of Canada’s tax and benefit system, and modernize how the CRA works.",
+      "matched_keywords": [
+        "benefit"
       ],
       "review_status": "needs_human_review",
       "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
