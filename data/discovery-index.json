@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T14:36:12.578256+00:00",
+  "generated_at": "2026-12-08T20:22:49.566264+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 186,
+  "discovered_datasets_count": 184,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -277,14 +277,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "C5422B - SAI - INDUSTRIAL INSURANCE COMPANY / INSURANCE FUNDING",
-      "url": "https://dati.agcm.it/dataset/p11475#",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "CCVG Buyer Profile Support for the publication of essential data",
       "url": "https://www.data.gouv.fr/datasets/profil-dacheteur-de-la-ccvg-support-de-publication-des-donnees-essentielles",
       "query": "public support programmes",
@@ -471,14 +463,6 @@
     {
       "title": "Energy Efficiency Item Named Authority List",
       "url": "https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/energy-efficiency-item",
-      "query": "energy efficiency support",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Energy Efficiency Label Named Authority List",
-      "url": "https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/energy-efficiency-label",
       "query": "energy efficiency support",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1094,7 +1078,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1102,7 +1086,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",

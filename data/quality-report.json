@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T19:43:29.909042+00:00",
+  "generated_at": "2026-12-08T20:26:32.886564+00:00",
   "feeds_checked": 18,
-  "records_checked": 2190,
+  "records_checked": 2191,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
@@ -10,16 +10,16 @@
   "unverified_status": 1993,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 190,
+    "api_window_candidate": 191,
     "official_listing_candidate": 1906,
     "unverified": 87,
     "other": 7
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 190,
-    "needs_verification": 1998,
-    "expired_or_closed": 2
+    "likely_available": 191,
+    "needs_verification": 1999,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 190,
+      "records": 191,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 190,
+      "api_window_candidates": 191,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 540,
+      "records": 539,
       "procurement_candidates": 0,
-      "unverified": 540,
+      "unverified": 539,
       "api_window_candidates": 0,
-      "official_listing_candidates": 540,
+      "official_listing_candidates": 539,
       "historical_archive_records": 0
     },
     {
@@ -119,11 +119,11 @@
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1334,
+      "records": 1335,
       "procurement_candidates": 0,
-      "unverified": 1334,
+      "unverified": 1335,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1334,
+      "official_listing_candidates": 1335,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 190,
+      "records_count": 191,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 540,
+      "records_count": 539,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1334,
+      "records_count": 1335,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -378,7 +378,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 232
+      "records": 231
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -393,7 +393,7 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 190
+      "records": 191
     },
     {
       "source_file": "spain-discovery.json",
@@ -403,12 +403,12 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 562
+      "records": 561
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 772
+      "records": 774
     }
   ],
   "review_queue_count": 50,

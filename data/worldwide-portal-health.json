@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-08T14:36:01+00:00",
+  "checked_at": "2026-12-08T20:22:38+00:00",
   "records_count": 313,
   "summary": {
     "connection_error": 36,
-    "http_error": 8,
+    "http_error": 7,
     "not_found": 4,
-    "reachable": 236,
+    "reachable": 237,
     "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -556,7 +556,7 @@
     {
       "id": "id-pip-ultra-micro-financing",
       "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "error": "URLError"
     },
     {
       "id": "id-pkh-family-hope",
@@ -676,18 +676,21 @@
     },
     {
       "id": "ke-yedf-youth-enterprise-finance",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.portal.youthfund.go.ke/"
     },
     {
       "id": "ke-youth-enterprise-development-fund",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.portal.youthfund.go.ke/"
     },
     {
       "id": "ke-youthfund",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.youthfund.go.ke/"
     },
     {
       "id": "kr-bizinfo-sme-support-database",
@@ -758,13 +761,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -1267,8 +1270,8 @@
     },
     {
       "id": "to-tupulaki-community-grants",
-      "status": "http_error",
-      "http_status": 520,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://tonga.highcommission.gov.au/nkfa/DirectAidProgram.html"
     },
     {
@@ -1610,7 +1613,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
@@ -1747,21 +1750,18 @@
     },
     {
       "id": "dk-life-denmark-benefits",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://lifeindenmark.borger.dk/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "dk-child-benefits",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "dk-housing-benefits",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://lifeindenmark.borger.dk/housing-and-moving/housing-benefits"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "dk-business-support",
