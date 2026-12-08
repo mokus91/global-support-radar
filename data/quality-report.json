@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-08T13:54:15.606115+00:00",
+  "generated_at": "2026-12-08T14:41:07.912928+00:00",
   "feeds_checked": 18,
-  "records_checked": 2187,
+  "records_checked": 2190,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1990,
+  "unverified_status": 1993,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 190,
     "official_listing_candidate": 1906,
-    "unverified": 84,
+    "unverified": 87,
     "other": 7
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 190,
-    "needs_verification": 1994,
-    "expired_or_closed": 3
+    "needs_verification": 1998,
+    "expired_or_closed": 2
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 541,
+      "records": 540,
       "procurement_candidates": 0,
-      "unverified": 541,
+      "unverified": 540,
       "api_window_candidates": 0,
-      "official_listing_candidates": 541,
+      "official_listing_candidates": 540,
       "historical_archive_records": 0
     },
     {
@@ -110,20 +110,20 @@
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 58,
+      "records": 61,
       "procurement_candidates": 0,
-      "unverified": 58,
+      "unverified": 61,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1333,
+      "records": 1334,
       "procurement_candidates": 0,
-      "unverified": 1333,
+      "unverified": 1334,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1333,
+      "official_listing_candidates": 1334,
       "historical_archive_records": 0
     },
     {
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 541,
+      "records_count": 540,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 58,
+      "records_count": 61,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1333,
+      "records_count": 1334,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "temporarily-unavailable",
+      "status": "checked",
       "records_count": 9,
       "http_status": null,
       "freshness": "fresh",
-      "note": "<urlopen error timed out>"
+      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
     },
     {
       "name": "Worldwide — portal reachability",
@@ -373,7 +373,7 @@
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 58
+      "records": 61
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 309
+      "records": 308
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -408,7 +408,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 771
+      "records": 772
     }
   ],
   "review_queue_count": 50,
@@ -1395,16 +1395,17 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "187862PROSPECTSEN",
-      "title": "Estamos Juntos: joining forces for civic engagement\nStrengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862",
-      "deadline": "2026-12-08T11:00:38.000+0000",
+      "id": "16842COMPETITIVE_CALLen",
+      "title": " Cultural Horizons: Artistic Mobility",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47365875",
+      "deadline": "2026-12-28T17:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1419,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 35,
+  "diagnostic_missing_urls": 36,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

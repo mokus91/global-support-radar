@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-08T08:42:28+00:00",
+  "checked_at": "2026-12-08T14:36:01+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 35,
-    "http_error": 7,
+    "connection_error": 36,
+    "http_error": 8,
     "not_found": 4,
-    "reachable": 238,
+    "reachable": 236,
     "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -375,7 +375,7 @@
       "id": "eu-national-single-portals",
       "status": "restricted",
       "http_status": 429,
-      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
+      "final_url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
       "id": "eu-step-funding",
@@ -515,14 +515,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr/"
     },
     {
       "id": "hk-bud-fund",
@@ -556,7 +556,7 @@
     {
       "id": "id-pip-ultra-micro-financing",
       "status": "connection_error",
-      "error": "URLError"
+      "error": "RemoteDisconnected"
     },
     {
       "id": "id-pkh-family-hope",
@@ -664,8 +664,9 @@
     },
     {
       "id": "ke-nyota-youth-opportunities",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.msme.go.ke/official-rollout-free-nyota-agpo-digital-training-program"
     },
     {
       "id": "ke-social-protection-ecitizen",
@@ -675,21 +676,18 @@
     },
     {
       "id": "ke-yedf-youth-enterprise-finance",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://www.portal.youthfund.go.ke/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "ke-youth-enterprise-development-fund",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://www.portal.youthfund.go.ke/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "ke-youthfund",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.youthfund.go.ke/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "kr-bizinfo-sme-support-database",
@@ -760,13 +758,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -1121,9 +1119,8 @@
     },
     {
       "id": "sa-monshaat-support-programmes",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.monshaat.gov.sa/en/catalyst-listing"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "sa-sme-bank-funding-gate",
@@ -1241,8 +1238,9 @@
     },
     {
       "id": "sn-fsrp-cost-sharing-agriculture-call-2025",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://fsrp.sn/appel-a-projets-pour-le-financement-de-projetsagricoles-et-delevage-a-couts-partages/"
     },
     {
       "id": "sn-senegalpme-financing-opportunities",
@@ -1269,8 +1267,8 @@
     },
     {
       "id": "to-tupulaki-community-grants",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "http_error",
+      "http_status": 520,
       "final_url": "https://tonga.highcommission.gov.au/nkfa/DirectAidProgram.html"
     },
     {
@@ -1480,8 +1478,9 @@
     },
     {
       "id": "na-ssc-csr-community-project-fund-2026",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://csr.ssc.org.na/"
     },
     {
       "id": "de-federal-funding-database",
@@ -1557,7 +1556,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1611,7 +1610,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
