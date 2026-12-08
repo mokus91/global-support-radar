@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-08T01:59:36.597149+00:00",
+  "generated_at": "2026-12-08T02:36:31.402794+00:00",
   "feeds_checked": 18,
-  "records_checked": 2204,
+  "records_checked": 2206,
   "expired_deadlines": 19,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2007,
+  "unverified_status": 2008,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 190,
-    "official_listing_candidate": 1923,
+    "api_window_candidate": 191,
+    "official_listing_candidate": 1924,
     "unverified": 84,
     "other": 7
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 190,
-    "needs_verification": 1994,
+    "likely_available": 191,
+    "needs_verification": 1995,
     "expired_or_closed": 20
   },
   "verification_dimensions": {
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 190,
+      "records": 191,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 190,
+      "api_window_candidates": 191,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -119,11 +119,11 @@
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1350,
+      "records": 1351,
       "procurement_candidates": 0,
-      "unverified": 1350,
+      "unverified": 1351,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1350,
+      "official_listing_candidates": 1351,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 190,
+      "records_count": 191,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1350,
+      "records_count": 1351,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -378,12 +378,12 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 237
+      "records": 232
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 304
+      "records": 309
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -393,7 +393,7 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 190
+      "records": 191
     },
     {
       "source_file": "spain-discovery.json",
@@ -408,7 +408,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 788
+      "records": 789
     }
   ],
   "review_queue_count": 50,
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 32,
+  "diagnostic_missing_urls": 31,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

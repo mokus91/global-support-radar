@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T20:41:58.547963+00:00",
+  "generated_at": "2026-12-08T02:32:58.205207+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 184,
+  "discovered_datasets_count": 182,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -61,6 +61,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "[F1] ÜZLETI KERESÉS",
+      "url": "https://data.gov.gr/dataset/st1-anazhthsh-epixeirhsewn",
+      "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "A 2023–2024-ES KEPEA-PROGRAMOK",
       "url": "https://data.gov.gr/dataset/programmata-kepea-2023-2024",
       "query": "public support programmes",
@@ -109,6 +117,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "A KÖRFORGALMI MEZŐGAZDASÁGI GYÓGYSZERKEZETI KERESKEDELMI TÁROLÁS TÁBLÁZATA",
+      "url": "https://data.gov.gr/dataset/http-www-pnai-gov-gr",
+      "query": "agricultural funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "A MEZŐGAZDASÁGI GYÓGYSZERÉSZETI ÁRUOSZTÁLYOK NYILVÁNTARTÁSBA VÉTELE FTIÓTIÁBAN",
       "url": "https://data.gov.gr/dataset/eggrafh-sto-mhtrwo-katasthmatwn-gewrgikwn-farmakwn-pe-f8iwtidas",
       "query": "agricultural funding",
@@ -117,7 +133,7 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Advertising medium Punkt Wien",
+      "title": "Advertising medium line Vienna",
       "url": "https://www.data.gv.at/infos/geowebservices-potenzial-besser-nutzen/",
       "query": "public support programmes",
       "source_id": "eu-data",
@@ -517,14 +533,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Government Consolidated Fund (Annual)",
-      "url": "https://irisapi.nso.gov.mt/nsi_ws/rest/v2/structure/dataflow/MT1/DF_GOV_CONS_FUND_ANNUAL",
-      "query": "government grants",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "GPS Grants 2021",
       "url": "https://data.grandparissud.fr/explore/dataset/subventions-gps-2021/",
       "query": "government grants",
@@ -608,14 +616,6 @@
       "title": "Guide to Scholarships-Awards-Grants of Public Benefit Properties",
       "url": "https://www1.gsis.gr/gspp/dhpe/faces/adf.task-flow?adf.tfDoc=%2FWEB-INF%2Fodhgos-task-flow.xml&adf.tfId=odhgos-task-flow",
       "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "HATÁROZAT A NEMZETI/EGYÜTT FINANSZÍROZOTT KÖRNYEZETEKRE VONATKOZÓ PROJEKTEK FINANSZÍROZÁSÁNAK FELOSZTÁSÁRÓL",
-      "url": "https://data.gov.gr/dataset/apofash-katanomhs-xrhmatodothshs-se-erga-e8nikoy-skeloys-sygxrhmatodotoymenoy-skeloys",
-      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -880,14 +880,6 @@
       "title": "Inventory of subventions - Etterbeek",
       "url": "https://datastore.brussels/web/data/dataset/f5a2ea96-88e2-4ec7-82ae-ade6e47ee930",
       "query": "subsidies",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "IPA03 - Structural business statistics",
-      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/IPA03/JSON-stat/2.0/en",
-      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -1335,14 +1327,6 @@
     {
       "title": "Subsidies (applications) - Department of State Support and Technical Assistance for EU Programmes at 30. 11. 2023",
       "url": "https://data.gov.sk/dataset/dotacie-ziadosti-odbor-statnych-podpor-a-technickej-pomoci-programov-eu-k-30-11-2023",
-      "query": "public support programmes",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Subsidies (calls) - Department of State Support and Technical Assistance for EU Programmes as of 16. 12. 2022",
-      "url": "https://data.gov.sk/dataset/dotacie-vyzvy-odbor-statnych-podpor-a-technickej-pomoci-programov-eu",
       "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",

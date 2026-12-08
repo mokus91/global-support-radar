@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-07T20:41:47+00:00",
+  "checked_at": "2026-12-08T02:32:45+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 32,
-    "http_error": 8,
+    "connection_error": 31,
+    "http_error": 7,
     "not_found": 2,
-    "reachable": 240,
+    "reachable": 242,
     "restricted": 31
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -42,8 +42,9 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.moet.gov.ae/en/national-programme"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -282,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=97e1dd47-d390-475d-b8c0-42ca27188542&ssb=06291266286&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=9f521d06-dxzy-4188-8477-8c6a4584b376&ssk=botmanager_support@radware.com&ssm=70613900441113824100585506509779&ssn=4f01d0b9b4f154817ad5dba073f313d63b2f3a656731-01c5-4cee-90fa8b&sso=24c3bfc0-9df8e9d6810b2ba11adceb8fae0e5971ee5276630dcdaa9d&ssp=05170427241796673911179666543183413&ssq=00019517600809424192676008476752913848202&ssr=MTM0LjMzLjEwMC44NA==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwM2E2NTY3MzEtMDFjNS00Y2VlLTlmYzAtOWRmOGU5ZDY4MTBiMS0xNzk2Njc2MDA4MzY3MC0wMDI5MGVjMWJlNzU1MzMwYmVjMTAiLCJ1em14IjoiN2ZjMDAwNDZmMDkyMzEtNTk4OS00YTE4LTk1OGItOTVhZWViZmQ4NGY2MS0xNzk2Njc2MDA4MzY3MC0wMTFmOWEwZjlkN2U1ZTMyMWZjMTAifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=8a3d0758-c269-4007-ba2e-0210448abdc5&ssb=48990282549&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=8fc15b23-dxzy-4cb3-9660-bb3d35888965&ssk=botmanager_support@radware.com&ssm=56088881364005976106507618494447&ssn=add2e65b46a9f489cb58e9fe0375397df9a8e64f2ea3-4e2a-45b5-a120e8&sso=59e8690c-49f40ce421160d9480651e2a373249c0c32d5815af44e8ad&ssp=67510966401796691162179665965188286&ssq=29957649707228855958197072286185315882054&ssr=NDAuNzkuMjQ1LjIz&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwidXpteCI6IjdmYzAwMGQ3NTc3N2NhLTYyYTUtNGQ0MC05OGQ5LTdkMWEzNTZlM2FhODEtMTc5NjY5NzA3MjczNjAtMDExNDBlMTQ0ZjdhMTRlYWFhMTEwIiwiX191em1mIjoiN2Y5MDAwZTY0ZjJlYTMtNGUyYS00NWI1LWE5MGMtNDlmNDBjZTQyMTE2MS0xNzk2Njk3MDcyNzM2MC0wMDJlMjUzOWI3ZDhjZGYyM2Y3MTAifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -356,9 +357,8 @@
     },
     {
       "id": "eu-access-finance",
-      "status": "http_error",
-      "http_status": 500,
-      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "eu-funding-guide",
@@ -516,14 +516,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr/"
     },
     {
       "id": "hk-bud-fund",
@@ -991,8 +991,9 @@
     },
     {
       "id": "national-ph-agriculture-2",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.da.gov.ph/services/agricultural-credit-and-financing-programs/"
     },
     {
       "id": "national-ph-business-3",
