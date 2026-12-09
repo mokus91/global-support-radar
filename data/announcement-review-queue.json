@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T07:39:19.222670+00:00",
+  "generated_at": "2026-12-09T08:06:28.954331+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 8,
-  "pending_review": 205,
+  "new_candidates": 9,
+  "pending_review": 214,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 3,
+      "fetched": 5,
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 42,
+      "fetched": 36,
       "status": "ok"
     },
     {
@@ -67,6 +67,154 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "75bcce036a9173e63134",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Global Mine Action Programme 4 (GMAP4)",
+      "url": "https://www.gov.uk/international-development-funding/global-mine-action-programme-4-gmap4",
+      "published_at": "2026-12-09T07:54:18+00:00",
+      "summary": "The FCDO invites proposals by 22 January 2027 for a funding opportunity for humanitarian mine action across 3 multi-country geographic packages.",
+      "matched_keywords": [
+        "funding",
+        "programme",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "d08e0ad73280438f8d7c",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Mental health support for British nationals in the Maldives",
+      "url": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-the-maldives",
+      "published_at": "2026-12-09T07:27:16+00:00",
+      "summary": "Information about support for British nationals experiencing mental health difficulties in the Maldives.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "9cdb8d937a36a96d7ca2",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Requests to amend a patent after grant",
+      "url": "https://www.gov.uk/guidance/requests-to-amend-a-patent-after-grant",
+      "published_at": "2026-12-09T04:30:04+00:00",
+      "summary": "Applications received to amend the specification of a patent under sections 27 and 75 before the court and the Office.",
+      "matched_keywords": [
+        "grant"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "3cbe5c2aa521c3346e07",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Government to reform children’s homes to improve standards",
+      "url": "https://www.gov.uk/government/news/government-to-reform-childrens-homes-to-improve-standards",
+      "published_at": "2026-12-09T00:01:03+00:00",
+      "summary": "The most vulnerable children in England will benefit from a more professional children’s homes sector focussed on their needs.",
+      "matched_keywords": [
+        "benefit"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "15c51d9c6b1ef1c18ba2",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Small businesses generate new economic opportunities across the North",
+      "url": "https://www.canada.ca/en/northern-economic-development/news/2026/12/small-businesses-generate-new-economic-opportunities-across-the-north.html",
+      "published_at": "2026-12-08T21:02:57+00:00",
+      "summary": "Today, the Honourable Rebecca Chartrand, Minister of Northern and Arctic Affairs and Minister responsible for CanNor, announced $1,091,350 for eight projects that support northern small businesses. This funding delivered through CanNor, aligns with the Government of Canada’s strategic priorities by investing in the economic foundations of the Arctic and the North. By strengthening this broader economic ecosystem, CanNor can help ensure northern communities and Indigenous businesses, such as Łı́ı́dlı̨ı̨ Kų́ę́ Hotel NT Ltd. and Coppermine Adventure Tours, are well positioned to contribute to and benefit from future economic opportunities.",
+      "matched_keywords": [
+        "benefit",
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "58f9fcb6c8331a03655d",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Backgrounder: The Government of Canada invests over $1M in northern small businesses",
+      "url": "https://www.canada.ca/en/northern-economic-development/news/2026/12/backgrounder-the-government-of-canada-invests-over-1m-in-northern-small-businesses.html",
+      "published_at": "2026-12-08T21:02:47+00:00",
+      "summary": "The Government of Canada, through CanNor, is providing up to $1,091,350 to eight projects that will support northern entrepreneurs as they develop and scale up their businesses to create new growth opportunities and build a more resilient and diversified economy for Northerners and all Canadians.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "341bf37f4589ffab81c5",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada-Chile Joint Statement",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/canada-chile-joint-statement.html",
+      "published_at": "2026-12-08T19:31:38+00:00",
+      "summary": "The Honourable Anita Anand, Minister of Foreign Affairs of Canada, and Francisco Pérez Mackenna, Minister of Foreign Affairs of Chile, met today in Ottawa. The Ministers held a constructive exchange to review bilateral relations and reaffirmed their commitment to further strengthens their collaboration for the benefit of their people.",
+      "matched_keywords": [
+        "benefit"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "e87ebb4df6b8ad1397bb",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "The United Kingdom supports an integrated international approach to tackling drug trafficking in Africa: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-an-integrated-international-approach-to-tackling-drug-trafficking-in-africa-uk-statement-at-the-un-security-council",
+      "published_at": "2026-12-08T19:07:49+00:00",
+      "summary": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Peace and Security in Africa.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "146178ccfa1ae4e56285",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Secretary of State Sarai announces grassroots Canadian organizations selected for Canada LIFTs Catalyst Fund",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/secretary-of-state-sarai-announces-grassroots-canadian-organizations-selected-for-canada-lifts-catalyst-fund.html",
+      "published_at": "2026-12-08T17:53:10+00:00",
+      "summary": "Today, the Honourable Randeep Sarai, Secretary of State (International Development), announced that more than 30 small and medium-sized Canadian organizations will benefit from the Canada LIFTs Catalyst Fund.",
+      "matched_keywords": [
+        "benefit"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "57418f49636a97c3d22b",
       "country_code": "GB",
