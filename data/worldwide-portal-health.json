@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-09T02:32:38+00:00",
+  "checked_at": "2026-12-09T20:39:24+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 34,
-    "http_error": 7,
+    "connection_error": 35,
+    "http_error": 9,
     "not_found": 4,
-    "reachable": 240,
-    "restricted": 28
+    "reachable": 236,
+    "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -42,9 +42,8 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.moet.gov.ae/en/national-programme"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -103,13 +102,15 @@
     },
     {
       "id": "bg-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.eufunds.bg/bg"
     },
     {
       "id": "eu-national-funds-bg",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.eufunds.bg/bg"
     },
     {
       "id": "bh-tamkeen-enterprise-financing",
@@ -250,13 +251,13 @@
     {
       "id": "cy-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 202,
+      "http_status": 200,
       "final_url": "https://eufunds.com.cy/"
     },
     {
       "id": "eu-national-funds-cy",
       "status": "reachable",
-      "http_status": 202,
+      "http_status": 200,
       "final_url": "https://eufunds.com.cy/"
     },
     {
@@ -281,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=80a01dbf-4b99-4c91-8af0-7b1f99fd37cc&ssb=64853239599&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=d8d91ed6-dxzy-426d-bc4b-6ca507874ddd&ssk=botmanager_support@radware.com&ssm=37830811322576505103127258036767&ssn=2452e9e1cff7a8ba6576c73c9fb510b7f1d66c2b8ba5-8b79-414f-9270c2&sso=b5690425-0d1f1e63e184c5c00ded301a79ab1b058a63d19a1bac0ced&ssp=85755141051796739281179677226785880&ssq=77949638346692756568783466532465926558469&ssr=NC4yNDIuNDUuMjI=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA2YzJiOGJhNS04Yjc5LTQxNGYtOTQyNS0wZDFmMWU2M2UxODQxLTE3OTY3ODM0NjY5OTAwLTAwMjU2MGU4ZjBjZmJmZTM0NmIxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUiLCJ1em14IjoiN2ZjMDAwZmY3NTM4OWYtOTc5My00MWI0LTg4N2QtMGJmNjkxZmQ3YzY0MS0xNzk2NzgzNDY2OTkwMC0wMTE2NDkwYTE5ZGVkNTVmMjM2MTAifQ=="
+      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -355,8 +356,9 @@
     },
     {
       "id": "eu-access-finance",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "http_error",
+      "http_status": 500,
+      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
     },
     {
       "id": "eu-funding-guide",
@@ -372,8 +374,8 @@
     },
     {
       "id": "eu-national-single-portals",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "restricted",
+      "http_status": 429,
       "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
@@ -871,9 +873,8 @@
     },
     {
       "id": "ng-ngcares-livelihood-food-security-grants",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://ngcares.gov.ng/"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "ng-nsipa-social-investment-programmes",
@@ -931,7 +932,7 @@
     {
       "id": "np-social-security-allowance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
     },
     {
@@ -1192,8 +1193,8 @@
     },
     {
       "id": "sg-oursg-grants",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "restricted",
+      "http_status": 403,
       "final_url": "https://www.oursggrants.gov.sg/grants/new"
     },
     {
@@ -1438,9 +1439,8 @@
     },
     {
       "id": "in-national-portal-government-schemes",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.india.gov.in/my-government/schemes"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "sg-nrf-grants",
@@ -1551,14 +1551,14 @@
     },
     {
       "id": "it-cliclavoro",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "http_error",
+      "http_status": 500,
       "final_url": "https://cliclavoro.gov.it/"
     },
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1629,9 +1629,8 @@
     },
     {
       "id": "pl-parp",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.parp.gov.pl/"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "pl-zus",

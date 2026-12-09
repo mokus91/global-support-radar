@@ -1,42 +1,41 @@
 {
-  "generated_at": "2026-12-09T02:33:35.710476+00:00",
+  "generated_at": "2026-12-09T20:40:25.128852+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 7,
+  "records_count": 4,
   "query_errors": [],
   "records": [
     {
-      "id": "947244",
+      "id": "947476",
       "country_code": "ES",
-      "title_original": "BASES ESPECÍFICAS REGULADORAS Y CONVOCATORIA PARA EL OTORGAMIENTO DE SUBVENCIONES DESTINADAS A CENTROS DE SERVICIOS SOCIALES, RECEPTORES DE PERSONAS USUARIAS DEL TRANSPORTE ADAPTADO. EJERCICIO 2025",
-      "coofficial_title": "BASES ESPECÍFIQUES REGULADORES I CONVOCATÒRIA PER A L’ATORGAMENT DE SUBVENCIONS DESTINADES A CENTRES DE SERVEIS SOCIALS, RECEPTORS DE PERSONES USUÀRIES DEL TRANSPORT ADAPTAT. \nEXERCICI 2025 \n",
+      "title_original": "BASES GENERALES REGULADORA  DE AYUDAS ECONÓMICAS POR NACIMIENTO O ADOPCIÓN DE HIJOS EN EL MUNICIPIO DE\nVALVERDON (SALAMANCA)",
+      "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · RIPOLL · CONSORCI DE BENESTAR SOCIAL DEL RIPOLLÈS",
+      "granting_authority": "LOCAL · VALVERDÓN · AYUNTAMIENTO DE VALVERDÓN",
       "regions": [
-        "ES512 - Girona"
+        "ES415 - Salamanca"
       ],
       "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
       "purpose_original": "Servicios Sociales y Promoción Social",
-      "start_date": "2026-12-07",
-      "deadline": "2026-12-31",
+      "start_date": "2026-12-09",
+      "deadline": "2027-02-09",
       "indefinite_open": false,
-      "total_call_budget": 0,
-      "total_call_budget_original": 0,
+      "total_call_budget": 3000,
+      "total_call_budget_original": 3000,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
         "healthcare",
-        "transport",
         "social_support"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947244",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947476",
       "application_url": null,
-      "legal_bases_url": "https://www.cbsripolles.cat/subvencions/",
+      "legal_bases_url": "https://valverdon.sedelectronica.es/info.0",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
@@ -45,70 +44,34 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
-      "id": "947152",
+      "id": "947445",
       "country_code": "ES",
-      "title_original": "Convenio AFA FOLCH i Torres 2026",
+      "title_original": "XXIX concurso de postales de navidad del Ayuntamiento de Benigànim",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · PALAU-SOLITÀ I PLEGAMANS · AYUNTAMIENTO DE PALAU-SOLITÀ I PLEGAMANS",
+      "granting_authority": "LOCAL · BENIGÀNIM · AYUNTAMIENTO DE BENIGÀNIM",
       "regions": [
-        "ES511 - Barcelona"
+        "ES523 - Valencia / València"
       ],
       "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Educación",
-      "start_date": "2026-01-01",
-      "deadline": "2026-12-31",
+      "purpose_original": "Cultura",
+      "start_date": "2026-12-09",
+      "deadline": "2026-12-15",
       "indefinite_open": false,
-      "total_call_budget": 2160,
-      "total_call_budget_original": 2160,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "education"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947152",
-      "application_url": null,
-      "legal_bases_url": "https://bop.diba.cat/anunci/3159658/aprovacio-inicial-de-l-ordenanca-general-de-subvencions-i-les-bases-reguladores-de-les-subvencions-a-entitats-sense-afany-de-lucre-ajuntament-de-palau-solita-i-plegamans",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "947151",
-      "country_code": "ES",
-      "title_original": "Convenio La Descoordinadora 2026",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · PALAU-SOLITÀ I PLEGAMANS · AYUNTAMIENTO DE PALAU-SOLITÀ I PLEGAMANS",
-      "regions": [
-        "ES511 - Barcelona"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Otras actuaciones de carácter económico",
-      "start_date": "2026-01-01",
-      "deadline": "2026-12-31",
-      "indefinite_open": false,
-      "total_call_budget": 8000,
-      "total_call_budget_original": 8000,
+      "total_call_budget": 600,
+      "total_call_budget_original": 600,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
         "all"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947151",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947445",
       "application_url": null,
-      "legal_bases_url": "https://bop.diba.cat/anunci/3159658/aprovacio-inicial-de-l-ordenanca-general-de-subvencions-i-les-bases-reguladores-de-les-subvencions-a-entitats-sense-afany-de-lucre-ajuntament-de-palau-solita-i-plegamans",
+      "legal_bases_url": "https://www.beniganim.es/sites/www.beniganim.es/files/20200926_Uns%20altres_ORDENANZA%20GENERAL%20DE%20CONCESION%20DE%20SUBVENCIONES.pdf",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
@@ -117,110 +80,35 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
-      "id": "947150",
+      "id": "947434",
       "country_code": "ES",
-      "title_original": "Convenio Asociación de Comerciantes 2026",
+      "title_original": "CONVOCATORIA PRESTACIONES SOCIALES DE CARÁCTER ECONÓMICO PARA SITUACIONES DE ESPECIAL NECESIDAD Y/O EMERGENCIA SOCIAL. AÑO 2027 (Tramitación anticipada)",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · PALAU-SOLITÀ I PLEGAMANS · AYUNTAMIENTO DE PALAU-SOLITÀ I PLEGAMANS",
+      "granting_authority": "LOCAL · OVIEDO · AYUNTAMIENTO DE OVIEDO",
       "regions": [
-        "ES511 - Barcelona"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Comercio, Turismo y Pymes",
-      "start_date": "2026-01-01",
-      "deadline": "2026-12-31",
-      "indefinite_open": false,
-      "total_call_budget": 25000,
-      "total_call_budget_original": 25000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "business"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947150",
-      "application_url": null,
-      "legal_bases_url": "https://bop.diba.cat/anunci/3159658/aprovacio-inicial-de-l-ordenanca-general-de-subvencions-i-les-bases-reguladores-de-les-subvencions-a-entitats-sense-afany-de-lucre-ajuntament-de-palau-solita-i-plegamans",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "947036",
-      "country_code": "ES",
-      "title_original": "Concesión de subvenciones en régimen de libre concurrencia del Ayuntamiento de Naut Aran para el ejercicio 2026",
-      "coofficial_title": "Concessió de subvencions de lliure concurrència de l’Ajuntament de Naut Aran per a l’exercici 2026",
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · NAUT ARAN · AYUNTAMIENTO DE NAUT ARAN",
-      "regions": [
-        "ES513 - Lleida"
+        "ES12 - PRINCIPADO DE ASTURIAS"
       ],
       "eligible_beneficiaries_original": [
         "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Educación",
-      "start_date": "2026-12-04",
-      "deadline": "2026-12-23",
-      "indefinite_open": false,
-      "total_call_budget": 7000,
-      "total_call_budget_original": 7000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "education"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947036",
-      "application_url": "https://seu.nautaran.org/catala/Tramites/10FAC0EDE0794DD59C621E04A3697F61.asp",
-      "legal_bases_url": "https://www.nautaran.org/es/doc/ayudas-y-subvenciones-naut-aran-y-emds/ayudas-y-subvenciones-naut-aran/libre-concurrencia/subvenciones-de-libre-concurrencia-ejercicio-2026/",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "947027",
-      "country_code": "ES",
-      "title_original": "CAMPAÑA COMERCIAL FIESTAS DE NAVIDAD 2026-2027",
-      "coofficial_title": "CAMPANYA COMERCIAL FESTES DE NADAL 2026-2027",
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · BEGUES · AYUNTAMIENTO DE BEGUES",
-      "regions": [
-        "ES511 - Barcelona"
-      ],
-      "eligible_beneficiaries_original": [
-        "GRAN EMPRESA",
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
         "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Comercio, Turismo y Pymes",
-      "start_date": "2026-12-05",
-      "deadline": "2027-01-05",
-      "indefinite_open": false,
-      "total_call_budget": 10000,
-      "total_call_budget_original": 10000,
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": null,
+      "deadline": null,
+      "indefinite_open": true,
+      "total_call_budget": 3050000,
+      "total_call_budget_original": 3050000,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
-        "business"
+        "social_support"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947027",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947434",
       "application_url": null,
-      "legal_bases_url": "https://tauler.seu-e.cat/detall?idEns=802070005&idEdicte=ANU20261204121603",
+      "legal_bases_url": "https://www.oviedo.es/documents/25047/1520877/Texto+consolidado+situaciones+emergencia+social+2024.pdf/239cd7b4-f07a-4e08-91f4-9dba07ceee9b",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
@@ -229,35 +117,34 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
-      "id": "946975",
+      "id": "947354",
       "country_code": "ES",
-      "title_original": "Segunda convocatoria abierta de concesión de ayudas del Proyecto Aquileo+, correspondientes a los itinerarios formativos incluidos en la modificación (OP025.M 0002), perteneciente al Programa EFESO del FSE+",
+      "title_original": "BASES Y CONVOCATORIA DE LA CAMPAÑA COMERCIAL PARA EL FOMENTO DEL COMERCIO LOCAL 2026-2027: “REGALA TORREDELCAMPO. CAMPAÑA DE NAVIDAD 2026-2027”",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · MÁLAGA · INSTITUTO MUNICIPAL PARA LA FORMACIÓN Y EL EMPLEO",
+      "granting_authority": "LOCAL · TORREDELCAMPO · AYUNTAMIENTO DE TORREDELCAMPO",
       "regions": [
-        "ES617 - Málaga"
+        "ES616 - Jaén"
       ],
       "eligible_beneficiaries_original": [
         "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Fomento del Empleo",
-      "start_date": "2026-12-04",
-      "deadline": "2027-06-30",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-12-02",
+      "deadline": "2027-01-05",
       "indefinite_open": false,
-      "total_call_budget": 377945,
-      "total_call_budget_original": 377945,
+      "total_call_budget": 1500,
+      "total_call_budget_original": 1500,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
-        "education",
-        "employment"
+        "business"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946975",
-      "application_url": null,
-      "legal_bases_url": "https://imfe.malaga.eu/transparencia/contratos-convenios-y-subvenciones/subvenciones-y-ayudas-publicas/",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947354",
+      "application_url": "https://torredelcampo.sedelectronica.es",
+      "legal_bases_url": "https://torredelcampo.sedelectronica.es/board",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

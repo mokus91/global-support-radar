@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-09T19:48:35.165334+00:00",
+  "generated_at": "2026-12-09T20:44:18.844526+00:00",
   "feeds_checked": 18,
-  "records_checked": 2193,
-  "expired_deadlines": 6,
+  "records_checked": 2188,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1993,
+  "unverified_status": 1990,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 193,
-    "official_listing_candidate": 1906,
-    "unverified": 87,
-    "other": 7
+    "api_window_candidate": 194,
+    "official_listing_candidate": 1905,
+    "unverified": 85,
+    "other": 4
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 193,
-    "needs_verification": 1994,
-    "expired_or_closed": 6
+    "likely_available": 194,
+    "needs_verification": 1993,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 193,
+      "records": 194,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 193,
+      "api_window_candidates": 194,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 7,
+      "records": 4,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 539,
+      "records": 540,
       "procurement_candidates": 0,
-      "unverified": 539,
+      "unverified": 540,
       "api_window_candidates": 0,
-      "official_listing_candidates": 539,
+      "official_listing_candidates": 540,
       "historical_archive_records": 0
     },
     {
@@ -101,9 +101,9 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 8,
+      "records": 6,
       "procurement_candidates": 0,
-      "unverified": 8,
+      "unverified": 6,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
@@ -119,11 +119,11 @@
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1335,
+      "records": 1333,
       "procurement_candidates": 0,
-      "unverified": 1335,
+      "unverified": 1333,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1335,
+      "official_listing_candidates": 1333,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 193,
+      "records_count": 194,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 7,
+      "records_count": 4,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 539,
+      "records_count": 540,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 8,
+      "records_count": 6,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1335,
+      "records_count": 1333,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "temporarily-unavailable",
+      "status": "checked",
       "records_count": 9,
       "http_status": null,
       "freshness": "fresh",
-      "note": "<urlopen error timed out>"
+      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
     },
     {
       "name": "Worldwide — portal reachability",
@@ -368,7 +368,7 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 8
+      "records": 6
     },
     {
       "source_file": "eu-national-category-discovery.json",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 311
+      "records": 312
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -393,17 +393,17 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 193
+      "records": 194
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 7
+      "records": 4
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 561
+      "records": 559
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -1254,6 +1254,26 @@
       ]
     },
     {
+      "source_file": "spain-discovery.json",
+      "id": "947445",
+      "title": "XXIX concurso de postales de navidad del Ayuntamiento de Benigànim",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947445",
+      "deadline": "2026-12-15",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "16381COMPETITIVE_CALLen",
       "title": "VIC FSTP – UNINT Advanced Training Programme Scholarships 2026-2027",
@@ -1354,26 +1374,6 @@
       ]
     },
     {
-      "source_file": "spain-discovery.json",
-      "id": "947036",
-      "title": "Concesión de subvenciones en régimen de libre concurrencia del Ayuntamiento de Naut Aran para el ejercicio 2026",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947036",
-      "deadline": "2026-12-23",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "16801COMPETITIVE_CALLen",
       "title": "Call for proposals for large grants No. 4/SPLOT/GD/2026",
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 34,
+  "diagnostic_missing_urls": 35,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
