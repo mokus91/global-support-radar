@@ -1,77 +1,72 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T20:26:32+00:00",
-  "events_count": 6,
+  "generated_at": "2026-12-09T02:37:39+00:00",
+  "events_count": 5,
   "events": [
     {
       "type": "new",
       "feed": "jgrants-discovery.json",
-      "key": "id:a0wfq000004ihhduag",
-      "title": "令和８年度在宅訪問実施薬局における防犯機器等導入支援事業",
-      "detected_at": "2026-12-08T20:26:32+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:50132976topicsen",
-      "title": "MSCA COFUND 2027",
-      "before": {
-        "status": "31094501",
-        "deadline": "2027-04-06T00:00:00.000+0000",
-        "title": "MSCA COFUND 2027"
-      },
-      "after": {
-        "status": "31094502",
-        "deadline": "2027-04-06T00:00:00.000+0000",
-        "title": "MSCA COFUND 2027"
-      },
-      "detected_at": "2026-12-08T20:26:32+00:00"
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:51665394topicsen",
-      "title": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
-      "detected_at": "2026-12-08T20:26:32+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:361831",
-      "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
-      "before": {
-        "status": "forecasted",
-        "title": "Cooperative Program for Modeling Clinical Transplantation"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-03-08",
-        "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)"
-      },
-      "detected_at": "2026-12-08T20:26:32+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:360159",
-      "title": "Limited Competition: Social, Behavioral, &amp; Economic (SBE) Coordinating Center (U24 Clinical Trial Not Allowed)",
-      "before": {
-        "status": "forecasted",
-        "title": "Limited Competition: Social, Behavioral, &amp; Economic (SBE) Coordinating Center"
-      },
-      "after": {
-        "status": "forecasted",
-        "title": "Limited Competition: Social, Behavioral, &amp; Economic (SBE) Coordinating Center (U24 Clinical Trial Not Allowed)"
-      },
-      "detected_at": "2026-12-08T20:26:32+00:00"
+      "key": "id:a0wfq000004lt4juag",
+      "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-4：ユースケース創出に向けた大型実証）の追加公募",
+      "detected_at": "2026-12-09T02:37:39+00:00"
     },
     {
       "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364097",
-      "title": "OJP FY 2026 Integrity in American Elections Grant Program",
-      "detected_at": "2026-12-08T20:26:32+00:00"
+      "feed": "jgrants-discovery.json",
+      "key": "id:a0wfq000004wlztuag",
+      "title": "令和8年度第２回ふくいの逸品創造ファンド事業",
+      "detected_at": "2026-12-09T02:37:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53295353topicsen",
+      "title": "Erasmus+ Teacher Academies",
+      "before": {
+        "status": "31094501",
+        "deadline": "2027-02-23T00:00:00.000+0000",
+        "title": "Erasmus+ Teacher Academies"
+      },
+      "after": {
+        "status": "31094502",
+        "deadline": "2027-02-23T00:00:00.000+0000",
+        "title": "Erasmus+ Teacher Academies"
+      },
+      "detected_at": "2026-12-09T02:37:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53367420topicsen",
+      "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters",
+      "before": {
+        "status": "31094501",
+        "deadline": "2027-04-21T00:00:00.000+0000",
+        "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters"
+      },
+      "after": {
+        "status": "31094502",
+        "deadline": "2027-04-21T00:00:00.000+0000",
+        "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters"
+      },
+      "detected_at": "2026-12-09T02:37:39+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53367439topicsen",
+      "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters",
+      "before": {
+        "status": "31094501",
+        "deadline": "2027-04-21T00:00:00.000+0000",
+        "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters"
+      },
+      "after": {
+        "status": "31094502",
+        "deadline": "2027-04-21T00:00:00.000+0000",
+        "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters"
+      },
+      "detected_at": "2026-12-09T02:37:39+00:00"
     }
   ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."

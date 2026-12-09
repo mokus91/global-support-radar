@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-08T20:22:38+00:00",
+  "checked_at": "2026-12-09T02:32:38+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 36,
+    "connection_error": 34,
     "http_error": 7,
     "not_found": 4,
-    "reachable": 237,
-    "restricted": 29
+    "reachable": 240,
+    "restricted": 28
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -42,8 +42,9 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.moet.gov.ae/en/national-programme"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -102,15 +103,13 @@
     },
     {
       "id": "bg-eu-funds-single-portal",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.eufunds.bg/bg"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "eu-national-funds-bg",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.eufunds.bg/bg"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "bh-tamkeen-enterprise-financing",
@@ -251,13 +250,13 @@
     {
       "id": "cy-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 202,
       "final_url": "https://eufunds.com.cy/"
     },
     {
       "id": "eu-national-funds-cy",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 202,
       "final_url": "https://eufunds.com.cy/"
     },
     {
@@ -282,7 +281,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
+      "final_url": "https://validate.perfdrive.com/?ssa=80a01dbf-4b99-4c91-8af0-7b1f99fd37cc&ssb=64853239599&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=d8d91ed6-dxzy-426d-bc4b-6ca507874ddd&ssk=botmanager_support@radware.com&ssm=37830811322576505103127258036767&ssn=2452e9e1cff7a8ba6576c73c9fb510b7f1d66c2b8ba5-8b79-414f-9270c2&sso=b5690425-0d1f1e63e184c5c00ded301a79ab1b058a63d19a1bac0ced&ssp=85755141051796739281179677226785880&ssq=77949638346692756568783466532465926558469&ssr=NC4yNDIuNDUuMjI=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA2YzJiOGJhNS04Yjc5LTQxNGYtOTQyNS0wZDFmMWU2M2UxODQxLTE3OTY3ODM0NjY5OTAwLTAwMjU2MGU4ZjBjZmJmZTM0NmIxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUiLCJ1em14IjoiN2ZjMDAwZmY3NTM4OWYtOTc5My00MWI0LTg4N2QtMGJmNjkxZmQ3YzY0MS0xNzk2NzgzNDY2OTkwMC0wMTE2NDkwYTE5ZGVkNTVmMjM2MTAifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -373,9 +372,9 @@
     },
     {
       "id": "eu-national-single-portals",
-      "status": "restricted",
-      "http_status": 429,
-      "final_url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
       "id": "eu-step-funding",
@@ -515,14 +514,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr/"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "hk-bud-fund",
@@ -1559,7 +1558,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1613,7 +1612,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
@@ -1750,18 +1749,21 @@
     },
     {
       "id": "dk-life-denmark-benefits",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://lifeindenmark.borger.dk/"
     },
     {
       "id": "dk-child-benefits",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits"
     },
     {
       "id": "dk-housing-benefits",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://lifeindenmark.borger.dk/housing-and-moving/housing-benefits"
     },
     {
       "id": "dk-business-support",
