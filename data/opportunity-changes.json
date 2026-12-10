@@ -1,71 +1,108 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T09:33:46+00:00",
-  "events_count": 7,
+  "generated_at": "2026-12-10T15:12:46+00:00",
+  "events_count": 11,
   "events": [
     {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:947354",
-      "title": "BASES Y CONVOCATORIA DE LA CAMPAÑA COMERCIAL PARA EL FOMENTO DEL COMERCIO LOCAL 2026-2027: “REGALA TORREDELCAMPO. CAMPAÑA DE NAVIDAD 2026-2027”",
-      "detected_at": "2026-12-10T09:33:46+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "changed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:187607prospectsen",
-      "title": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027",
-      "before": {
-        "status": "31094502",
-        "deadline": "2027-01-29T13:00:53.000+0000",
-        "title": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027"
-      },
-      "after": {
-        "status": "31094502",
-        "deadline": "2027-01-29T13:00:10.000+0000",
-        "title": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027"
-      },
-      "detected_at": "2026-12-10T09:33:46+00:00"
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:360954",
-      "title": "Space Technology Research, Development, Demonstration, and Infusion (SpaceTech REDDI-2026)",
-      "detected_at": "2026-12-10T09:33:46+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:363880",
-      "title": "Landmarks of History and Culture and Summer Institutes",
-      "detected_at": "2026-12-10T09:33:46+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "us-grants-discovery.json",
       "key": "id:363752",
       "title": "IUSE: Innovation in Two-Year College STEM Education (ITYC)",
-      "detected_at": "2026-12-10T09:33:46+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-12-10T15:12:46+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:360893",
+      "title": "Mechanisms Underlying Olfactory Dysfunction in Aging and Alzheimer&rsquo;s Disease and Alzheimer&rsquo;s Disease-Related Dementias (R01 Clinical Trial Optional)",
+      "before": {
+        "status": "forecasted",
+        "title": "Mechanisms Underlying Olfactory Dysfunction in Aging and Alzheimer&rsquo;s Disease and Alzheimer&rsquo;s Disease-Related Dementias"
+      },
+      "after": {
+        "status": "forecasted",
+        "title": "Mechanisms Underlying Olfactory Dysfunction in Aging and Alzheimer&rsquo;s Disease and Alzheimer&rsquo;s Disease-Related Dementias (R01 Clinical Trial Optional)"
+      },
+      "detected_at": "2026-12-10T15:12:46+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:360894",
+      "title": "Understanding Cerebellar Contributions to Cognitive and Affective Functions in Aging and Alzheimer's Disease/Alzheimer's Disease-Related Dementias (R01 Clinical Trials Optional)",
+      "before": {
+        "status": "forecasted",
+        "title": "Understanding Cerebellar Contributions to Cognitive and Affective Functions in Aging and Alzheimer's Disease/Alzheimer's Disease-Related Dementias"
+      },
+      "after": {
+        "status": "forecasted",
+        "title": "Understanding Cerebellar Contributions to Cognitive and Affective Functions in Aging and Alzheimer's Disease/Alzheimer's Disease-Related Dementias (R01 Clinical Trials Optional)"
+      },
+      "detected_at": "2026-12-10T15:12:46+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364363",
+      "title": "NEA Grants for Arts Projects 1, FY 2028",
+      "detected_at": "2026-12-10T15:12:46+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364365",
+      "title": "NEA Research Labs, FY 2028",
+      "detected_at": "2026-12-10T15:12:46+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364364",
+      "title": "NEA Research Grants in the Arts, FY 2028",
+      "detected_at": "2026-12-10T15:12:46+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362025",
+      "title": "HEAL Initiative: A Holistic Approach to Study Non-Addictive Natural Products for Pain Management (U01 Clinical Trial Optional)",
+      "before": {
+        "status": "forecasted",
+        "title": "A Holistic Approach to Study Non-Addictive Natural Products for Pain Management"
+      },
+      "after": {
+        "status": "forecasted",
+        "title": "HEAL Initiative: A Holistic Approach to Study Non-Addictive Natural Products for Pain Management (U01 Clinical Trial Optional)"
+      },
+      "detected_at": "2026-12-10T15:12:46+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364366",
+      "title": "Consortium for Advancing Healthy Aging Interventions",
+      "detected_at": "2026-12-10T15:12:46+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364367",
+      "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
+      "detected_at": "2026-12-10T15:12:46+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "ukri-discovery.json",
+      "key": "fallback:e77d092837075a713e50433ff457ddc645f0401f58f7a9e3497671cda940a290",
+      "title": "2638: Engineering Biology Value Chain Growth Fund: Pilot",
+      "detected_at": "2026-12-10T15:12:46+00:00"
     },
     {
       "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:360159",
-      "title": "Limited Competition: Social, Behavioral, &amp; Economic (SBE) Coordinating Center (U24 Clinical Trial Not Allowed)",
-      "detected_at": "2026-12-10T09:33:46+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364342",
-      "title": "BJA FY 2026 Bridging Immigration-Related Deficits Experienced Nationwide Program: Memphis Safe Initiative Invitation to Apply (Tennessee Bureau of Investigation)",
-      "detected_at": "2026-12-10T09:33:46+00:00",
+      "feed": "ukri-discovery.json",
+      "key": "fallback:c9b553660d614cd6be1cc299ed89337a2728338cf6c69e080bffe8ce7d85d7e0",
+      "title": "Scaling interoperable V2X: bidirectional charging",
+      "detected_at": "2026-12-10T15:12:46+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],
