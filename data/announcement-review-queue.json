@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T08:06:28.954331+00:00",
+  "generated_at": "2026-12-10T08:16:32.168343+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 9,
-  "pending_review": 214,
+  "new_candidates": 10,
+  "pending_review": 224,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 5,
+      "fetched": 4,
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 36,
+      "fetched": 31,
       "status": "ok"
     },
     {
@@ -67,6 +67,176 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "d6dec823ae448a29f6b0",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Support for investment and skilled jobs as £120 million fund fired up to back UK ceramics",
+      "url": "https://www.gov.uk/government/news/support-for-investment-and-skilled-jobs-as-120-million-fund-fired-up-to-back-uk-ceramics",
+      "published_at": "2026-12-10T00:01:06+00:00",
+      "summary": "A Ceramics Industry Support Scheme worth £120 million, with guidance launched today, will back UK ceramics businesses to make them more competitive.",
+      "matched_keywords": [
+        "support",
+        "scheme"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "75f2f804a6d56e0eb39a",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Guidance: Ceramics Industry Support Scheme: applicant guidance",
+      "url": "https://www.gov.uk/government/publications/ceramics-industry-support-scheme-applicant-guidance",
+      "published_at": "2026-12-10T00:01:05+00:00",
+      "summary": "Funding to support UK ceramics manufacturers to invest in energy efficiency, electrification and decarbonisation, to strengthen sector resilience.",
+      "matched_keywords": [
+        "support",
+        "funding",
+        "scheme"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "8521432230c3c8c6dbd4",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "FedNor invests more than $4.7 million in Parry Sound-Muskoka to stabilize, strengthen and diversify the regional economy",
+      "url": "https://www.canada.ca/en/fednor/news/2026/12/fednor-invests-more-than-47-million-in-parry-sound-muskoka-to-stabilize-strengthen-and-diversify-the-regional-economy.html",
+      "published_at": "2026-12-09T21:06:56+00:00",
+      "summary": "Today, the Honourable Patty Hajdu, Minister of Jobs and Families and Minister responsible for FedNor, announced that the Government of Canada is investing $4,725,834 to support 10 initiatives that will fuel key sectors of the economy including tourism, manufacturing, agriculture, defence, and more.",
+      "matched_keywords": [
+        "support",
+        "agriculture"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "78ae2f600a752eca7544",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada investing over $4.7 million to support jobs, growth and a strong economy in Parry Sound-Muskoka",
+      "url": "https://www.canada.ca/en/fednor/news/2026/12/government-of-canada-investing-over-47-million-to-support-jobs-growth-and-a-strong-economy-in-parry-sound-muskoka.html",
+      "published_at": "2026-12-09T21:05:25+00:00",
+      "summary": "Today, the Honourable Patty Hajdu, Minister of Jobs and Families and Minister responsible for FedNor, announced Government of Canada investments totalling $4,725,834 to support 10 projects in Parry Sound-Muskoka that will fuel key sectors of the economy including tourism, manufacturing, agriculture, and more. The funding is provided through FedNor’s Regional Growth Through Innovation Fund (REGI), Targeted Manufacturing Initiative for Northern Ontario (TMINO) and Northern Ontario Development Program (NODP).",
+      "matched_keywords": [
+        "support",
+        "funding",
+        "agriculture",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "bdae1893ee48519420ea",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada invests in critical minerals in Saskatchewan",
+      "url": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-invests-in-critical-minerals-in-saskatchewan.html",
+      "published_at": "2026-12-09T19:49:27+00:00",
+      "summary": "PrairiesCan funding supports new direct lithium extraction",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "a499bbfe7737b0655aca",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada launches Indigenous Partnership for Nature to support Indigenous-led conservation",
+      "url": "https://www.canada.ca/en/environment-climate-change/news/2026/12/canada-launches-indigenous-partnership-for-nature-to-support-indigenous-led-conservation.html",
+      "published_at": "2026-12-09T19:30:17+00:00",
+      "summary": "Today, the Honourable Julie Dabrusin, Minister of the Environment, Climate Change and Nature, and the Honourable Nathalie Provost, Secretary of State (Nature), launched Indigenous Partnership for Nature, backed by an investment of more than $220 million over five years. This initiative will support projects led by First Nations, Inuit, and Métis to protect and conserve lands, waters, species at risk, and migratory birds.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "a33a20d54c7feb077f4c",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada launches Indigenous Partnership for Nature with over $220 million for Indigenous-led conservation",
+      "url": "https://www.canada.ca/en/environment-climate-change/news/2026/12/canada-launches-indigenous-partnership-for-nature-with-over-220-million-for-indigenous-led-conservation.html",
+      "published_at": "2026-12-09T19:30:03+00:00",
+      "summary": "The Government of Canada is investing more than $220 million over five years to support Indigenous-led stewardship and conservation across the country. This investment will be delivered through the newly launched Indigenous Partnership for Nature, which makes it easier than ever for First Nations, Inuit, and Métis applicants to apply for multiple nature priorities.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "cbd00851ba79d678f3a2",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "The people of eastern DRC need to see the benefits of diplomacy reflected in their daily lives: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/the-people-of-eastern-drc-need-to-see-the-benefits-of-diplomacy-reflected-in-their-daily-lives-uk-statement-at-the-un-security-council",
+      "published_at": "2026-12-09T18:42:56+00:00",
+      "summary": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on the Democratic Republic of the Congo",
+      "matched_keywords": [
+        "benefit",
+        "benefits"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "34ff1c4bdf04e098783d",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada launches electronic export certificates for plant and plant products to Brazil and the Philippines, supporting over $480 million in trade",
+      "url": "https://www.canada.ca/en/food-inspection-agency/news/2026/12/canada-launches-electronic-export-certificates-for-plant-and-plant-products-to-brazil-and-the-philippines-supporting-over-480-million-in-trade.html",
+      "published_at": "2026-12-09T16:58:05+00:00",
+      "summary": "Canadian exporters shipping grain, forestry products and other plant commodities to Brazil and the Philippines will now benefit from faster, more secure electronic certification, supporting more than $480 million in annual trade including $124 million in forestry products and $300 million in grain exports.",
+      "matched_keywords": [
+        "benefit",
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "a77bfc8968006b500dd6",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Policy paper: Evidence to the STRB: working conditions for 2027",
+      "url": "https://www.gov.uk/government/publications/evidence-to-the-strb-working-conditions-for-2027",
+      "published_at": "2026-12-09T16:41:12+00:00",
+      "summary": "The Education Secretary’s evidence to the School Teachers’ Review Body (STRB) to support consideration of changes to teachers’ and leaders’ working conditions.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "75bcce036a9173e63134",
       "country_code": "GB",
