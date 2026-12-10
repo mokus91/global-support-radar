@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T15:09:53.101350+00:00",
+  "generated_at": "2026-12-10T20:45:18.696553+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 4,
+  "records_count": 5,
   "query_errors": [],
   "records": [
     {
-      "id": "947513",
+      "id": "947897",
       "country_code": "ES",
-      "title_original": "Convocatoria de una beca de colaboración para apoyar en la actividad del vicedecanato de internacionalización y movilidad de la Facultad de Ciencias Jurídicas y Sociales de la Universidad de Castilla-La Mancha (campus de Toledo). Año 2027",
+      "title_original": "Convocatoria de movilidad internacional erasmus+ KA131 con estados miembros de la UE y terceros países asociados al programa y terceros países no asociados al programa, con fines de docencia. Fase 1 2027 (identif UCLM 1234)",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
       "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
@@ -21,11 +21,11 @@
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
       "purpose_original": "Educación",
-      "start_date": "2026-12-10",
-      "deadline": "2026-12-18",
+      "start_date": "2026-12-03",
+      "deadline": "2027-01-21",
       "indefinite_open": false,
-      "total_call_budget": 2304.67,
-      "total_call_budget_original": 2304.67,
+      "total_call_budget": 115000,
+      "total_call_budget_original": 115000,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
@@ -33,9 +33,9 @@
         "education",
         "transport"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947513",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947897",
       "application_url": null,
-      "legal_bases_url": "https://www.uclm.es/toledo/fcjs/Serviciosestudiante/Convocatorias",
+      "legal_bases_url": "https://www.uclm.es/global/promotores/organos-de-gobierno/vicerrectorado-de-politica-internacional-y-alianzas-globales/ori_publicaciones/2026-12-03-convocatoria-erasmus-ka131-docencia-2026-27",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
@@ -44,22 +44,58 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
-      "id": "947476",
+      "id": "947883",
       "country_code": "ES",
-      "title_original": "BASES GENERALES REGULADORA  DE AYUDAS ECONÓMICAS POR NACIMIENTO O ADOPCIÓN DE HIJOS EN EL MUNICIPIO DE\nVALVERDON (SALAMANCA)",
+      "title_original": "Orden SND/1339/2026, de 25 de noviembre, por la que se aprueban las bases reguladoras y se convoca la selección de operaciones destinadas a entidades locales en el marco del programa «Tardes con Plan»",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · VALVERDÓN · AYUNTAMIENTO DE VALVERDÓN",
+      "granting_authority": "ESTADO · MINISTERIO DE SANIDAD · DIRECCIÓN GENERAL DE SALUD PÚBLICA Y EQUIDAD EN SALUD",
       "regions": [
-        "ES415 - Salamanca"
+        "ES - ESPAÑA "
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": "2026-12-06",
+      "deadline": "2027-02-06",
+      "indefinite_open": false,
+      "total_call_budget": 53894499,
+      "total_call_budget_original": 53894499,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "social_support"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947883",
+      "application_url": "https://sede.mscbs.gob.es/registroElectronico/formularios.htm#idTRAM_TARDESCONPLAN",
+      "legal_bases_url": "https://boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25626.pdf",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "947876",
+      "country_code": "ES",
+      "title_original": "Convocatoria del i concurso buenas prácticas UCLM-Globalcaja 2026",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
+      "regions": [
+        "ES42 - CASTILLA LA MANCHA"
       ],
       "eligible_beneficiaries_original": [
         "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Servicios Sociales y Promoción Social",
-      "start_date": "2026-12-09",
-      "deadline": "2027-02-09",
+      "purpose_original": "Educación",
+      "start_date": "2026-11-05",
+      "deadline": "2026-12-11",
       "indefinite_open": false,
       "total_call_budget": 3000,
       "total_call_budget_original": 3000,
@@ -67,12 +103,11 @@
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
-        "healthcare",
-        "social_support"
+        "education"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947476",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947876",
       "application_url": null,
-      "legal_bases_url": "https://valverdon.sedelectronica.es/info.0",
+      "legal_bases_url": "https://www.uclm.es/global/promotores/organos-de-gobierno/vicerrectorado-de-estudiantes-y-responsabilidad-social/convocatorias-premios/premio-ideas-uclm-emprende-2026#",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
@@ -81,71 +116,71 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
-      "id": "947445",
+      "id": "947869",
       "country_code": "ES",
-      "title_original": "XXIX concurso de postales de navidad del Ayuntamiento de Benigànim",
+      "title_original": "Convocatoria de la III edición de los premios Ideas UCLMEmprende-Globalcaja 2026",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · BENIGÀNIM · AYUNTAMIENTO DE BENIGÀNIM",
+      "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
       "regions": [
-        "ES523 - Valencia / València"
+        "ES42 - CASTILLA LA MANCHA"
       ],
       "eligible_beneficiaries_original": [
         "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Cultura",
-      "start_date": "2026-12-09",
-      "deadline": "2026-12-15",
+      "purpose_original": "Educación",
+      "start_date": "2026-11-05",
+      "deadline": "2026-12-11",
       "indefinite_open": false,
-      "total_call_budget": 600,
-      "total_call_budget_original": 600,
+      "total_call_budget": 3500,
+      "total_call_budget_original": 3500,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "education",
+        "business"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947869",
+      "application_url": null,
+      "legal_bases_url": "https://www.uclm.es/global/promotores/organos-de-gobierno/vicerrectorado-de-estudiantes-y-responsabilidad-social/convocatorias-premios/premio-ideas-uclm-emprende-2026",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "947732",
+      "country_code": "ES",
+      "title_original": "SUBVENCIÓN ASOCIACIÓN AMICS DEL TEATRE DE VILA-SECA",
+      "coofficial_title": "SUBVENCIÓ ASSOCIACIÓ AMICS DEL TEATRE DE VILA-SECA",
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · VILA-SECA · AYUNTAMIENTO DE VILA-SECA",
+      "regions": [
+        "ES514 - Tarragona"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Cultura",
+      "start_date": null,
+      "deadline": null,
+      "indefinite_open": true,
+      "total_call_budget": 12500,
+      "total_call_budget_original": 12500,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
         "all"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947445",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947732",
       "application_url": null,
-      "legal_bases_url": "https://www.beniganim.es/sites/www.beniganim.es/files/20200926_Uns%20altres_ORDENANZA%20GENERAL%20DE%20CONCESION%20DE%20SUBVENCIONES.pdf",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "947434",
-      "country_code": "ES",
-      "title_original": "CONVOCATORIA PRESTACIONES SOCIALES DE CARÁCTER ECONÓMICO PARA SITUACIONES DE ESPECIAL NECESIDAD Y/O EMERGENCIA SOCIAL. AÑO 2027 (Tramitación anticipada)",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · OVIEDO · AYUNTAMIENTO DE OVIEDO",
-      "regions": [
-        "ES12 - PRINCIPADO DE ASTURIAS"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Servicios Sociales y Promoción Social",
-      "start_date": null,
-      "deadline": null,
-      "indefinite_open": true,
-      "total_call_budget": 3050000,
-      "total_call_budget_original": 3050000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "social_support"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947434",
-      "application_url": null,
-      "legal_bases_url": "https://www.oviedo.es/documents/25047/1520877/Texto+consolidado+situaciones+emergencia+social+2024.pdf/239cd7b4-f07a-4e08-91f4-9dba07ceee9b",
+      "legal_bases_url": "https://seu-e.cat/ca/web/vilaseca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/pla-estrategic-de-subvencions-188",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-10T15:09:04+00:00",
+  "checked_at": "2026-12-10T20:44:22+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 35,
+    "connection_error": 31,
     "http_error": 9,
     "not_found": 4,
-    "reachable": 237,
-    "restricted": 28
+    "reachable": 240,
+    "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -42,13 +42,15 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.moet.gov.ae/en/national-programme"
     },
     {
       "id": "at-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "http_error",
+      "http_status": 307,
+      "final_url": "https://www.oerok.gv.at/eu-fonds-2021-2027"
     },
     {
       "id": "eu-national-funds-at",
@@ -281,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
+      "final_url": "https://validate.perfdrive.com/?ssa=154576e4-256e-496f-bb0e-849a68ef2679&ssb=02328238124&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=b7eaed21-dxzy-4911-8145-02b8422d05de&ssk=botmanager_support@radware.com&ssm=42952987800347066107696822462817&ssn=d45a213d6d8bba11cb4c094b06c0ba32024d0207a586-f092-43d4-b1c795&sso=20c06508-65e3aa9122432e0f78b106be961b9bb92f27621c9115f223&ssp=70067562031796966254179697074064090&ssq=15131203536494355993235364379972505438101&ssr=MjAuMTY5LjY5LjEzMQ==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTJjMDlkNmItZGU2MC00NDlhLWJhMTUtYThiYWM4ODg0MzYxMS0xNzk2OTM1MzY0MzE3MC0wMTEwYzY1MDNjZGMwY2FjYzVlMTAiLCJfX3V6bWYiOiI3ZjkwMDAwMjA3YTU4Ni1mMDkyLTQzZDQtYjUwOC02NWUzYWE5MTIyNDMxLTE3OTY5MzUzNjQzMTcwLTAwMjJhMTI2MTRmNjRhNzk3Y2UxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -355,8 +357,9 @@
     },
     {
       "id": "eu-access-finance",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "http_error",
+      "http_status": 500,
+      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
     },
     {
       "id": "eu-funding-guide",
@@ -374,7 +377,7 @@
       "id": "eu-national-single-portals",
       "status": "restricted",
       "http_status": 429,
-      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
+      "final_url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
       "id": "eu-step-funding",
@@ -514,8 +517,9 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr"
     },
     {
       "id": "gr-eu-funds-single-portal",
@@ -760,13 +764,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -806,7 +810,7 @@
     {
       "id": "national-mx-social-2",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.programasparaelbienestar.gob.mx/"
     },
     {
@@ -896,7 +900,7 @@
     {
       "id": "ng-smedan-conditional-grant-scheme",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://smedan.gov.ng/our-programs/cgs/"
     },
     {
@@ -1156,14 +1160,14 @@
     },
     {
       "id": "eu-national-funds-se",
-      "status": "http_error",
-      "http_status": 307,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://eufonder.se/"
     },
     {
       "id": "se-eu-funds-single-portal",
-      "status": "http_error",
-      "http_status": 307,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://eufonder.se/"
     },
     {
@@ -1557,7 +1561,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {

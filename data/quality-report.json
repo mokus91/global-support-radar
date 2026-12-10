@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-10T20:07:46.387998+00:00",
+  "generated_at": "2026-12-10T20:48:13.141809+00:00",
   "feeds_checked": 18,
-  "records_checked": 2180,
+  "records_checked": 2187,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1982,
+  "unverified_status": 1988,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 194,
     "official_listing_candidate": 1906,
-    "unverified": 76,
-    "other": 4
+    "unverified": 82,
+    "other": 5
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 194,
-    "needs_verification": 1981,
-    "expired_or_closed": 5
+    "needs_verification": 1989,
+    "expired_or_closed": 4
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 4,
+      "records": 5,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 540,
+      "records": 539,
       "procurement_candidates": 0,
-      "unverified": 540,
+      "unverified": 539,
       "api_window_candidates": 0,
-      "official_listing_candidates": 540,
+      "official_listing_candidates": 539,
       "historical_archive_records": 0
     },
     {
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 6,
+      "records": 5,
       "procurement_candidates": 0,
-      "unverified": 6,
+      "unverified": 5,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 52,
+      "records": 59,
       "procurement_candidates": 0,
-      "unverified": 52,
+      "unverified": 59,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1334,
+      "records": 1335,
       "procurement_candidates": 0,
-      "unverified": 1334,
+      "unverified": 1335,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1334,
+      "official_listing_candidates": 1335,
       "historical_archive_records": 0
     },
     {
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 4,
+      "records_count": 5,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 540,
+      "records_count": 539,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 6,
+      "records_count": 5,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 52,
+      "records_count": 59,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1334,
+      "records_count": 1335,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -368,12 +368,12 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 6
+      "records": 5
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 52
+      "records": 59
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 312
+      "records": 311
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -398,17 +398,17 @@
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 4
+      "records": 5
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 560
+      "records": 557
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 774
+      "records": 778
     }
   ],
   "review_queue_count": 50,
@@ -1014,6 +1014,46 @@
       ]
     },
     {
+      "source_file": "spain-discovery.json",
+      "id": "947869",
+      "title": "Convocatoria de la III edición de los premios Ideas UCLMEmprende-Globalcaja 2026",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947869",
+      "deadline": "2026-12-11",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "947876",
+      "title": "Convocatoria del i concurso buenas prácticas UCLM-Globalcaja 2026",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947876",
+      "deadline": "2026-12-11",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "16201COMPETITIVE_CALLen",
       "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027",
@@ -1194,26 +1234,6 @@
       ]
     },
     {
-      "source_file": "spain-discovery.json",
-      "id": "947445",
-      "title": "XXIX concurso de postales de navidad del Ayuntamiento de Benigànim",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947445",
-      "deadline": "2026-12-15",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "16381COMPETITIVE_CALLen",
       "title": "VIC FSTP – UNINT Advanced Training Programme Scholarships 2026-2027",
@@ -1268,26 +1288,6 @@
         "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "947513",
-      "title": "Convocatoria de una beca de colaboración para apoyar en la actividad del vicedecanato de internacionalización y movilidad de la Facultad de Ciencias Jurídicas y Sociales de la Universidad de Castilla-La Mancha (campus de Toledo). Año 2027",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947513",
-      "deadline": "2026-12-18",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1417,7 +1417,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 0,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 35,
+  "diagnostic_missing_urls": 31,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
