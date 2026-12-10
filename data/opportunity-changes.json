@@ -1,437 +1,72 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T03:14:16+00:00",
-  "events_count": 60,
+  "generated_at": "2026-12-10T09:33:46+00:00",
+  "events_count": 7,
   "events": [
     {
-      "type": "new",
+      "type": "removed_from_feed",
       "feed": "spain-discovery.json",
-      "key": "id:947513",
-      "title": "Convocatoria de una beca de colaboración para apoyar en la actividad del vicedecanato de internacionalización y movilidad de la Facultad de Ciencias Jurídicas y Sociales de la Universidad de Castilla-La Mancha (campus de Toledo). Año 2027",
-      "detected_at": "2026-12-10T03:14:16+00:00"
+      "key": "id:947354",
+      "title": "BASES Y CONVOCATORIA DE LA CAMPAÑA COMERCIAL PARA EL FOMENTO DEL COMERCIO LOCAL 2026-2027: “REGALA TORREDELCAMPO. CAMPAÑA DE NAVIDAD 2026-2027”",
+      "detected_at": "2026-12-10T09:33:46+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:356605",
-      "title": "FY25 Long Range Broad Agency Announcement (BAA) for Navy and Marine Corps Science and Technology",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:187607prospectsen",
+      "title": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027",
       "before": {
-        "status": "posted",
-        "deadline": "2026-12-31",
-        "title": "FY25 Long Range Broad Agency Announcement (BAA) for Navy and Marine Corps Science and Technology"
+        "status": "31094502",
+        "deadline": "2027-01-29T13:00:53.000+0000",
+        "title": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027"
       },
       "after": {
-        "status": "posted",
-        "deadline": "2027-03-31",
-        "title": "FY25 Long Range Broad Agency Announcement (BAA) for Navy and Marine Corps Science and Technology"
+        "status": "31094502",
+        "deadline": "2027-01-29T13:00:10.000+0000",
+        "title": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027"
       },
-      "detected_at": "2026-12-10T03:14:16+00:00"
+      "detected_at": "2026-12-10T09:33:46+00:00"
     },
     {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100001",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:360954",
+      "title": "Space Technology Research, Development, Demonstration, and Infusion (SpaceTech REDDI-2026)",
+      "detected_at": "2026-12-10T09:33:46+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100004",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:363880",
+      "title": "Landmarks of History and Culture and Summer Institutes",
+      "detected_at": "2026-12-10T09:33:46+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100007",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:363752",
+      "title": "IUSE: Innovation in Two-Year College STEM Education (ITYC)",
+      "detected_at": "2026-12-10T09:33:46+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100014",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:360159",
+      "title": "Limited Competition: Social, Behavioral, &amp; Economic (SBE) Coordinating Center (U24 Clinical Trial Not Allowed)",
+      "detected_at": "2026-12-10T09:33:46+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100018",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100020",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100021",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100026",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100040",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100044",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100045",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100051",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100054",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100058",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100060",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100061",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100062",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100064",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100067",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100072",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100073",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100075",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100077",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100078",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100080",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100082",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100097",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100101",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100102",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100115",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100123",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100132",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100142",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100144",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100150",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100153",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100154",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100164",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100166",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100168",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100169",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100171",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100182",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100184",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100187",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100188",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100190",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100198",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100200",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100205",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100210",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100220",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100221",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100222",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100223",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100226",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100243",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le270100247",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "detected_at": "2026-12-10T03:14:16+00:00"
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364342",
+      "title": "BJA FY 2026 Bridging Immigration-Related Deficits Experienced Nationwide Program: Memphis Safe Initiative Invitation to Apply (Tennessee Bureau of Investigation)",
+      "detected_at": "2026-12-10T09:33:46+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."

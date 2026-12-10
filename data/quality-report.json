@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-10T08:53:49.362895+00:00",
+  "generated_at": "2026-12-10T09:33:46.835017+00:00",
   "feeds_checked": 18,
-  "records_checked": 2189,
-  "expired_deadlines": 4,
+  "records_checked": 2181,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1990,
+  "unverified_status": 1983,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 194,
-    "official_listing_candidate": 1905,
-    "unverified": 85,
-    "other": 5
+    "official_listing_candidate": 1900,
+    "unverified": 83,
+    "other": 4
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 194,
-    "needs_verification": 1988,
-    "expired_or_closed": 7
+    "needs_verification": 1983,
+    "expired_or_closed": 4
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 5,
+      "records": 4,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -110,20 +110,20 @@
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 61,
+      "records": 59,
       "procurement_candidates": 0,
-      "unverified": 61,
+      "unverified": 59,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1333,
+      "records": 1328,
       "procurement_candidates": 0,
-      "unverified": 1333,
+      "unverified": 1328,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1333,
+      "official_listing_candidates": 1328,
       "historical_archive_records": 0
     },
     {
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 5,
+      "records_count": 4,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 61,
+      "records_count": 59,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1333,
+      "records_count": 1328,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "temporarily-unavailable",
+      "status": "checked",
       "records_count": 9,
       "http_status": null,
       "freshness": "fresh",
-      "note": "<urlopen error timed out>"
+      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
     },
     {
       "name": "Worldwide — portal reachability",
@@ -373,7 +373,7 @@
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 61
+      "records": 59
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -398,17 +398,17 @@
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 5
+      "records": 4
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 559
+      "records": 558
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 774
+      "records": 770
     }
   ],
   "review_queue_count": 50,
@@ -1418,7 +1418,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 32,
+  "diagnostic_missing_urls": 35,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
