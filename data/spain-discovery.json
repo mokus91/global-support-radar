@@ -1,11 +1,48 @@
 {
-  "generated_at": "2026-12-09T20:40:25.128852+00:00",
+  "generated_at": "2026-12-10T03:09:48.209647+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 4,
+  "records_count": 5,
   "query_errors": [],
   "records": [
+    {
+      "id": "947513",
+      "country_code": "ES",
+      "title_original": "Convocatoria de una beca de colaboración para apoyar en la actividad del vicedecanato de internacionalización y movilidad de la Facultad de Ciencias Jurídicas y Sociales de la Universidad de Castilla-La Mancha (campus de Toledo). Año 2027",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
+      "regions": [
+        "ES42 - CASTILLA LA MANCHA"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Educación",
+      "start_date": "2026-12-10",
+      "deadline": "2026-12-18",
+      "indefinite_open": false,
+      "total_call_budget": 2304.67,
+      "total_call_budget_original": 2304.67,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "education",
+        "transport"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947513",
+      "application_url": null,
+      "legal_bases_url": "https://www.uclm.es/toledo/fcjs/Serviciosestudiante/Convocatorias",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
     {
       "id": "947476",
       "country_code": "ES",
