@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:06:42.329666+00:00",
+  "generated_at": "2026-12-11T08:36:34.316138+00:00",
   "feeds_checked": 18,
   "records_checked": 2187,
   "expired_deadlines": 2,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 194,
-    "needs_verification": 1990,
-    "expired_or_closed": 3
+    "needs_verification": 1989,
+    "expired_or_closed": 4
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -1075,26 +1075,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "187975PROSPECTSEN",
-      "title": "ROOTS Zambia - Rights, oversight and transparency for Zambia's sustainable development",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187975",
-      "deadline": "2026-12-11T07:00:43.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "187757PROSPECTSEN",
       "title": "Support to Civil Society Organisations (CSOs) and Support to Human Rights and Democracy (HR&D)",
       "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187757",
@@ -1399,6 +1379,25 @@
       "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
       "deadline": "2026-12-11T02:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "187975PROSPECTSEN",
+      "title": "ROOTS Zambia - Rights, oversight and transparency for Zambia's sustainable development",
+      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187975",
+      "deadline": "2026-12-11T07:00:43.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "expired_or_closed",
