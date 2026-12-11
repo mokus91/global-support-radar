@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-10T20:44:22+00:00",
+  "checked_at": "2026-12-11T03:02:37+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 31,
-    "http_error": 9,
+    "connection_error": 35,
+    "http_error": 8,
     "not_found": 4,
-    "reachable": 240,
-    "restricted": 29
+    "reachable": 238,
+    "restricted": 28
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -283,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=154576e4-256e-496f-bb0e-849a68ef2679&ssb=02328238124&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=b7eaed21-dxzy-4911-8145-02b8422d05de&ssk=botmanager_support@radware.com&ssm=42952987800347066107696822462817&ssn=d45a213d6d8bba11cb4c094b06c0ba32024d0207a586-f092-43d4-b1c795&sso=20c06508-65e3aa9122432e0f78b106be961b9bb92f27621c9115f223&ssp=70067562031796966254179697074064090&ssq=15131203536494355993235364379972505438101&ssr=MjAuMTY5LjY5LjEzMQ==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTJjMDlkNmItZGU2MC00NDlhLWJhMTUtYThiYWM4ODg0MzYxMS0xNzk2OTM1MzY0MzE3MC0wMTEwYzY1MDNjZGMwY2FjYzVlMTAiLCJfX3V6bWYiOiI3ZjkwMDAwMjA3YTU4Ni1mMDkyLTQzZDQtYjUwOC02NWUzYWE5MTIyNDMxLTE3OTY5MzUzNjQzMTcwLTAwMjJhMTI2MTRmNjRhNzk3Y2UxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=738cedaa-1ef1-40a1-9452-8ca3cd06306d&ssb=57957230262&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=8cd9847b-dxzy-4ef0-aec4-806b3e2b39c7&ssk=botmanager_support@radware.com&ssm=98787437570028627101830318491410&ssn=df60c2bb731229827cea2d87688c78be1a0fdf066dca-543d-4cb6-839a0e&sso=94cda861-0355389dcd6683068b8ff2991955ed426b00c360ca0fa116&ssp=31124782191796908710179692975363598&ssq=76933695804276085163858042191426461995524&ssr=MTI4LjI0LjE2MC4yNTI=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYWIzODY5YzUtYTNmZi00ODA1LWJiNTAtZTZkODAyZTlmOGNhMS0xNzk2OTU4MDQyMDM3MC0wMTE0NDI5NWNhMTQzNmY2MWFlMTAiLCJfX3V6bWYiOiI3ZjkwMDBkZjA2NmRjYS01NDNkLTRjYjYtODg2MS0wMzU1Mzg5ZGNkNjYxLTE3OTY5NTgwNDIwMzcwLTAwMjUyZDgxOGY2YWM3ODczZjIxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -351,15 +351,13 @@
     },
     {
       "id": "et-startup-proclamation-grants-credit-guarantee",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.startupethiopia.et/Designation"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "eu-access-finance",
-      "status": "http_error",
-      "http_status": 500,
-      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "eu-funding-guide",
@@ -523,9 +521,8 @@
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr/"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "hk-bud-fund",
@@ -764,13 +761,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -810,7 +807,7 @@
     {
       "id": "national-mx-social-2",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.programasparaelbienestar.gob.mx/"
     },
     {
@@ -900,7 +897,7 @@
     {
       "id": "ng-smedan-conditional-grant-scheme",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://smedan.gov.ng/our-programs/cgs/"
     },
     {
@@ -993,9 +990,8 @@
     },
     {
       "id": "national-ph-agriculture-2",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.da.gov.ph/services/agricultural-credit-and-financing-programs/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "national-ph-business-3",
@@ -1374,8 +1370,8 @@
     },
     {
       "id": "vn-2026-sme-digital-transformation-support",
-      "status": "http_error",
-      "http_status": 503,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://vioit.moit.gov.vn/vn/tin-hoat-dong-vien/thong-bao-ve-trien-khai-chuong-trinh-ho-tro-doanh-nghiep-nho-va-vua-nam-2026-6875.4048.html"
     },
     {
@@ -1561,7 +1557,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1596,9 +1592,9 @@
     },
     {
       "id": "nl-uwv-benefits",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.uwv.nl/nl"
+      "status": "http_error",
+      "http_status": 503,
+      "final_url": "https://www.uwv.nl/particulieren/"
     },
     {
       "id": "nl-rvo-agriculture",
@@ -1609,13 +1605,13 @@
     {
       "id": "pl-gov-family-benefits",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-benefits"
     },
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
