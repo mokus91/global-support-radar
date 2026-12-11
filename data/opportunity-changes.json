@@ -1,50 +1,976 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T09:17:33+00:00",
-  "events_count": 6,
+  "generated_at": "2026-12-11T15:04:35+00:00",
+  "events_count": 121,
   "events": [
     {
-      "type": "new",
-      "feed": "jgrants-discovery.json",
-      "key": "id:a0wfq000004phpxuao",
-      "title": "【応募事業者】令和８年度 プラスチック等資源循環システム構築実証事業　＜四次公募＞",
-      "detected_at": "2026-12-11T09:17:33+00:00"
+      "type": "changed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:187909prospectsen",
+      "title": "Une société civile engagée pour des villes résilientes et inclusives, des droits fondamentaux protégés et une faune préservée.",
+      "before": {
+        "status": "31094502",
+        "deadline": "2027-01-11T11:00:19.000+0000",
+        "title": "Une société civile engagée pour des villes résilientes et inclusives, des droits fondamentaux protégés et une faune préservée."
+      },
+      "after": {
+        "status": "31094502",
+        "deadline": "2027-01-11T11:00:25.000+0000",
+        "title": "Une société civile engagée pour des villes résilientes et inclusives, des droits fondamentaux protégés et une faune préservée."
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
     },
     {
       "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:947912",
-      "title": "ALCANCES 2026 SUBVENCIÓN NOMINATIVA",
-      "detected_at": "2026-12-11T09:17:33+00:00"
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53381931topicsen",
+      "title": "Automatic recognition of qualifications and learning periods abroad, and European Higher Education Area (EHEA)",
+      "detected_at": "2026-12-11T15:04:35+00:00"
     },
     {
       "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:947911",
-      "title": "SUBVENCION A LA FEDDRACIÓN PROVINCIAL DE PEÑAS FLAMENCAS PARA DIVERSAS ACTIVIDADES CULTURALES 2026",
-      "detected_at": "2026-12-11T09:17:33+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:947898",
-      "title": "convocatoria de movilidad internacional erasmus+ KA 131 con estados miembros de la EU y terceros países asociados al programa, con fines de formación. Fase 1 2027 (código UCLM 1233)",
-      "detected_at": "2026-12-11T09:17:33+00:00"
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:53381968topicsen",
+      "title": "Automatic recognition of qualifications and learning periods abroad, and European Higher Education Area (EHEA)",
+      "detected_at": "2026-12-11T15:04:35+00:00"
     },
     {
       "type": "removed_from_feed",
       "feed": "eu-open-calls-discovery.json",
-      "key": "id:187975prospectsen",
-      "title": "ROOTS Zambia - Rights, oversight and transparency for Zambia's sustainable development",
-      "detected_at": "2026-12-11T09:17:33+00:00",
+      "key": "id:187757prospectsen",
+      "title": "Support to Civil Society Organisations (CSOs) and Support to Human Rights and Democracy (HR&D)",
+      "detected_at": "2026-12-11T15:04:35+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "removed_from_feed",
+      "type": "changed",
       "feed": "us-grants-discovery.json",
-      "key": "id:364040",
-      "title": "OJJDP FY 2026 Expanding Youth Access to Community-Based Treatment",
-      "detected_at": "2026-12-11T09:17:33+00:00",
+      "key": "id:361282",
+      "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
+      "before": {
+        "status": "forecasted",
+        "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-02-19",
+        "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:361281",
+      "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
+      "before": {
+        "status": "forecasted",
+        "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-02-19",
+        "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364375",
+      "title": "OJP FY 2026 Special Attorneys Program Round 13",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364377",
+      "title": "Preventive Health and Health Services Block Grant - 2027",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:361284",
+      "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
+      "before": {
+        "status": "forecasted",
+        "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-02-19",
+        "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362950",
+      "title": "Childhood Asthma in Urban Settings Clinical Research Network (UM1 Clinical Trial Required)",
+      "before": {
+        "status": "forecasted",
+        "title": "Childhood Asthma in Urban Settings Clinical Research Network"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-05-28",
+        "title": "Childhood Asthma in Urban Settings Clinical Research Network (UM1 Clinical Trial Required)"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364378",
+      "title": "Chesapeake Bay Program 2027/28 Submerged Aquatic Vegetation Aerial Survey",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362731",
+      "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
+      "before": {
+        "status": "forecasted",
+        "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-02-16",
+        "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364376",
+      "title": "FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100143",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100156",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100159",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100167",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100169",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100177",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100180",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100190",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100191",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100193",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100196",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100198",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100204",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100207",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100215",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100216",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100223",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100226",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100239",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100245",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100246",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100247",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100251",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100254",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100256",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100257",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100258",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100262",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100264",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100270",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100276",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100284",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100290",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100291",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100294",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100295",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100309",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100314",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100318",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100320",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100324",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100325",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100331",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100339",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100340",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100343",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100351",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100359",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100362",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100368",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100375",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100377",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100380",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100391",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100396",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100397",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100400",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100411",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100418",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100419",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100422",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100427",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100433",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100436",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100438",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100443",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100451",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100457",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100468",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100481",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100501",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100503",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100513",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100517",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100521",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100523",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100529",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100530",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100532",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100535",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100536",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100543",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100554",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100559",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100562",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100565",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100568",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100573",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100574",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100578",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100583",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100587",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100595",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100599",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100600",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100601",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100607",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100612",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100617",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:lp260100621",
+      "title": "Linkage Projects",
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "hu-nkfih-discovery.json",
+      "key": "id:nkfih-2",
+      "title": "Kétoldalú tudományos és technológiai (TÉT) együttműködés támogatása (2026-1.2.2-TÉT )",
+      "before": {
+        "status": "listed-on-official-current-calls-page",
+        "deadline": "2026-11-20",
+        "title": "Európai kutatási-innovációs szakmai szervezetekben való részvétel támogatása (2026-1.2.3-NETWORKING)"
+      },
+      "after": {
+        "status": "listed-on-official-current-calls-page",
+        "deadline": "2027-01-15",
+        "title": "Kétoldalú tudományos és technológiai (TÉT) együttműködés támogatása (2026-1.2.2-TÉT )"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "hu-nkfih-discovery.json",
+      "key": "id:nkfih-3",
+      "title": "Technológiaspecifikus Kockázati Tőkeprogram (GINOP Plusz-2.5.2-26) . . 200-2000 MFt 2029.12.31",
+      "before": {
+        "status": "listed-on-official-current-calls-page",
+        "deadline": "2027-01-15",
+        "title": "Kétoldalú tudományos és technológiai (TÉT) együttműködés támogatása (2026-1.2.2-TÉT )"
+      },
+      "after": {
+        "status": "listed-on-official-current-calls-page",
+        "title": "Technológiaspecifikus Kockázati Tőkeprogram (GINOP Plusz-2.5.2-26) . . 200-2000 MFt 2029.12.31"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "hu-nkfih-discovery.json",
+      "key": "id:nkfih-4",
+      "title": "Korai fázisú kutatás-fejlesztési kockázati tőkeprogram (GINOP Plusz-2.5.1-25) . . 2029.12.31",
+      "before": {
+        "status": "listed-on-official-current-calls-page",
+        "title": "Technológiaspecifikus Kockázati Tőkeprogram (GINOP Plusz-2.5.2-26) . . 200-2000 MFt 2029.12.31"
+      },
+      "after": {
+        "status": "listed-on-official-current-calls-page",
+        "title": "Korai fázisú kutatás-fejlesztési kockázati tőkeprogram (GINOP Plusz-2.5.1-25) . . 2029.12.31"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "hu-nkfih-discovery.json",
+      "key": "id:nkfih-5",
+      "title": "Az EUREKA programban való magyar részvétel támogatása (2025-1.2.2-EUREKA )",
+      "before": {
+        "status": "listed-on-official-current-calls-page",
+        "title": "Korai fázisú kutatás-fejlesztési kockázati tőkeprogram (GINOP Plusz-2.5.1-25) . . 2029.12.31"
+      },
+      "after": {
+        "status": "listed-on-official-current-calls-page",
+        "deadline": "2027-10-15",
+        "title": "Az EUREKA programban való magyar részvétel támogatása (2025-1.2.2-EUREKA )"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "hu-nkfih-discovery.json",
+      "key": "id:nkfih-6",
+      "title": "Szellemi alkotások hazai és nemzetközi szellemitulajdon-védelmét szolgáló tevékenységek támogatása az alkotások hasznosulásának előmozdítása érdekében (2025-1.1.1-IPARJOG)",
+      "before": {
+        "status": "listed-on-official-current-calls-page",
+        "deadline": "2027-10-15",
+        "title": "Az EUREKA programban való magyar részvétel támogatása (2025-1.2.2-EUREKA )"
+      },
+      "after": {
+        "status": "listed-on-official-current-calls-page",
+        "deadline": "2026-12-18",
+        "title": "Szellemi alkotások hazai és nemzetközi szellemitulajdon-védelmét szolgáló tevékenységek támogatása az alkotások hasznosulásának előmozdítása érdekében (2025-1.1.1-IPARJOG)"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "hu-nkfih-discovery.json",
+      "key": "id:nkfih-7",
+      "title": "KKV-k innovációs képességének támogatása (GINOP Plusz 2.1.3-24)",
+      "before": {
+        "status": "listed-on-official-current-calls-page",
+        "deadline": "2026-12-18",
+        "title": "Szellemi alkotások hazai és nemzetközi szellemitulajdon-védelmét szolgáló tevékenységek támogatása az alkotások hasznosulásának előmozdítása érdekében (2025-1.1.1-IPARJOG)"
+      },
+      "after": {
+        "status": "listed-on-official-current-calls-page",
+        "deadline": "2027-05-04",
+        "title": "KKV-k innovációs képességének támogatása (GINOP Plusz 2.1.3-24)"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "hu-nkfih-discovery.json",
+      "key": "id:nkfih-8",
+      "title": "A Horizont Európa keretprogram II. pillér partnerkereső rendezvényein való részvétel támogatása (WIDERA Travel Grants)",
+      "before": {
+        "status": "listed-on-official-current-calls-page",
+        "deadline": "2027-05-04",
+        "title": "KKV-k innovációs képességének támogatása (GINOP Plusz 2.1.3-24)"
+      },
+      "after": {
+        "status": "listed-on-official-current-calls-page",
+        "deadline": "2027-01-31",
+        "title": "A Horizont Európa keretprogram II. pillér partnerkereső rendezvényein való részvétel támogatása (WIDERA Travel Grants)"
+      },
+      "detected_at": "2026-12-11T15:04:35+00:00"
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "hu-nkfih-discovery.json",
+      "key": "id:nkfih-9",
+      "title": "A Horizont Európa keretprogram II. pillér partnerkereső rendezvényein való részvétel támogatása (WIDERA Travel Grants)",
+      "detected_at": "2026-12-11T15:04:35+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],

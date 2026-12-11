@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-11T14:26:46.343445+00:00",
+  "generated_at": "2026-12-11T15:04:35.285905+00:00",
   "feeds_checked": 18,
-  "records_checked": 2189,
-  "expired_deadlines": 1,
+  "records_checked": 2194,
+  "expired_deadlines": 0,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1986,
+  "unverified_status": 1991,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 195,
-    "official_listing_candidate": 1904,
-    "unverified": 82,
+    "official_listing_candidate": 1908,
+    "unverified": 83,
     "other": 8
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 195,
-    "needs_verification": 1991,
-    "expired_or_closed": 3
+    "needs_verification": 1998,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 534,
+      "records": 535,
       "procurement_candidates": 0,
-      "unverified": 534,
+      "unverified": 535,
       "api_window_candidates": 0,
-      "official_listing_candidates": 534,
+      "official_listing_candidates": 535,
       "historical_archive_records": 0
     },
     {
@@ -101,9 +101,9 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 5,
+      "records": 6,
       "procurement_candidates": 0,
-      "unverified": 5,
+      "unverified": 6,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
@@ -119,11 +119,11 @@
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1338,
+      "records": 1342,
       "procurement_candidates": 0,
-      "unverified": 1338,
+      "unverified": 1342,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1338,
+      "official_listing_candidates": 1342,
       "historical_archive_records": 0
     },
     {
@@ -142,7 +142,7 @@
       "unverified": 0,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
-      "historical_archive_records": 100
+      "historical_archive_records": 200
     },
     {
       "file": "ca-cihr-discovery.json",
@@ -173,11 +173,11 @@
     },
     {
       "file": "hu-nkfih-discovery.json",
-      "records": 9,
+      "records": 8,
       "procurement_candidates": 0,
-      "unverified": 9,
+      "unverified": 8,
       "api_window_candidates": 0,
-      "official_listing_candidates": 9,
+      "official_listing_candidates": 8,
       "historical_archive_records": 0
     },
     {
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 534,
+      "records_count": 535,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 5,
+      "records_count": 6,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1338,
+      "records_count": 1342,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -303,7 +303,7 @@
       "name": "Australia — ARC",
       "file": "au-arc-grants-discovery.json",
       "status": "temporarily-unavailable",
-      "records_count": 100,
+      "records_count": 200,
       "http_status": null,
       "freshness": "fresh",
       "note": "The read operation timed out"
@@ -339,7 +339,7 @@
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
       "status": "checked",
-      "records_count": 9,
+      "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
       "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
@@ -368,7 +368,7 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 5
+      "records": 6
     },
     {
       "source_file": "eu-national-category-discovery.json",
@@ -378,17 +378,17 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 228
+      "records": 230
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 306
+      "records": 305
     },
     {
       "source_file": "hu-nkfih-discovery.json",
       "source_status": "listed-on-official-current-calls-page",
-      "records": 9
+      "records": 8
     },
     {
       "source_file": "jgrants-discovery.json",
@@ -403,12 +403,12 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 557
+      "records": 553
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 781
+      "records": 789
     }
   ],
   "review_queue_count": 50,
@@ -1014,6 +1014,26 @@
       ]
     },
     {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003ePpBUAU",
+      "title": "令和８年度　東京都入退院時連携支援事業補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003ePpBUAU",
+      "deadline": "2026-12-31T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "spain-discovery.json",
       "id": "947869",
       "title": "Convocatoria de la III edición de los premios Ideas UCLMEmprende-Globalcaja 2026",
@@ -1391,34 +1411,15 @@
       "missing_details": [
         "eligibility"
       ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "187757PROSPECTSEN",
-      "title": "Support to Civil Society Organisations (CSOs) and Support to Human Rights and Democracy (HR&D)",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187757",
-      "deadline": "2026-12-11T10:00:26.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
     }
   ],
   "non_opportunity_records": 5,
   "procurement_candidate_records": 0,
   "procurement_review_queue_count": 0,
   "procurement_review_queue": [],
-  "historical_archive_records": 100,
+  "historical_archive_records": 200,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 33,
+  "diagnostic_missing_urls": 31,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

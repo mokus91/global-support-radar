@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-11T09:14:15+00:00",
+  "checked_at": "2026-12-11T15:01:20+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 33,
-    "http_error": 11,
+    "connection_error": 31,
+    "http_error": 8,
     "not_found": 4,
-    "reachable": 238,
+    "reachable": 243,
     "restricted": 27
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -283,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=fe3f0876-a03f-4822-8137-689337f815e5&ssb=05641211016&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=7507af0c-dxzy-4b95-a1e6-f89058a79b48&ssk=botmanager_support@radware.com&ssm=18570903217883170102640369121557&ssn=9b10b51bc2bd36e85d04e56fdb29215e5375ba55cc04-616c-4bbb-b98134&sso=d6dc0cca-e3de7ac572bbeb05d847a15a1769197aa15fb7c1dcee2ad1&ssp=31602169901796964705179692405976010&ssq=60912298036267128996880362166647565402206&ssr=NDguMjAwLjEwMC4xOTU=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiYTU1Y2MwNC02MTZjLTRiYmItYmNjYS1lM2RlN2FjNTcyYmIxLTE3OTY5ODAzNjIyMDQwLTAwMjkxYTVkZWVmZjQ1NjZkODcxMCIsInV6bXgiOiI3ZmMwMDAyMjhhYzNhMy0zY2M1LTQ3YWUtOGQyMy01YmVhM2Q4NzlhMTgxLTE3OTY5ODAzNjIyMDQwLTAxMTgzNDgwZjEwMGQ4ZGQ2NGMxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=230bfa8f-4074-4dea-b034-94fe280e7043&ssb=33546295853&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=d66f3285-dxzy-4174-8de8-e8c5abd72a89&ssk=botmanager_support@radware.com&ssm=04097420377037961105624127597876&ssn=48f007927342430feb77c364db988ad46d4ccd4dc761-14c6-46ea-a99707&sso=c651fd90-02b16479ff8e18722c7411d6f14d40e240a656ce913186bd&ssp=94612570471797094156179708225216739&ssq=02300850118745721361401187648888778239600&ssr=MTcyLjE2OS4yNTUuMTIy&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNmQ4ZDEyZTUtZmMyMC00NWE0LWIyNzItZmNlYzY3ODM1M2IxMS0xNzk3MDAxMTg3NjM3MC0wMTFlZDk3MzU5ODQzMTUyMzIwMTAiLCJfX3V6bWYiOiI3ZjkwMDBjZDRkYzc2MS0xNGM2LTQ2ZWEtYWQ5MC0wMmIxNjQ3OWZmOGUxLTE3OTcwMDExODc2MzcwLTAwMmEzZWU3ZTcwZmFmODcyZTMxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -357,8 +357,9 @@
     },
     {
       "id": "eu-access-finance",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "http_error",
+      "http_status": 500,
+      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
     },
     {
       "id": "eu-funding-guide",
@@ -516,14 +517,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr/"
     },
     {
       "id": "hk-bud-fund",
@@ -762,13 +763,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -886,7 +887,7 @@
     {
       "id": "ng-smedan-adep-agribusiness-support",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://smedan.gov.ng/our-programs/adep/"
     },
     {
@@ -1212,15 +1213,15 @@
     },
     {
       "id": "eu-national-funds-si",
-      "status": "http_error",
-      "http_status": 502,
-      "final_url": "https://www.evropskasredstva.si/"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://evropskasredstva.si/"
     },
     {
       "id": "si-eu-funds-single-portal",
-      "status": "http_error",
-      "http_status": 502,
-      "final_url": "https://www.evropskasredstva.si/"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://evropskasredstva.si/"
     },
     {
       "id": "eu-national-funds-sk",
@@ -1271,8 +1272,8 @@
     },
     {
       "id": "to-tupulaki-community-grants",
-      "status": "http_error",
-      "http_status": 520,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://tonga.highcommission.gov.au/nkfa/DirectAidProgram.html"
     },
     {
@@ -1440,8 +1441,9 @@
     },
     {
       "id": "in-national-portal-government-schemes",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.india.gov.in/my-government/schemes"
     },
     {
       "id": "sg-nrf-grants",
@@ -1594,9 +1596,9 @@
     },
     {
       "id": "nl-uwv-benefits",
-      "status": "http_error",
-      "http_status": 503,
-      "final_url": "https://www.uwv.nl/particulieren/"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.uwv.nl/nl"
     },
     {
       "id": "nl-rvo-agriculture",
@@ -1607,7 +1609,7 @@
     {
       "id": "pl-gov-family-benefits",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-benefits"
     },
     {
@@ -1619,7 +1621,7 @@
     {
       "id": "pl-social-assistance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/gov/skorzystaj-z-pomocy-spolecznej"
     },
     {

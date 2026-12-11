@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:15:51.286929+00:00",
+  "generated_at": "2026-12-11T15:02:44.543331+00:00",
   "source_id": "eu-funding",
   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
   "purpose": "Candidates returned by the official portal status filters, sorted by nearest upcoming deadline first; past closing dates are excluded where parseable. Records remain unverified; check the original call page before relying on status or eligibility.",
@@ -13,7 +13,7 @@
   "pages_fetched": 13,
   "maximum_pages": 100,
   "pagination_complete": true,
-  "records_count": 534,
+  "records_count": 535,
   "records": [
     {
       "id": "16201COMPETITIVE_CALLen",
@@ -33,27 +33,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281107+00:00"
-    },
-    {
-      "id": "187757PROSPECTSEN",
-      "title": "Support to Civil Society Organisations (CSOs) and Support to Human Rights and Democracy (HR&D)",
-      "opportunity_type": "funding_candidate",
-      "classification_basis": "title_identifier_keyword_heuristic; verify original notice",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187757",
-      "identifier": "EuropeAid/187757/DD/ACT/KH",
-      "programme": "111111",
-      "start_date": "2026-10-22T04:00:57.000+0000",
-      "deadline": "2026-12-11T10:00:26.000+0000",
-      "budget": "5993000",
-      "source_language": "en",
-      "source_id": "eu-funding",
-      "record_type": "current-deadline-discovery-candidate",
-      "verification_status": "unverified",
-      "status": "31094502",
-      "status_code": "31094502",
-      "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285056+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538194+00:00"
     },
     {
       "id": "16481COMPETITIVE_CALLen",
@@ -73,7 +53,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281052+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538152+00:00"
     },
     {
       "id": "16281COMPETITIVE_CALLen",
@@ -93,7 +73,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281064+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538161+00:00"
     },
     {
       "id": "16721COMPETITIVE_CALLen",
@@ -113,7 +93,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281260+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538328+00:00"
     },
     {
       "id": "16482COMPETITIVE_CALLen",
@@ -133,7 +113,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281116+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538203+00:00"
     },
     {
       "id": "16601COMPETITIVE_CALLen",
@@ -153,7 +133,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281094+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538184+00:00"
     },
     {
       "id": "16121COMPETITIVE_CALLen",
@@ -173,7 +153,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281042+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538143+00:00"
     },
     {
       "id": "52252019TOPICSen",
@@ -193,7 +173,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282075+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539004+00:00"
     },
     {
       "id": "52252040TOPICSen",
@@ -213,7 +193,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282933+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539757+00:00"
     },
     {
       "id": "52891293TOPICSen",
@@ -233,7 +213,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283408+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540173+00:00"
     },
     {
       "id": "16381COMPETITIVE_CALLen",
@@ -253,7 +233,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281074+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538170+00:00"
     },
     {
       "id": "13903COMPETITIVE_CALLen",
@@ -273,7 +253,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281180+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538262+00:00"
     },
     {
       "id": "17239COMPETITIVE_CALLen",
@@ -293,7 +273,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281355+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538432+00:00"
     },
     {
       "id": "187897PROSPECTSEN",
@@ -313,7 +293,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284396+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540988+00:00"
     },
     {
       "id": "16821COMPETITIVE_CALLen",
@@ -333,7 +313,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281250+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538321+00:00"
     },
     {
       "id": "52641807TOPICSen",
@@ -353,7 +333,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284558+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541128+00:00"
     },
     {
       "id": "16801COMPETITIVE_CALLen",
@@ -373,7 +353,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281213+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538290+00:00"
     },
     {
       "id": "16842COMPETITIVE_CALLen",
@@ -393,7 +373,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281240+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538313+00:00"
     },
     {
       "id": "17001COMPETITIVE_CALLen",
@@ -413,7 +393,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281222+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538298+00:00"
     },
     {
       "id": "16861COMPETITIVE_CALLen",
@@ -433,7 +413,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281439+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538503+00:00"
     },
     {
       "id": "13326COMPETITIVE_CALLen",
@@ -453,7 +433,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.280960+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538073+00:00"
     },
     {
       "id": "13328COMPETITIVE_CALLen",
@@ -473,7 +453,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.280902+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538022+00:00"
     },
     {
       "id": "13327COMPETITIVE_CALLen",
@@ -493,7 +473,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.280922+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538041+00:00"
     },
     {
       "id": "17043COMPETITIVE_CALLen",
@@ -513,7 +493,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281447+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538510+00:00"
     },
     {
       "id": "52805487TOPICSen",
@@ -533,7 +513,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282856+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539691+00:00"
     },
     {
       "id": "17237COMPETITIVE_CALLen",
@@ -553,7 +533,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281321+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538401+00:00"
     },
     {
       "id": "17121COMPETITIVE_CALLen",
@@ -573,7 +553,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281511+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538564+00:00"
     },
     {
       "id": "16761COMPETITIVE_CALLen",
@@ -593,7 +573,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281231+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538306+00:00"
     },
     {
       "id": "52438216TOPICSen",
@@ -613,7 +593,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284568+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541137+00:00"
     },
     {
       "id": "52929270TOPICSen",
@@ -633,7 +613,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283272+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540056+00:00"
     },
     {
       "id": "17243COMPETITIVE_CALLen",
@@ -653,7 +633,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281363+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538440+00:00"
     },
     {
       "id": "16621COMPETITIVE_CALLen",
@@ -673,7 +653,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281347+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538426+00:00"
     },
     {
       "id": "17241COMPETITIVE_CALLen",
@@ -693,18 +673,18 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281372+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538449+00:00"
     },
     {
       "id": "187909PROSPECTSEN",
       "title": "Une société civile engagée pour des villes résilientes et inclusives, des droits fondamentaux protégés et une faune préservée.",
       "opportunity_type": "funding_candidate",
       "classification_basis": "title_identifier_keyword_heuristic; verify original notice",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187909",
+      "official_url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187909",
       "identifier": "EuropeAid/187909/DD/ACT/CG",
       "programme": "111111",
       "start_date": "2026-11-20T12:00:18.000+0000",
-      "deadline": "2027-01-11T11:00:19.000+0000",
+      "deadline": "2027-01-11T11:00:25.000+0000",
       "budget": "6062000",
       "source_language": "en",
       "source_id": "eu-funding",
@@ -713,7 +693,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284692+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542076+00:00"
     },
     {
       "id": "17181COMPETITIVE_CALLen",
@@ -733,7 +713,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281491+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538549+00:00"
     },
     {
       "id": "187968PROSPECTSEN",
@@ -753,7 +733,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281269+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538337+00:00"
     },
     {
       "id": "52256519TOPICSen",
@@ -773,7 +753,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282091+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539019+00:00"
     },
     {
       "id": "52664793TOPICSen",
@@ -793,7 +773,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283331+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540109+00:00"
     },
     {
       "id": "52676172TOPICSen",
@@ -813,7 +793,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282066+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538995+00:00"
     },
     {
       "id": "16641COMPETITIVE_CALLen",
@@ -833,7 +813,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281085+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538177+00:00"
     },
     {
       "id": "16741COMPETITIVE_CALLen",
@@ -853,7 +833,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281196+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538276+00:00"
     },
     {
       "id": "16841COMPETITIVE_CALLen",
@@ -873,7 +853,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281456+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538517+00:00"
     },
     {
       "id": "17061COMPETITIVE_CALLen",
@@ -893,7 +873,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281392+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538464+00:00"
     },
     {
       "id": "52303908TOPICSen",
@@ -913,7 +893,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283947+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540624+00:00"
     },
     {
       "id": "52303917TOPICSen",
@@ -933,7 +913,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283861+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540548+00:00"
     },
     {
       "id": "52303926TOPICSen",
@@ -953,7 +933,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283626+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540352+00:00"
     },
     {
       "id": "52303934TOPICSen",
@@ -973,7 +953,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284355+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540953+00:00"
     },
     {
       "id": "52303942TOPICSen",
@@ -993,7 +973,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283546+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540285+00:00"
     },
     {
       "id": "52303950TOPICSen",
@@ -1013,7 +993,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284310+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540916+00:00"
     },
     {
       "id": "52303958TOPICSen",
@@ -1033,7 +1013,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284302+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540909+00:00"
     },
     {
       "id": "52546784TOPICSen",
@@ -1053,7 +1033,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282083+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539011+00:00"
     },
     {
       "id": "52664185TOPICSen",
@@ -1073,7 +1053,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283433+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540187+00:00"
     },
     {
       "id": "52664238TOPICSen",
@@ -1093,7 +1073,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284264+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540879+00:00"
     },
     {
       "id": "52664269TOPICSen",
@@ -1113,7 +1093,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284344+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540945+00:00"
     },
     {
       "id": "52664320TOPICSen",
@@ -1133,7 +1113,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283556+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540292+00:00"
     },
     {
       "id": "52664370TOPICSen",
@@ -1153,7 +1133,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283340+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540117+00:00"
     },
     {
       "id": "52664453TOPICSen",
@@ -1173,7 +1153,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284031+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540679+00:00"
     },
     {
       "id": "52664522TOPICSen",
@@ -1193,7 +1173,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283421+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540180+00:00"
     },
     {
       "id": "52664569TOPICSen",
@@ -1213,7 +1193,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284253+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540871+00:00"
     },
     {
       "id": "16261COMPETITIVE_CALLen",
@@ -1233,7 +1213,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281465+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538525+00:00"
     },
     {
       "id": "15741COMPETITIVE_CALLen",
@@ -1253,7 +1233,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281400+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538473+00:00"
     },
     {
       "id": "187670PROSPECTSEN",
@@ -1273,7 +1253,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285518+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541964+00:00"
     },
     {
       "id": "17238COMPETITIVE_CALLen",
@@ -1293,7 +1273,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281330+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538411+00:00"
     },
     {
       "id": "17563COMPETITIVE_CALLen",
@@ -1313,7 +1293,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283921+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540602+00:00"
     },
     {
       "id": "17281COMPETITIVE_CALLen",
@@ -1333,7 +1313,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281410+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538480+00:00"
     },
     {
       "id": "52570328TOPICSen",
@@ -1353,7 +1333,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282209+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539124+00:00"
     },
     {
       "id": "52968501TOPICSen",
@@ -1373,7 +1353,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284576+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541144+00:00"
     },
     {
       "id": "53050046TOPICSen",
@@ -1393,7 +1373,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284585+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541152+00:00"
     },
     {
       "id": "17101COMPETITIVE_CALLen",
@@ -1413,7 +1393,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283930+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540609+00:00"
     },
     {
       "id": "17261COMPETITIVE_CALLen",
@@ -1433,7 +1413,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281547+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538594+00:00"
     },
     {
       "id": "52304288TOPICSen",
@@ -1453,7 +1433,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284039+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540686+00:00"
     },
     {
       "id": "187805PROSPECTSEN",
@@ -1473,7 +1453,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281482+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538540+00:00"
     },
     {
       "id": "17044COMPETITIVE_CALLen",
@@ -1493,7 +1473,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281519+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538571+00:00"
     },
     {
       "id": "17141COMPETITIVE_CALLen",
@@ -1513,7 +1493,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283913+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540595+00:00"
     },
     {
       "id": "17021COMPETITIVE_CALLen",
@@ -1533,7 +1513,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281473+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538532+00:00"
     },
     {
       "id": "52657951TOPICSen",
@@ -1553,7 +1533,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284655+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541212+00:00"
     },
     {
       "id": "52766713TOPICSen",
@@ -1573,7 +1553,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283139+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539940+00:00"
     },
     {
       "id": "17562COMPETITIVE_CALLen",
@@ -1593,7 +1573,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283904+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540587+00:00"
     },
     {
       "id": "17481COMPETITIVE_CALLen",
@@ -1613,7 +1593,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281581+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538623+00:00"
     },
     {
       "id": "17522COMPETITIVE_CALLen",
@@ -1633,7 +1613,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282838+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539674+00:00"
     },
     {
       "id": "188187PROSPECTSEN",
@@ -1653,7 +1633,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285196+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541675+00:00"
     },
     {
       "id": "51104692TOPICSen",
@@ -1673,7 +1653,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282920+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539748+00:00"
     },
     {
       "id": "51426107TOPICSen",
@@ -1693,7 +1673,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282393+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539286+00:00"
     },
     {
       "id": "16881COMPETITIVE_CALLen",
@@ -1713,7 +1693,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281501+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538556+00:00"
     },
     {
       "id": "17463COMPETITIVE_CALLen",
@@ -1733,7 +1713,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284234+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540856+00:00"
     },
     {
       "id": "51348921TOPICSen",
@@ -1753,7 +1733,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285445+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541898+00:00"
     },
     {
       "id": "52641786TOPICSen",
@@ -1773,7 +1753,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284710+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541227+00:00"
     },
     {
       "id": "52663814TOPICSen",
@@ -1793,7 +1773,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283719+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540424+00:00"
     },
     {
       "id": "16061COMPETITIVE_CALLen",
@@ -1813,7 +1793,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281015+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538121+00:00"
     },
     {
       "id": "185824PROSPECTSEN",
@@ -1833,7 +1813,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285274+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541741+00:00"
     },
     {
       "id": "187607PROSPECTSEN",
@@ -1853,7 +1833,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285622+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542060+00:00"
     },
     {
       "id": "16941COMPETITIVE_CALLen",
@@ -1873,7 +1853,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281338+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538418+00:00"
     },
     {
       "id": "17461COMPETITIVE_CALLen",
@@ -1893,7 +1873,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281555+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538601+00:00"
     },
     {
       "id": "16321COMPETITIVE_CALLen",
@@ -1913,7 +1893,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283938+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540616+00:00"
     },
     {
       "id": "12743COMPETITIVE_CALLen",
@@ -1933,7 +1913,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.280971+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538082+00:00"
     },
     {
       "id": "17002COMPETITIVE_CALLen",
@@ -1953,7 +1933,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281419+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538486+00:00"
     },
     {
       "id": "50127953TOPICSen",
@@ -1973,7 +1953,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284772+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541277+00:00"
     },
     {
       "id": "50127970TOPICSen",
@@ -1993,7 +1973,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284786+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541292+00:00"
     },
     {
       "id": "50127991TOPICSen",
@@ -2013,7 +1993,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284763+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541270+00:00"
     },
     {
       "id": "50128010TOPICSen",
@@ -2033,7 +2013,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284830+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541328+00:00"
     },
     {
       "id": "50128031TOPICSen",
@@ -2053,7 +2033,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284801+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541306+00:00"
     },
     {
       "id": "50128050TOPICSen",
@@ -2073,7 +2053,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284814+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541313+00:00"
     },
     {
       "id": "50128065TOPICSen",
@@ -2093,7 +2073,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281760+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538721+00:00"
     },
     {
       "id": "50128083TOPICSen",
@@ -2113,7 +2093,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281625+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538662+00:00"
     },
     {
       "id": "50128100TOPICSen",
@@ -2133,7 +2113,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285073+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541567+00:00"
     },
     {
       "id": "50128116TOPICSen",
@@ -2153,7 +2133,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284822+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541321+00:00"
     },
     {
       "id": "50128131TOPICSen",
@@ -2173,7 +2153,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284779+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541285+00:00"
     },
     {
       "id": "50128150TOPICSen",
@@ -2193,7 +2173,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284794+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541299+00:00"
     },
     {
       "id": "50131259TOPICSen",
@@ -2213,7 +2193,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281894+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538840+00:00"
     },
     {
       "id": "50131280TOPICSen",
@@ -2233,7 +2213,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281870+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538819+00:00"
     },
     {
       "id": "50131715TOPICSen",
@@ -2253,7 +2233,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284729+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541240+00:00"
     },
     {
       "id": "50131748TOPICSen",
@@ -2273,7 +2253,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284737+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541249+00:00"
     },
     {
       "id": "52519580TOPICSen",
@@ -2293,7 +2273,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281997+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538939+00:00"
     },
     {
       "id": "52616142TOPICSen",
@@ -2313,7 +2293,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282107+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539034+00:00"
     },
     {
       "id": "52663232TOPICSen",
@@ -2333,7 +2313,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284745+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541256+00:00"
     },
     {
       "id": "52769227TOPICSen",
@@ -2353,7 +2333,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285081+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541574+00:00"
     },
     {
       "id": "53046693TOPICSen",
@@ -2373,7 +2353,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284902+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541417+00:00"
     },
     {
       "id": "53046721TOPICSen",
@@ -2393,7 +2373,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284951+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541462+00:00"
     },
     {
       "id": "53046749TOPICSen",
@@ -2413,7 +2393,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285022+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541529+00:00"
     },
     {
       "id": "53046777TOPICSen",
@@ -2433,7 +2413,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284847+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541344+00:00"
     },
     {
       "id": "53046805TOPICSen",
@@ -2453,7 +2433,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284967+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541476+00:00"
     },
     {
       "id": "53096851TOPICSen",
@@ -2473,7 +2453,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285065+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541558+00:00"
     },
     {
       "id": "53099729TOPICSen",
@@ -2493,7 +2473,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284935+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541448+00:00"
     },
     {
       "id": "53194793TOPICSen",
@@ -2513,7 +2493,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284838+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541336+00:00"
     },
     {
       "id": "53194821TOPICSen",
@@ -2533,7 +2513,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284977+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541484+00:00"
     },
     {
       "id": "53194849TOPICSen",
@@ -2553,7 +2533,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284926+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541441+00:00"
     },
     {
       "id": "17041COMPETITIVE_CALLen",
@@ -2573,7 +2553,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281302+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538364+00:00"
     },
     {
       "id": "12902COMPETITIVE_CALLen",
@@ -2593,7 +2573,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.280877+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.537995+00:00"
     },
     {
       "id": "12904COMPETITIVE_CALLen",
@@ -2613,7 +2593,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.280980+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538089+00:00"
     },
     {
       "id": "12905COMPETITIVE_CALLen",
@@ -2633,7 +2613,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.280988+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538096+00:00"
     },
     {
       "id": "51066276TOPICSen",
@@ -2653,7 +2633,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282567+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539451+00:00"
     },
     {
       "id": "51066294TOPICSen",
@@ -2673,7 +2653,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282559+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539444+00:00"
     },
     {
       "id": "187959PROSPECTSEN",
@@ -2693,7 +2673,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281312+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538389+00:00"
     },
     {
       "id": "187548PROSPECTSEN",
@@ -2713,7 +2693,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284701+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541220+00:00"
     },
     {
       "id": "188136PROSPECTSEN",
@@ -2733,7 +2713,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281572+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538616+00:00"
     },
     {
       "id": "53198573TOPICSen",
@@ -2753,7 +2733,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285534+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541978+00:00"
     },
     {
       "id": "53198631TOPICSen",
@@ -2773,7 +2753,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285581+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542022+00:00"
     },
     {
       "id": "53198689TOPICSen",
@@ -2793,7 +2773,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285526+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541971+00:00"
     },
     {
       "id": "53198747TOPICSen",
@@ -2813,7 +2793,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285550+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541993+00:00"
     },
     {
       "id": "53198805TOPICSen",
@@ -2833,7 +2813,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285557+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542000+00:00"
     },
     {
       "id": "53198863TOPICSen",
@@ -2853,7 +2833,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285542+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541986+00:00"
     },
     {
       "id": "53198921TOPICSen",
@@ -2873,7 +2853,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285588+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542030+00:00"
     },
     {
       "id": "53198979TOPICSen",
@@ -2893,7 +2873,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285573+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542016+00:00"
     },
     {
       "id": "53199037TOPICSen",
@@ -2913,7 +2893,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285606+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542044+00:00"
     },
     {
       "id": "53199095TOPICSen",
@@ -2933,7 +2913,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285596+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542037+00:00"
     },
     {
       "id": "53199153TOPICSen",
@@ -2953,7 +2933,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285565+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542007+00:00"
     },
     {
       "id": "188166PROSPECTSEN",
@@ -2973,7 +2953,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284603+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541166+00:00"
     },
     {
       "id": "52519621TOPICSen",
@@ -2993,7 +2973,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281633+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538669+00:00"
     },
     {
       "id": "52519656TOPICSen",
@@ -3013,7 +2993,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281656+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538690+00:00"
     },
     {
       "id": "52519691TOPICSen",
@@ -3033,7 +3013,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281591+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538632+00:00"
     },
     {
       "id": "16542COMPETITIVE_CALLen",
@@ -3053,7 +3033,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281382+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538457+00:00"
     },
     {
       "id": "188041PROSPECTSEN",
@@ -3073,7 +3053,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281564+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538608+00:00"
     },
     {
       "id": "188186PROSPECTSEN",
@@ -3093,7 +3073,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284719+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541234+00:00"
     },
     {
       "id": "51188642TOPICSen",
@@ -3113,7 +3093,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283511+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540256+00:00"
     },
     {
       "id": "51188650TOPICSen",
@@ -3133,7 +3113,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283477+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540226+00:00"
     },
     {
       "id": "51188658TOPICSen",
@@ -3153,7 +3133,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283502+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540249+00:00"
     },
     {
       "id": "51188707TOPICSen",
@@ -3173,7 +3153,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283574+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540306+00:00"
     },
     {
       "id": "51196315TOPICSen",
@@ -3193,7 +3173,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282411+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539304+00:00"
     },
     {
       "id": "51196323TOPICSen",
@@ -3213,7 +3193,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282262+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539170+00:00"
     },
     {
       "id": "52663407TOPICSen",
@@ -3233,7 +3213,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284336+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540939+00:00"
     },
     {
       "id": "52663508TOPICSen",
@@ -3253,7 +3233,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285220+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541695+00:00"
     },
     {
       "id": "52663544TOPICSen",
@@ -3273,7 +3253,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285230+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541703+00:00"
     },
     {
       "id": "52663569TOPICSen",
@@ -3293,7 +3273,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285212+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541688+00:00"
     },
     {
       "id": "52663611TOPICSen",
@@ -3313,7 +3293,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285204+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541682+00:00"
     },
     {
       "id": "52663666TOPICSen",
@@ -3333,7 +3313,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283634+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540359+00:00"
     },
     {
       "id": "52664946TOPICSen",
@@ -3353,7 +3333,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283798+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540491+00:00"
     },
     {
       "id": "52664966TOPICSen",
@@ -3373,7 +3353,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283790+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540484+00:00"
     },
     {
       "id": "52664986TOPICSen",
@@ -3393,7 +3373,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283322+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540100+00:00"
     },
     {
       "id": "52740251TOPICSen",
@@ -3413,7 +3393,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284647+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541205+00:00"
     },
     {
       "id": "52740317TOPICSen",
@@ -3433,7 +3413,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282848+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539683+00:00"
     },
     {
       "id": "50139878TOPICSen",
@@ -3453,7 +3433,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284328+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540932+00:00"
     },
     {
       "id": "50139932TOPICSen",
@@ -3473,7 +3453,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283468+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540219+00:00"
     },
     {
       "id": "50139985TOPICSen",
@@ -3493,7 +3473,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283493+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540241+00:00"
     },
     {
       "id": "50140031TOPICSen",
@@ -3513,7 +3493,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283350+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540125+00:00"
     },
     {
       "id": "50140083TOPICSen",
@@ -3533,7 +3513,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283519+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540262+00:00"
     },
     {
       "id": "50140135TOPICSen",
@@ -3553,7 +3533,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283599+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540329+00:00"
     },
     {
       "id": "50140171TOPICSen",
@@ -3573,7 +3553,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284056+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540700+00:00"
     },
     {
       "id": "50140201TOPICSen",
@@ -3593,7 +3573,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283486+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540234+00:00"
     },
     {
       "id": "50140224TOPICSen",
@@ -3613,7 +3593,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283363+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540132+00:00"
     },
     {
       "id": "50140252TOPICSen",
@@ -3633,7 +3613,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283983+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540655+00:00"
     },
     {
       "id": "50140426TOPICSen",
@@ -3653,7 +3633,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283591+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540322+00:00"
     },
     {
       "id": "50140474TOPICSen",
@@ -3673,7 +3653,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283460+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540212+00:00"
     },
     {
       "id": "50140498TOPICSen",
@@ -3693,7 +3673,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283738+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540440+00:00"
     },
     {
       "id": "50140523TOPICSen",
@@ -3713,7 +3693,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283709+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540416+00:00"
     },
     {
       "id": "52739895TOPICSen",
@@ -3733,7 +3713,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282442+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539330+00:00"
     },
     {
       "id": "53086796TOPICSen",
@@ -3753,7 +3733,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284529+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541104+00:00"
     },
     {
       "id": "53086801TOPICSen",
@@ -3773,7 +3753,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284505+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541082+00:00"
     },
     {
       "id": "53086871TOPICSen",
@@ -3793,7 +3773,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284488+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541068+00:00"
     },
     {
       "id": "53086876TOPICSen",
@@ -3813,7 +3793,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284497+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541074+00:00"
     },
     {
       "id": "53086881TOPICSen",
@@ -3833,7 +3813,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284470+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541053+00:00"
     },
     {
       "id": "52929366TOPICSen",
@@ -3853,7 +3833,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283314+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540093+00:00"
     },
     {
       "id": "53295353TOPICSen",
@@ -3873,7 +3853,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284638+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541198+00:00"
     },
     {
       "id": "51474244TOPICSen",
@@ -3893,7 +3873,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285099+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541588+00:00"
     },
     {
       "id": "51474264TOPICSen",
@@ -3913,7 +3893,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285107+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541596+00:00"
     },
     {
       "id": "51474284TOPICSen",
@@ -3933,7 +3913,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285131+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541617+00:00"
     },
     {
       "id": "52171134TOPICSen",
@@ -3953,7 +3933,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285115+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541603+00:00"
     },
     {
       "id": "52171217TOPICSen",
@@ -3973,7 +3953,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285123+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541610+00:00"
     },
     {
       "id": "52252519TOPICSen",
@@ -3993,7 +3973,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285142+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541625+00:00"
     },
     {
       "id": "52569577TOPICSen",
@@ -4013,7 +3993,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284958+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541469+00:00"
     },
     {
       "id": "52569586TOPICSen",
@@ -4033,7 +4013,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284910+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541425+00:00"
     },
     {
       "id": "52569595TOPICSen",
@@ -4053,7 +4033,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284985+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541494+00:00"
     },
     {
       "id": "52569604TOPICSen",
@@ -4073,7 +4053,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285038+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541544+00:00"
     },
     {
       "id": "52569613TOPICSen",
@@ -4093,7 +4073,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285014+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541523+00:00"
     },
     {
       "id": "52569622TOPICSen",
@@ -4113,7 +4093,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284943+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541455+00:00"
     },
     {
       "id": "52948028TOPICSen",
@@ -4133,7 +4113,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285510+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541957+00:00"
     },
     {
       "id": "53097108TOPICSen",
@@ -4153,7 +4133,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285030+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541537+00:00"
     },
     {
       "id": "53097117TOPICSen",
@@ -4173,7 +4153,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284999+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541508+00:00"
     },
     {
       "id": "53097126TOPICSen",
@@ -4193,7 +4173,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284918+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541433+00:00"
     },
     {
       "id": "53097135TOPICSen",
@@ -4213,7 +4193,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284992+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541501+00:00"
     },
     {
       "id": "53097144TOPICSen",
@@ -4233,7 +4213,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285046+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541550+00:00"
     },
     {
       "id": "52951142TOPICSen",
@@ -4253,7 +4233,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285239+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541710+00:00"
     },
     {
       "id": "16781COMPETITIVE_CALLen",
@@ -4273,7 +4253,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281205+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538283+00:00"
     },
     {
       "id": "51348808TOPICSen",
@@ -4293,7 +4273,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285404+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541855+00:00"
     },
     {
       "id": "52359060TOPICSen",
@@ -4313,7 +4293,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281886+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538833+00:00"
     },
     {
       "id": "52503519TOPICSen",
@@ -4333,7 +4313,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283163+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539964+00:00"
     },
     {
       "id": "52804119TOPICSen",
@@ -4353,7 +4333,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285264+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541734+00:00"
     },
     {
       "id": "52867055TOPICSen",
@@ -4373,7 +4353,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285369+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541827+00:00"
     },
     {
       "id": "52867084TOPICSen",
@@ -4393,7 +4373,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285377+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541834+00:00"
     },
     {
       "id": "52867113TOPICSen",
@@ -4413,7 +4393,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285396+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541847+00:00"
     },
     {
       "id": "52867142TOPICSen",
@@ -4433,7 +4413,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285387+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541841+00:00"
     },
     {
       "id": "53159057TOPICSen",
@@ -4453,7 +4433,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285353+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541813+00:00"
     },
     {
       "id": "51659859TOPICSen",
@@ -4473,7 +4453,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285089+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541581+00:00"
     },
     {
       "id": "50127765TOPICSen",
@@ -4493,7 +4473,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281768+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538727+00:00"
     },
     {
       "id": "50128974TOPICSen",
@@ -4513,7 +4493,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284161+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540793+00:00"
     },
     {
       "id": "50129018TOPICSen",
@@ -4533,7 +4513,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284225+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540848+00:00"
     },
     {
       "id": "50129041TOPICSen",
@@ -4553,7 +4533,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284184+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540815+00:00"
     },
     {
       "id": "50129079TOPICSen",
@@ -4573,7 +4553,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284199+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540827+00:00"
     },
     {
       "id": "50129170TOPICSen",
@@ -4593,7 +4573,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284168+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540800+00:00"
     },
     {
       "id": "50129614TOPICSen",
@@ -4613,7 +4593,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284176+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540809+00:00"
     },
     {
       "id": "50129635TOPICSen",
@@ -4633,7 +4613,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284192+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540821+00:00"
     },
     {
       "id": "51121982TOPICSen",
@@ -4653,7 +4633,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283442+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540195+00:00"
     },
     {
       "id": "51186858TOPICSen",
@@ -4673,7 +4653,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285247+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541719+00:00"
     },
     {
       "id": "52617992TOPICSen",
@@ -4693,7 +4673,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282047+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538980+00:00"
     },
     {
       "id": "52762960TOPICSen",
@@ -4713,7 +4693,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284318+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540924+00:00"
     },
     {
       "id": "15342COMPETITIVE_CALLen",
@@ -4733,7 +4713,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281143+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538226+00:00"
     },
     {
       "id": "51346381TOPICSen",
@@ -4753,7 +4733,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285183+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541665+00:00"
     },
     {
       "id": "53135295TOPICSen",
@@ -4773,7 +4753,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285151+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541635+00:00"
     },
     {
       "id": "53294913TOPICSen",
@@ -4793,7 +4773,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282718+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539569+00:00"
     },
     {
       "id": "53346112TOPICSen",
@@ -4813,7 +4793,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281428+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538495+00:00"
     },
     {
       "id": "53346144TOPICSen",
@@ -4833,7 +4813,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281665+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538697+00:00"
     },
     {
       "id": "187405PROSPECTSEN",
@@ -4853,7 +4833,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285614+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542052+00:00"
     },
     {
       "id": "52456240TOPICSen",
@@ -4873,7 +4853,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284153+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540786+00:00"
     },
     {
       "id": "50133030TOPICSen",
@@ -4893,7 +4873,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284439+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541025+00:00"
     },
     {
       "id": "50133046TOPICSen",
@@ -4913,7 +4893,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284421+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541010+00:00"
     },
     {
       "id": "50133060TOPICSen",
@@ -4933,7 +4913,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284446+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541032+00:00"
     },
     {
       "id": "50133076TOPICSen",
@@ -4953,7 +4933,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284453+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541039+00:00"
     },
     {
       "id": "50133091TOPICSen",
@@ -4973,7 +4953,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284429+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541016+00:00"
     },
     {
       "id": "52544838TOPICSen",
@@ -4993,7 +4973,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285487+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541932+00:00"
     },
     {
       "id": "53046669TOPICSen",
@@ -5013,7 +4993,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284412+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541002+00:00"
     },
     {
       "id": "52617926TOPICSen",
@@ -5033,7 +5013,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281811+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538764+00:00"
     },
     {
       "id": "52617949TOPICSen",
@@ -5053,7 +5033,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281990+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538931+00:00"
     },
     {
       "id": "50131779TOPICSen",
@@ -5073,7 +5053,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284064+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540708+00:00"
     },
     {
       "id": "50131803TOPICSen",
@@ -5093,7 +5073,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284137+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540772+00:00"
     },
     {
       "id": "50131822TOPICSen",
@@ -5113,7 +5093,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284207+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540834+00:00"
     },
     {
       "id": "50131847TOPICSen",
@@ -5133,7 +5113,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284115+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540753+00:00"
     },
     {
       "id": "50131870TOPICSen",
@@ -5153,7 +5133,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284072+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540716+00:00"
     },
     {
       "id": "50131894TOPICSen",
@@ -5173,7 +5153,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284107+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540746+00:00"
     },
     {
       "id": "50131925TOPICSen",
@@ -5193,7 +5173,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284145+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540779+00:00"
     },
     {
       "id": "50131963TOPICSen",
@@ -5213,7 +5193,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284080+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540723+00:00"
     },
     {
       "id": "50131996TOPICSen",
@@ -5233,7 +5213,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284130+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540765+00:00"
     },
     {
       "id": "50132021TOPICSen",
@@ -5253,7 +5233,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284099+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540739+00:00"
     },
     {
       "id": "50132047TOPICSen",
@@ -5273,7 +5253,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284123+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540759+00:00"
     },
     {
       "id": "50132158TOPICSen",
@@ -5293,7 +5273,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281958+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538898+00:00"
     },
     {
       "id": "53086817TOPICSen",
@@ -5313,7 +5293,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284539+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541112+00:00"
     },
     {
       "id": "50129191TOPICSen",
@@ -5333,7 +5313,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285345+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541806+00:00"
     },
     {
       "id": "50129216TOPICSen",
@@ -5353,7 +5333,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285360+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541820+00:00"
     },
     {
       "id": "50129422TOPICSen",
@@ -5373,7 +5353,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285297+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541762+00:00"
     },
     {
       "id": "50129484TOPICSen",
@@ -5393,7 +5373,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285290+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541755+00:00"
     },
     {
       "id": "50129528TOPICSen",
@@ -5413,7 +5393,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285305+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541770+00:00"
     },
     {
       "id": "50129572TOPICSen",
@@ -5433,7 +5413,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285315+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541777+00:00"
     },
     {
       "id": "50129746TOPICSen",
@@ -5453,7 +5433,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285330+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541792+00:00"
     },
     {
       "id": "50129970TOPICSen",
@@ -5473,7 +5453,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285322+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541784+00:00"
     },
     {
       "id": "50130058TOPICSen",
@@ -5493,7 +5473,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285337+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541799+00:00"
     },
     {
       "id": "52696102TOPICSen",
@@ -5513,7 +5493,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285437+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541890+00:00"
     },
     {
       "id": "53132815TOPICSen",
@@ -5533,7 +5513,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285413+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541865+00:00"
     },
     {
       "id": "53132833TOPICSen",
@@ -5553,7 +5533,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285256+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541727+00:00"
     },
     {
       "id": "50132976TOPICSen",
@@ -5573,7 +5553,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284613+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541175+00:00"
     },
     {
       "id": "50132993TOPICSen",
@@ -5593,7 +5573,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284594+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541159+00:00"
     },
     {
       "id": "53135816TOPICSen",
@@ -5613,7 +5593,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285421+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541873+00:00"
     },
     {
       "id": "50138178TOPICSen",
@@ -5633,7 +5613,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283615+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540343+00:00"
     },
     {
       "id": "50138274TOPICSen",
@@ -5653,7 +5633,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283538+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540278+00:00"
     },
     {
       "id": "50138343TOPICSen",
@@ -5673,7 +5653,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283607+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540336+00:00"
     },
     {
       "id": "50138380TOPICSen",
@@ -5693,7 +5673,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283853+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540541+00:00"
     },
     {
       "id": "50138428TOPICSen",
@@ -5713,7 +5693,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283844+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540533+00:00"
     },
     {
       "id": "50138880TOPICSen",
@@ -5733,7 +5713,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283372+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540144+00:00"
     },
     {
       "id": "50138913TOPICSen",
@@ -5753,7 +5733,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283782+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540477+00:00"
     },
     {
       "id": "50138952TOPICSen",
@@ -5773,7 +5753,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283817+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540511+00:00"
     },
     {
       "id": "50138999TOPICSen",
@@ -5793,7 +5773,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283756+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540454+00:00"
     },
     {
       "id": "50139030TOPICSen",
@@ -5813,7 +5793,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283836+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540525+00:00"
     },
     {
       "id": "50139062TOPICSen",
@@ -5833,7 +5813,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283806+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540499+00:00"
     },
     {
       "id": "52692782TOPICSen",
@@ -5853,7 +5833,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284404+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540996+00:00"
     },
     {
       "id": "50134367TOPICSen",
@@ -5873,7 +5853,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281752+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542067+00:00"
     },
     {
       "id": "50136868TOPICSen",
@@ -5893,7 +5873,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284001+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540671+00:00"
     },
     {
       "id": "50128912TOPICSen",
@@ -5913,7 +5893,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282023+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538958+00:00"
     },
     {
       "id": "50128935TOPICSen",
@@ -5933,7 +5913,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282016+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538951+00:00"
     },
     {
       "id": "50129307TOPICSen",
@@ -5953,7 +5933,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281609+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538646+00:00"
     },
     {
       "id": "50130325TOPICSen",
@@ -5973,7 +5953,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281902+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538847+00:00"
     },
     {
       "id": "50130350TOPICSen",
@@ -5993,7 +5973,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282912+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539740+00:00"
     },
     {
       "id": "50130372TOPICSen",
@@ -6013,7 +5993,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282904+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539734+00:00"
     },
     {
       "id": "50130465TOPICSen",
@@ -6033,7 +6013,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281920+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538864+00:00"
     },
     {
       "id": "50130488TOPICSen",
@@ -6053,7 +6033,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281845+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538796+00:00"
     },
     {
       "id": "50130511TOPICSen",
@@ -6073,7 +6053,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281837+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538789+00:00"
     },
     {
       "id": "50130557TOPICSen",
@@ -6093,7 +6073,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281744+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538713+00:00"
     },
     {
       "id": "50130852TOPICSen",
@@ -6113,7 +6093,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281878+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538825+00:00"
     },
     {
       "id": "50130896TOPICSen",
@@ -6133,7 +6113,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282889+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539720+00:00"
     },
     {
       "id": "50130943TOPICSen",
@@ -6153,7 +6133,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281972+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538911+00:00"
     },
     {
       "id": "53367420TOPICSen",
@@ -6173,7 +6153,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284630+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541190+00:00"
     },
     {
       "id": "53367439TOPICSen",
@@ -6193,7 +6173,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284622+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541183+00:00"
     },
     {
       "id": "51179606TOPICSen",
@@ -6213,7 +6193,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285429+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541883+00:00"
     },
     {
       "id": "52693007TOPICSen",
@@ -6233,7 +6213,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284242+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540864+00:00"
     },
     {
       "id": "53086780TOPICSen",
@@ -6253,7 +6233,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284480+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541061+00:00"
     },
     {
       "id": "53086834TOPICSen",
@@ -6273,7 +6253,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284461+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541046+00:00"
     },
     {
       "id": "53086840TOPICSen",
@@ -6293,7 +6273,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284513+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541089+00:00"
     },
     {
       "id": "53086846TOPICSen",
@@ -6313,7 +6293,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284520+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541097+00:00"
     },
     {
       "id": "53086852TOPICSen",
@@ -6333,7 +6313,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284546+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541120+00:00"
     },
     {
       "id": "50140817TOPICSen",
@@ -6353,7 +6333,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283565+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540298+00:00"
     },
     {
       "id": "50140854TOPICSen",
@@ -6373,7 +6353,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283729+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540433+00:00"
     },
     {
       "id": "50140890TOPICSen",
@@ -6393,7 +6373,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283651+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540372+00:00"
     },
     {
       "id": "50138580TOPICSen",
@@ -6413,7 +6393,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284379+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540974+00:00"
     },
     {
       "id": "50138610TOPICSen",
@@ -6433,7 +6413,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283681+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540393+00:00"
     },
     {
       "id": "50138654TOPICSen",
@@ -6453,7 +6433,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283380+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540151+00:00"
     },
     {
       "id": "50138679TOPICSen",
@@ -6473,7 +6453,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283660+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540386+00:00"
     },
     {
       "id": "50138713TOPICSen",
@@ -6493,7 +6473,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283397+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540165+00:00"
     },
     {
       "id": "50138745TOPICSen",
@@ -6513,7 +6493,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283692+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540400+00:00"
     },
     {
       "id": "50138782TOPICSen",
@@ -6533,7 +6513,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283388+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540158+00:00"
     },
     {
       "id": "53498805TOPICSen",
@@ -6553,7 +6533,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284870+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541367+00:00"
     },
     {
       "id": "53498831TOPICSen",
@@ -6573,7 +6553,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284878+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541390+00:00"
     },
     {
       "id": "53498857TOPICSen",
@@ -6593,7 +6573,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284894+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541407+00:00"
     },
     {
       "id": "53498882TOPICSen",
@@ -6613,7 +6593,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284862+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541360+00:00"
     },
     {
       "id": "53498908TOPICSen",
@@ -6633,7 +6613,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284886+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541399+00:00"
     },
     {
       "id": "53498933TOPICSen",
@@ -6653,7 +6633,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284855+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541352+00:00"
     },
     {
       "id": "13301COMPETITIVE_CALLen",
@@ -6673,7 +6653,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281026+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538130+00:00"
     },
     {
       "id": "52547845TOPICSen",
@@ -6693,7 +6673,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285282+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541748+00:00"
     },
     {
       "id": "50143142TOPICSen",
@@ -6713,7 +6693,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282965+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539788+00:00"
     },
     {
       "id": "50142819TOPICSen",
@@ -6733,7 +6713,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283033+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539845+00:00"
     },
     {
       "id": "50142844TOPICSen",
@@ -6753,7 +6733,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283025+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539839+00:00"
     },
     {
       "id": "50142868TOPICSen",
@@ -6773,7 +6753,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283071+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539881+00:00"
     },
     {
       "id": "50142889TOPICSen",
@@ -6793,7 +6773,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283063+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539874+00:00"
     },
     {
       "id": "50142911TOPICSen",
@@ -6813,7 +6793,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283056+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539868+00:00"
     },
     {
       "id": "50142930TOPICSen",
@@ -6833,7 +6813,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282950+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539773+00:00"
     },
     {
       "id": "50142949TOPICSen",
@@ -6853,7 +6833,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283017+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539832+00:00"
     },
     {
       "id": "50142968TOPICSen",
@@ -6873,7 +6853,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283041+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539852+00:00"
     },
     {
       "id": "50142995TOPICSen",
@@ -6893,7 +6873,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282973+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539795+00:00"
     },
     {
       "id": "50143015TOPICSen",
@@ -6913,7 +6893,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283003+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539824+00:00"
     },
     {
       "id": "52664675TOPICSen",
@@ -6933,7 +6913,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285175+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541658+00:00"
     },
     {
       "id": "52664744TOPICSen",
@@ -6953,7 +6933,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285159+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541643+00:00"
     },
     {
       "id": "52664775TOPICSen",
@@ -6973,7 +6953,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285167+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541650+00:00"
     },
     {
       "id": "52642893TOPICSen",
@@ -6993,7 +6973,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284753+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541263+00:00"
     },
     {
       "id": "14943COMPETITIVE_CALLen",
@@ -7013,7 +6993,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281156+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538239+00:00"
     },
     {
       "id": "16961COMPETITIVE_CALLen",
@@ -7033,7 +7013,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281293+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538357+00:00"
     },
     {
       "id": "16962COMPETITIVE_CALLen",
@@ -7053,7 +7033,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281285+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538351+00:00"
     },
     {
       "id": "16981COMPETITIVE_CALLen",
@@ -7073,7 +7053,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281277+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538344+00:00"
     },
     {
       "id": "10941COMPETITIVE_CALLen",
@@ -7093,7 +7073,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281003+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538112+00:00"
     },
     {
       "id": "53528109TOPICSen",
@@ -7113,7 +7093,47 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285502+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541949+00:00"
+    },
+    {
+      "id": "53381931TOPICSen",
+      "title": "Automatic recognition of qualifications and learning periods abroad, and European Higher Education Area (EHEA)",
+      "opportunity_type": "funding_candidate",
+      "classification_basis": "title_identifier_keyword_heuristic; verify original notice",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
+      "identifier": "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
+      "programme": "43353764",
+      "start_date": "2026-12-16T00:00:00.000+0000",
+      "deadline": "2027-07-15T00:00:00.000+0000",
+      "budget": null,
+      "source_language": "en",
+      "source_id": "eu-funding",
+      "record_type": "current-deadline-discovery-candidate",
+      "verification_status": "unverified",
+      "status": "31094501",
+      "status_code": "31094501",
+      "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
+      "last_discovered_at": "2026-12-11T15:02:44.542083+00:00"
+    },
+    {
+      "id": "53381968TOPICSen",
+      "title": "Automatic recognition of qualifications and learning periods abroad, and European Higher Education Area (EHEA)",
+      "opportunity_type": "funding_candidate",
+      "classification_basis": "title_identifier_keyword_heuristic; verify original notice",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC",
+      "identifier": "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC",
+      "programme": "43353764",
+      "start_date": "2026-12-16T00:00:00.000+0000",
+      "deadline": "2027-07-15T00:00:00.000+0000",
+      "budget": null,
+      "source_language": "en",
+      "source_id": "eu-funding",
+      "record_type": "current-deadline-discovery-candidate",
+      "verification_status": "unverified",
+      "status": "31094501",
+      "status_code": "31094501",
+      "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
+      "last_discovered_at": "2026-12-11T15:02:44.542096+00:00"
     },
     {
       "id": "17236COMPETITIVE_CALLen",
@@ -7133,7 +7153,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281537+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538586+00:00"
     },
     {
       "id": "50312599TOPICSen",
@@ -7153,7 +7173,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282226+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539138+00:00"
     },
     {
       "id": "50312640TOPICSen",
@@ -7173,7 +7193,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282458+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539345+00:00"
     },
     {
       "id": "50312687TOPICSen",
@@ -7193,7 +7213,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282577+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539459+00:00"
     },
     {
       "id": "50312746TOPICSen",
@@ -7213,7 +7233,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282450+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539337+00:00"
     },
     {
       "id": "50312783TOPICSen",
@@ -7233,7 +7253,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282742+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539590+00:00"
     },
     {
       "id": "50143245TOPICSen",
@@ -7253,7 +7273,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282996+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539816+00:00"
     },
     {
       "id": "50222141TOPICSen",
@@ -7273,7 +7293,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282099+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539026+00:00"
     },
     {
       "id": "50143165TOPICSen",
@@ -7293,7 +7313,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282981+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539801+00:00"
     },
     {
       "id": "50143180TOPICSen",
@@ -7313,7 +7333,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283118+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539926+00:00"
     },
     {
       "id": "50129330TOPICSen",
@@ -7333,7 +7353,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281601+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538639+00:00"
     },
     {
       "id": "50130105TOPICSen",
@@ -7353,7 +7373,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281829+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538780+00:00"
     },
     {
       "id": "50130167TOPICSen",
@@ -7373,7 +7393,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282897+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539727+00:00"
     },
     {
       "id": "50130209TOPICSen",
@@ -7393,7 +7413,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281729+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538706+00:00"
     },
     {
       "id": "50130230TOPICSen",
@@ -7413,7 +7433,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281853+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538803+00:00"
     },
     {
       "id": "50130277TOPICSen",
@@ -7433,7 +7453,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281912+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538856+00:00"
     },
     {
       "id": "50138041TOPICSen",
@@ -7453,7 +7473,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284387+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540981+00:00"
     },
     {
       "id": "50138063TOPICSen",
@@ -7473,7 +7493,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283527+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540270+00:00"
     },
     {
       "id": "50142710TOPICSen",
@@ -7493,7 +7513,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283078+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539889+00:00"
     },
     {
       "id": "50142731TOPICSen",
@@ -7513,7 +7533,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282942+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539764+00:00"
     },
     {
       "id": "50142752TOPICSen",
@@ -7533,7 +7553,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283049+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539859+00:00"
     },
     {
       "id": "50142773TOPICSen",
@@ -7553,7 +7573,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282958+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539780+00:00"
     },
     {
       "id": "50148703TOPICSen",
@@ -7573,7 +7593,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282593+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539475+00:00"
     },
     {
       "id": "50161057TOPICSen",
@@ -7593,7 +7613,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282008+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538945+00:00"
     },
     {
       "id": "50161078TOPICSen",
@@ -7613,7 +7633,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281803+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538756+00:00"
     },
     {
       "id": "50161094TOPICSen",
@@ -7633,7 +7653,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281795+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538749+00:00"
     },
     {
       "id": "52519360TOPICSen",
@@ -7653,7 +7673,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285494+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541941+00:00"
     },
     {
       "id": "50140616TOPICSen",
@@ -7673,7 +7693,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283582+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540313+00:00"
     },
     {
       "id": "50140647TOPICSen",
@@ -7693,7 +7713,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284371+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540968+00:00"
     },
     {
       "id": "50140670TOPICSen",
@@ -7713,7 +7733,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284363+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540961+00:00"
     },
     {
       "id": "50140685TOPICSen",
@@ -7733,7 +7753,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283748+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540447+00:00"
     },
     {
       "id": "50140712TOPICSen",
@@ -7753,7 +7773,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283700+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540408+00:00"
     },
     {
       "id": "50140738TOPICSen",
@@ -7773,7 +7793,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283643+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540366+00:00"
     },
     {
       "id": "50161195TOPICSen",
@@ -7793,7 +7813,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282038+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538972+00:00"
     },
     {
       "id": "50161234TOPICSen",
@@ -7813,7 +7833,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282031+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538965+00:00"
     },
     {
       "id": "50161257TOPICSen",
@@ -7833,7 +7853,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281785+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538742+00:00"
     },
     {
       "id": "52676497TOPICSen",
@@ -7853,7 +7873,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282058+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538987+00:00"
     },
     {
       "id": "53488661TOPICSen",
@@ -7873,7 +7893,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282115+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539041+00:00"
     },
     {
       "id": "53488696TOPICSen",
@@ -7893,7 +7913,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282761+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539606+00:00"
     },
     {
       "id": "50139152TOPICSen",
@@ -7913,7 +7933,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283451+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540205+00:00"
     },
     {
       "id": "50139206TOPICSen",
@@ -7933,7 +7953,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283825+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540518+00:00"
     },
     {
       "id": "50139229TOPICSen",
@@ -7953,7 +7973,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283765+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540462+00:00"
     },
     {
       "id": "50139277TOPICSen",
@@ -7973,7 +7993,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284294+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540902+00:00"
     },
     {
       "id": "50139318TOPICSen",
@@ -7993,7 +8013,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283964+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540640+00:00"
     },
     {
       "id": "50139355TOPICSen",
@@ -8013,7 +8033,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284274+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540886+00:00"
     },
     {
       "id": "50139386TOPICSen",
@@ -8033,7 +8053,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284283+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540893+00:00"
     },
     {
       "id": "50139433TOPICSen",
@@ -8053,7 +8073,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283956+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540632+00:00"
     },
     {
       "id": "52891484TOPICSen",
@@ -8073,7 +8093,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285006+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541515+00:00"
     },
     {
       "id": "50139729TOPICSen",
@@ -8093,7 +8113,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283879+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540564+00:00"
     },
     {
       "id": "50139777TOPICSen",
@@ -8113,7 +8133,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284048+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540694+00:00"
     },
     {
       "id": "50143265TOPICSen",
@@ -8133,7 +8153,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282988+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539809+00:00"
     },
     {
       "id": "50143298TOPICSen",
@@ -8153,7 +8173,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283102+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539912+00:00"
     },
     {
       "id": "50143353TOPICSen",
@@ -8173,7 +8193,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283110+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539919+00:00"
     },
     {
       "id": "50143388TOPICSen",
@@ -8193,7 +8213,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283206+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540000+00:00"
     },
     {
       "id": "50143442TOPICSen",
@@ -8213,7 +8233,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283086+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539896+00:00"
     },
     {
       "id": "50143487TOPICSen",
@@ -8233,7 +8253,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283095+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539905+00:00"
     },
     {
       "id": "50143526TOPICSen",
@@ -8253,7 +8273,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283214+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540007+00:00"
     },
     {
       "id": "50143569TOPICSen",
@@ -8273,7 +8293,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283198+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539993+00:00"
     },
     {
       "id": "50143646TOPICSen",
@@ -8293,7 +8313,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283253+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540040+00:00"
     },
     {
       "id": "50143688TOPICSen",
@@ -8313,7 +8333,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283280+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540064+00:00"
     },
     {
       "id": "50143730TOPICSen",
@@ -8333,7 +8353,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283263+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540048+00:00"
     },
     {
       "id": "50143773TOPICSen",
@@ -8353,7 +8373,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283246+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540033+00:00"
     },
     {
       "id": "50143814TOPICSen",
@@ -8373,7 +8393,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283222+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540014+00:00"
     },
     {
       "id": "50143860TOPICSen",
@@ -8393,7 +8413,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283288+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540070+00:00"
     },
     {
       "id": "50143905TOPICSen",
@@ -8413,7 +8433,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283238+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540027+00:00"
     },
     {
       "id": "50143935TOPICSen",
@@ -8433,7 +8453,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283230+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540020+00:00"
     },
     {
       "id": "50143989TOPICSen",
@@ -8453,7 +8473,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283296+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540076+00:00"
     },
     {
       "id": "50144033TOPICSen",
@@ -8473,7 +8493,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283305+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540083+00:00"
     },
     {
       "id": "50144225TOPICSen",
@@ -8493,7 +8513,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283147+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539949+00:00"
     },
     {
       "id": "50144278TOPICSen",
@@ -8513,7 +8533,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283171+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539971+00:00"
     },
     {
       "id": "50144312TOPICSen",
@@ -8533,7 +8553,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283190+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539986+00:00"
     },
     {
       "id": "50144359TOPICSen",
@@ -8553,7 +8573,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283155+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539956+00:00"
     },
     {
       "id": "50144403TOPICSen",
@@ -8573,7 +8593,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283181+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539979+00:00"
     },
     {
       "id": "50145282TOPICSen",
@@ -8593,7 +8613,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283128+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539932+00:00"
     },
     {
       "id": "50145692TOPICSen",
@@ -8613,7 +8633,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282139+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539063+00:00"
     },
     {
       "id": "50146083TOPICSen",
@@ -8633,7 +8653,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282197+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539115+00:00"
     },
     {
       "id": "50146116TOPICSen",
@@ -8653,7 +8673,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282131+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539055+00:00"
     },
     {
       "id": "50146154TOPICSen",
@@ -8673,7 +8693,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282123+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539048+00:00"
     },
     {
       "id": "50146287TOPICSen",
@@ -8693,7 +8713,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282188+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539106+00:00"
     },
     {
       "id": "50146494TOPICSen",
@@ -8713,7 +8733,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282173+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539092+00:00"
     },
     {
       "id": "50146556TOPICSen",
@@ -8733,7 +8753,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282776+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539622+00:00"
     },
     {
       "id": "50146584TOPICSen",
@@ -8753,7 +8773,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282180+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539099+00:00"
     },
     {
       "id": "50146610TOPICSen",
@@ -8773,7 +8793,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282768+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539613+00:00"
     },
     {
       "id": "50146633TOPICSen",
@@ -8793,7 +8813,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282783+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539629+00:00"
     },
     {
       "id": "50146803TOPICSen",
@@ -8813,7 +8833,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282165+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539085+00:00"
     },
     {
       "id": "50146852TOPICSen",
@@ -8833,7 +8853,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282147+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539070+00:00"
     },
     {
       "id": "50146905TOPICSen",
@@ -8853,7 +8873,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282157+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539079+00:00"
     },
     {
       "id": "50146996TOPICSen",
@@ -8873,7 +8893,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282750+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539597+00:00"
     },
     {
       "id": "50148919TOPICSen",
@@ -8893,7 +8913,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282217+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539131+00:00"
     },
     {
       "id": "50149001TOPICSen",
@@ -8913,7 +8933,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282726+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539576+00:00"
     },
     {
       "id": "50149025TOPICSen",
@@ -8933,7 +8953,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282551+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539436+00:00"
     },
     {
       "id": "50149059TOPICSen",
@@ -8953,7 +8973,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282584+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539467+00:00"
     },
     {
       "id": "50149084TOPICSen",
@@ -8973,7 +8993,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282534+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539422+00:00"
     },
     {
       "id": "50149121TOPICSen",
@@ -8993,7 +9013,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282694+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539546+00:00"
     },
     {
       "id": "50149169TOPICSen",
@@ -9013,7 +9033,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282648+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539523+00:00"
     },
     {
       "id": "50149211TOPICSen",
@@ -9033,7 +9053,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282541+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539429+00:00"
     },
     {
       "id": "50149248TOPICSen",
@@ -9053,7 +9073,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282657+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539532+00:00"
     },
     {
       "id": "50149265TOPICSen",
@@ -9073,7 +9093,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282702+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539553+00:00"
     },
     {
       "id": "50149284TOPICSen",
@@ -9093,7 +9113,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282683+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539538+00:00"
     },
     {
       "id": "50149329TOPICSen",
@@ -9113,7 +9133,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282517+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539407+00:00"
     },
     {
       "id": "50149419TOPICSen",
@@ -9133,7 +9153,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282631+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539510+00:00"
     },
     {
       "id": "50149486TOPICSen",
@@ -9153,7 +9173,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282640+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539516+00:00"
     },
     {
       "id": "50149561TOPICSen",
@@ -9173,7 +9193,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282525+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539414+00:00"
     },
     {
       "id": "50149595TOPICSen",
@@ -9193,7 +9213,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282609+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539489+00:00"
     },
     {
       "id": "50149633TOPICSen",
@@ -9213,7 +9233,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282624+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539503+00:00"
     },
     {
       "id": "50149659TOPICSen",
@@ -9233,7 +9253,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282799+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539643+00:00"
     },
     {
       "id": "50149693TOPICSen",
@@ -9253,7 +9273,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282816+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539657+00:00"
     },
     {
       "id": "50149727TOPICSen",
@@ -9273,7 +9293,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282792+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539636+00:00"
     },
     {
       "id": "50149768TOPICSen",
@@ -9293,7 +9313,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282601+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539482+00:00"
     },
     {
       "id": "50149799TOPICSen",
@@ -9313,7 +9333,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282827+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539665+00:00"
     },
     {
       "id": "50149852TOPICSen",
@@ -9333,7 +9353,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282617+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539496+00:00"
     },
     {
       "id": "50149891TOPICSen",
@@ -9353,7 +9373,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282807+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539650+00:00"
     },
     {
       "id": "50128894TOPICSen",
@@ -9373,7 +9393,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281648+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538683+00:00"
     },
     {
       "id": "50130643TOPICSen",
@@ -9393,7 +9413,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281861+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538809+00:00"
     },
     {
       "id": "50130689TOPICSen",
@@ -9413,7 +9433,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282881+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539713+00:00"
     },
     {
       "id": "50130730TOPICSen",
@@ -9433,7 +9453,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281980+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538918+00:00"
     },
     {
       "id": "50130810TOPICSen",
@@ -9453,7 +9473,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281965+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538905+00:00"
     },
     {
       "id": "50139513TOPICSen",
@@ -9473,7 +9493,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283870+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540556+00:00"
     },
     {
       "id": "50139548TOPICSen",
@@ -9493,7 +9513,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283887+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540571+00:00"
     },
     {
       "id": "50139571TOPICSen",
@@ -9513,7 +9533,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283894+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540578+00:00"
     },
     {
       "id": "50139607TOPICSen",
@@ -9533,7 +9553,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283993+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540664+00:00"
     },
     {
       "id": "50139644TOPICSen",
@@ -9553,7 +9573,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283973+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540647+00:00"
     },
     {
       "id": "53519178TOPICSen",
@@ -9573,7 +9593,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285478+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541925+00:00"
     },
     {
       "id": "53519200TOPICSen",
@@ -9593,7 +9613,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285453+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541905+00:00"
     },
     {
       "id": "53519222TOPICSen",
@@ -9613,7 +9633,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285461+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541911+00:00"
     },
     {
       "id": "53519244TOPICSen",
@@ -9633,7 +9653,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285469+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.541918+00:00"
     },
     {
       "id": "50147519TOPICSen",
@@ -9653,7 +9673,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282338+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539236+00:00"
     },
     {
       "id": "50147543TOPICSen",
@@ -9673,7 +9693,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282418+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539310+00:00"
     },
     {
       "id": "50147567TOPICSen",
@@ -9693,7 +9713,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282289+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539191+00:00"
     },
     {
       "id": "50147590TOPICSen",
@@ -9713,7 +9733,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282502+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539392+00:00"
     },
     {
       "id": "50147617TOPICSen",
@@ -9733,7 +9753,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282425+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539317+00:00"
     },
     {
       "id": "50147640TOPICSen",
@@ -9753,7 +9773,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282270+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539178+00:00"
     },
     {
       "id": "50147665TOPICSen",
@@ -9773,7 +9793,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282278+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539184+00:00"
     },
     {
       "id": "50147687TOPICSen",
@@ -9793,7 +9813,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282509+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539400+00:00"
     },
     {
       "id": "50147711TOPICSen",
@@ -9813,7 +9833,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282483+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539365+00:00"
     },
     {
       "id": "50147734TOPICSen",
@@ -9833,7 +9853,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282433+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539323+00:00"
     },
     {
       "id": "50147756TOPICSen",
@@ -9853,7 +9873,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282253+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539162+00:00"
     },
     {
       "id": "50147778TOPICSen",
@@ -9873,7 +9893,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282402+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539295+00:00"
     },
     {
       "id": "50147803TOPICSen",
@@ -9893,7 +9913,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282465+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539351+00:00"
     },
     {
       "id": "50147829TOPICSen",
@@ -9913,7 +9933,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282320+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539221+00:00"
     },
     {
       "id": "50147853TOPICSen",
@@ -9933,7 +9953,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282245+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539155+00:00"
     },
     {
       "id": "50147875TOPICSen",
@@ -9953,7 +9973,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282385+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539278+00:00"
     },
     {
       "id": "50147893TOPICSen",
@@ -9973,7 +9993,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282369+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539265+00:00"
     },
     {
       "id": "51121953TOPICSen",
@@ -9993,7 +10013,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.283774+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540469+00:00"
     },
     {
       "id": "50148757TOPICSen",
@@ -10013,7 +10033,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282734+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539583+00:00"
     },
     {
       "id": "50150122TOPICSen",
@@ -10033,7 +10053,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282865+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539699+00:00"
     },
     {
       "id": "52592866TOPICSen",
@@ -10053,7 +10073,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284216+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540841+00:00"
     },
     {
       "id": "50129464TOPICSen",
@@ -10073,7 +10093,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281777+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538734+00:00"
     },
     {
       "id": "50129698TOPICSen",
@@ -10093,7 +10113,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281943+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538884+00:00"
     },
     {
       "id": "50129793TOPICSen",
@@ -10113,7 +10133,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281617+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538655+00:00"
     },
     {
       "id": "50129841TOPICSen",
@@ -10133,7 +10153,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281640+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538676+00:00"
     },
     {
       "id": "50129862TOPICSen",
@@ -10153,7 +10173,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281935+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538877+00:00"
     },
     {
       "id": "50129926TOPICSen",
@@ -10173,7 +10193,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281950+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538890+00:00"
     },
     {
       "id": "50129948TOPICSen",
@@ -10193,7 +10213,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281928+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538871+00:00"
     },
     {
       "id": "50130080TOPICSen",
@@ -10213,7 +10233,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281819+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538771+00:00"
     },
     {
       "id": "50148180TOPICSen",
@@ -10233,7 +10253,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282377+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539272+00:00"
     },
     {
       "id": "50148234TOPICSen",
@@ -10253,7 +10273,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282493+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539385+00:00"
     },
     {
       "id": "50148280TOPICSen",
@@ -10273,7 +10293,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282235+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539147+00:00"
     },
     {
       "id": "50148317TOPICSen",
@@ -10293,7 +10313,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282362+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539258+00:00"
     },
     {
       "id": "50148353TOPICSen",
@@ -10313,7 +10333,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282473+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539359+00:00"
     },
     {
       "id": "50148390TOPICSen",
@@ -10333,7 +10353,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282304+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539207+00:00"
     },
     {
       "id": "50148438TOPICSen",
@@ -10353,7 +10373,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282346+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539243+00:00"
     },
     {
       "id": "50148490TOPICSen",
@@ -10373,7 +10393,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282312+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539214+00:00"
     },
     {
       "id": "50148548TOPICSen",
@@ -10393,7 +10413,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282354+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539251+00:00"
     },
     {
       "id": "52689240TOPICSen",
@@ -10413,7 +10433,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282874+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539706+00:00"
     },
     {
       "id": "52867543TOPICSen",
@@ -10433,7 +10453,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282330+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539230+00:00"
     },
     {
       "id": "15082COMPETITIVE_CALLen",
@@ -10453,7 +10473,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281126+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538210+00:00"
     },
     {
       "id": "11674COMPETITIVE_CALLen",
@@ -10473,7 +10493,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.280949+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538064+00:00"
     },
     {
       "id": "50312660TOPICSen",
@@ -10493,7 +10513,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282296+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539199+00:00"
     },
     {
       "id": "50312892TOPICSen",
@@ -10513,7 +10533,7 @@
       "status": "31094501",
       "status_code": "31094501",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.282710+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.539561+00:00"
     },
     {
       "id": "11702COMPETITIVE_CALLen",
@@ -10533,7 +10553,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.280935+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538053+00:00"
     },
     {
       "id": "15083COMPETITIVE_CALLen",
@@ -10553,7 +10573,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281134+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538218+00:00"
     },
     {
       "id": "15569COMPETITIVE_CALLen",
@@ -10573,7 +10593,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.281166+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.538248+00:00"
     },
     {
       "id": "52968829TOPICSen",
@@ -10593,7 +10613,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.284088+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.540731+00:00"
     },
     {
       "id": "167264PROSPECTSEN",
@@ -10613,7 +10633,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285844+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542321+00:00"
     },
     {
       "id": "170893PROSPECTSEN",
@@ -10633,7 +10653,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285834+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542313+00:00"
     },
     {
       "id": "172802PROSPECTSEN",
@@ -10653,7 +10673,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285641+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542114+00:00"
     },
     {
       "id": "173638PROSPECTSEN",
@@ -10673,7 +10693,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285851+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542327+00:00"
     },
     {
       "id": "173682PROSPECTSEN",
@@ -10693,7 +10713,7 @@
       "status": "31094502",
       "status_code": "31094502",
       "portal_status_interpretation": "open-or-forthcoming-filter-result; not individually verified",
-      "last_discovered_at": "2026-12-11T09:15:51.285859+00:00"
+      "last_discovered_at": "2026-12-11T15:02:44.542334+00:00"
     }
   ],
   "error": null
