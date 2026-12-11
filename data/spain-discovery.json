@@ -1,11 +1,125 @@
 {
-  "generated_at": "2026-12-11T03:03:36.073868+00:00",
+  "generated_at": "2026-12-11T09:15:14.235360+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 5,
+  "records_count": 8,
   "query_errors": [],
   "records": [
+    {
+      "id": "947912",
+      "country_code": "ES",
+      "title_original": "ALCANCES 2026 SUBVENCIÓN NOMINATIVA",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE CÁDIZ · DIPUTACIÓN PROVINCIAL DE CÁDIZ",
+      "regions": [
+        "ES612 - Cádiz"
+      ],
+      "eligible_beneficiaries_original": [
+        "GRAN EMPRESA",
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Cultura",
+      "start_date": "2026-01-01",
+      "deadline": "2026-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 7000,
+      "total_call_budget_original": 7000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "all"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947912",
+      "application_url": null,
+      "legal_bases_url": "https://www.bopcadiz.es",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "947911",
+      "country_code": "ES",
+      "title_original": "SUBVENCION A LA FEDDRACIÓN PROVINCIAL DE PEÑAS FLAMENCAS PARA DIVERSAS ACTIVIDADES CULTURALES 2026",
+      "coofficial_title": "SUBVENCION A LA FEDDRACIÓN PROVINCIAL DE PEÑAS FLAMENCAS PARA DIVERSAS ACTIVIDADES CULTURALES 2026",
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE CÁDIZ · DIPUTACIÓN PROVINCIAL DE CÁDIZ",
+      "regions": [
+        "ES612 - Cádiz"
+      ],
+      "eligible_beneficiaries_original": [
+        "GRAN EMPRESA",
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Cultura",
+      "start_date": "2026-01-01",
+      "deadline": "2026-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 55000,
+      "total_call_budget_original": 55000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "all"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947911",
+      "application_url": null,
+      "legal_bases_url": "https://www.bopcadiz.es",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "947898",
+      "country_code": "ES",
+      "title_original": "convocatoria de movilidad internacional erasmus+ KA 131 con estados miembros de la EU y terceros países asociados al programa, con fines de formación. Fase 1 2027 (código UCLM 1233)",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
+      "regions": [
+        "ES42 - CASTILLA LA MANCHA"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Educación",
+      "start_date": "2026-12-09",
+      "deadline": "2027-01-21",
+      "indefinite_open": false,
+      "total_call_budget": 50000,
+      "total_call_budget_original": 50000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "education",
+        "transport"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947898",
+      "application_url": null,
+      "legal_bases_url": "https://www.uclm.es/global/promotores/organos-de-gobierno/vicerrectorado-de-politica-internacional-y-alianzas-globales/ori_publicaciones/2026-12-09-convocatoria-erasmus-ka131-formacion-2027",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
     {
       "id": "947897",
       "country_code": "ES",

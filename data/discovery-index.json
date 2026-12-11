@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:02:50.185527+00:00",
+  "generated_at": "2026-12-11T09:14:26.077339+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
   "discovered_datasets_count": 183,
@@ -208,6 +208,14 @@
       "title": "Beneficiaries of housing assistance — Sailly-Lez-Lannoy",
       "url": "https://www.data.gouv.fr/datasets/beneficiaires-dune-aide-au-logement-sailly-lez-lannoy",
       "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Best Agri-cultural trails in Languedoc-Roussillon (2014)",
+      "url": "https://atom.geo-ide.e2.rie.gouv.fr/atomArchive/GetResource?id=94a1f8e8-64ce-4981-b2af-9314befda26b&dataType=dataset",
+      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -560,14 +568,6 @@
       "title": "goult-housing",
       "url": "https://opendata.ozwillo.com/dataset/goult-logement",
       "query": "housing assistance",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Government Consolidated Fund (Annual)",
-      "url": "https://irisapi.nso.gov.mt/nsi_ws/rest/v2/structure/dataflow/MT1/DF_GOV_CONS_FUND_ANNUAL",
-      "query": "government grants",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -1045,6 +1045,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Number of end-of-quarter beneficiaries of housing assistance by type",
+      "url": "https://www.data.gouv.fr/datasets/nombre-de-beneficiaires-de-fin-de-trimestre-d-une-aide-au-logement-selon-le-type-cors",
+      "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Number of scholarship students on scholarship API by COG",
       "url": "https://www.data.gouv.fr/datasets/nombre-detudiants-boursiers-sur-api-boursier-par-cog",
       "query": "scholarships",
@@ -1094,7 +1102,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1102,7 +1110,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1247,14 +1255,6 @@
     {
       "title": "Scholarships for reimbursement of expenses",
       "url": "https://www.dati.gov.it/view-dataset/dataset_id/borse-di-studio-per-rimborso-spese#",
-      "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Scholarships for university students of Lazio",
-      "url": "http://dati.lazio.it/catalog/dataset/d3a64343-4f62-4052-8924-fd0dadb3f961#",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",

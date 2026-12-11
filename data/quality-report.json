@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-11T08:36:34.316138+00:00",
+  "generated_at": "2026-12-11T09:17:33.376454+00:00",
   "feeds_checked": 18,
-  "records_checked": 2187,
-  "expired_deadlines": 2,
+  "records_checked": 2189,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1988,
+  "unverified_status": 1986,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 194,
-    "official_listing_candidate": 1906,
+    "api_window_candidate": 195,
+    "official_listing_candidate": 1904,
     "unverified": 82,
-    "other": 5
+    "other": 8
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 194,
-    "needs_verification": 1989,
-    "expired_or_closed": 4
+    "likely_available": 195,
+    "needs_verification": 1992,
+    "expired_or_closed": 2
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 194,
+      "records": 195,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 194,
+      "api_window_candidates": 195,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 5,
+      "records": 8,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 535,
+      "records": 534,
       "procurement_candidates": 0,
-      "unverified": 535,
+      "unverified": 534,
       "api_window_candidates": 0,
-      "official_listing_candidates": 535,
+      "official_listing_candidates": 534,
       "historical_archive_records": 0
     },
     {
@@ -119,11 +119,11 @@
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1339,
+      "records": 1338,
       "procurement_candidates": 0,
-      "unverified": 1339,
+      "unverified": 1338,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1339,
+      "official_listing_candidates": 1338,
       "historical_archive_records": 0
     },
     {
@@ -142,7 +142,7 @@
       "unverified": 0,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
-      "historical_archive_records": 400
+      "historical_archive_records": 100
     },
     {
       "file": "ca-cihr-discovery.json",
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 194,
+      "records_count": 195,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 5,
+      "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 535,
+      "records_count": 534,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1339,
+      "records_count": 1338,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -303,7 +303,7 @@
       "name": "Australia — ARC",
       "file": "au-arc-grants-discovery.json",
       "status": "temporarily-unavailable",
-      "records_count": 400,
+      "records_count": 100,
       "http_status": null,
       "freshness": "fresh",
       "note": "The read operation timed out"
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 307
+      "records": 306
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -393,12 +393,12 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 194
+      "records": 195
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 5
+      "records": 8
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -408,7 +408,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 782
+      "records": 781
     }
   ],
   "review_queue_count": 50,
@@ -1014,26 +1014,6 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003ePpBUAU",
-      "title": "令和８年度　東京都入退院時連携支援事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003ePpBUAU",
-      "deadline": "2026-12-31T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "spain-discovery.json",
       "id": "947869",
       "title": "Convocatoria de la III edición de los premios Ideas UCLMEmprende-Globalcaja 2026",
@@ -1374,19 +1354,40 @@
       ]
     },
     {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16201COMPETITIVE_CALLen",
-      "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
-      "deadline": "2026-12-11T02:00:00.000+0000",
+      "source_file": "spain-discovery.json",
+      "id": "947911",
+      "title": "SUBVENCION A LA FEDDRACIÓN PROVINCIAL DE PEÑAS FLAMENCAS PARA DIVERSAS ACTIVIDADES CULTURALES 2026",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947911",
+      "deadline": "2026-12-31",
       "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "funding_candidate",
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "947912",
+      "title": "ALCANCES 2026 SUBVENCIÓN NOMINATIVA",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947912",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1394,10 +1395,10 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "187975PROSPECTSEN",
-      "title": "ROOTS Zambia - Rights, oversight and transparency for Zambia's sustainable development",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187975",
-      "deadline": "2026-12-11T07:00:43.000+0000",
+      "id": "16201COMPETITIVE_CALLen",
+      "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
+      "deadline": "2026-12-11T02:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "expired_or_closed",
@@ -1416,9 +1417,9 @@
   "procurement_candidate_records": 0,
   "procurement_review_queue_count": 0,
   "procurement_review_queue": [],
-  "historical_archive_records": 400,
+  "historical_archive_records": 100,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 35,
+  "diagnostic_missing_urls": 33,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
