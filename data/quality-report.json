@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:04:35.285905+00:00",
+  "generated_at": "2026-12-11T20:02:43.222235+00:00",
   "feeds_checked": 18,
   "records_checked": 2194,
   "expired_deadlines": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 195,
-    "needs_verification": 1998,
-    "expired_or_closed": 1
+    "needs_verification": 1997,
+    "expired_or_closed": 2
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -1075,26 +1075,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16481COMPETITIVE_CALLen",
-      "title": "SoS2LearnDBS 1st Open Call for Transition Agendas (OC-TAg1-SoS2LearnDBS-2026)",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46939903",
-      "deadline": "2026-12-11T16:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "16281COMPETITIVE_CALLen",
       "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Advanced Digital Skills Scholarships for International Mobility at University of Camerino (UNICAM), Cycle 1 – Academic Year 2026/",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
@@ -1399,6 +1379,25 @@
       "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
       "deadline": "2026-12-11T02:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16481COMPETITIVE_CALLen",
+      "title": "SoS2LearnDBS 1st Open Call for Transition Agendas (OC-TAg1-SoS2LearnDBS-2026)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46939903",
+      "deadline": "2026-12-11T16:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "expired_or_closed",
