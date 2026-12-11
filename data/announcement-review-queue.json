@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T08:16:32.168343+00:00",
+  "generated_at": "2026-12-11T08:07:25.572227+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 10,
-  "pending_review": 224,
+  "new_candidates": 12,
+  "pending_review": 236,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 4,
+      "fetched": 2,
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 31,
+      "fetched": 27,
       "status": "ok"
     },
     {
@@ -67,6 +67,202 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "0105aca1561a917ddd74",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "All aboard for the holidays: extra buses to help people get out and about this Christmas",
+      "url": "https://www.gov.uk/government/news/all-aboard-for-the-holidays-extra-buses-to-help-people-get-out-and-about-this-christmas",
+      "published_at": "2026-12-11T06:00:00+00:00",
+      "summary": "Extra buses this Christmas will help people get to festive events, visit loved ones and support local high streets, without breaking the bank.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1291ba41f8d2b91f5b05",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "National rollout of Youth Hubs to help young people into work reaches halfway point with new opening in Salford",
+      "url": "https://www.gov.uk/government/news/national-rollout-of-youth-hubs-to-help-young-people-into-work-reaches-halfway-point-with-new-opening-in-salford",
+      "published_at": "2026-12-11T00:01:00+00:00",
+      "summary": "Young people in Salford are the latest to receive employment support from a local Youth Hub as the Government hits the halfway mark in its drive to put a Hub in every local area across the country.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1f23c2e055eed15729b9",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Parliamentary Secretary Guay to make clean energy announcement",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/parliamentary-secretary-guay-to-make-clean-energy-announcement.html",
+      "published_at": "2026-12-10T20:36:09+00:00",
+      "summary": "Claude Guay, Parliamentary Secretary to the Honourable Tim Hodgson, Minister of Energy and Natural Resources, will make a clean energy funding announcement.",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "40b54416a04199feb9a8",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Yänonhchia’ and Indigenous Services Canada to make a major announcement on First Nations housing",
+      "url": "https://www.canada.ca/en/indigenous-services-canada/news/2026/12/yanonhchia-and-indigenous-services-canada-to-make-a-major-announcement-on-first-nations-housing.html",
+      "published_at": "2026-12-10T19:12:14+00:00",
+      "summary": "Please be advised that the Honourable Mandy Gull-Masty, Minister of Indigenous Services; Mr Lance Haymond, General Director of Yänonhchia’ Housing Finance; and Mr Jean Vincent, Chair of the Board of Directors of Yänonhchia’ Housing Finance will announce a significant step forward in First Nations housing, bringing together First Nations leaders, government representatives, and various partners.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "16f3c41abf9e13f8ddc4",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Housing and Infrastructure Announcement in St. John’s",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/housing-and-infrastructure-announcement-in-st-johns.html",
+      "published_at": "2026-12-10T17:00:53+00:00",
+      "summary": "Members of the media are invited to a housing and infrastructure announcement with the Honourable Gregor Robertson, Minister of Housing and Infrastructure and Minister responsible for Pacific Economic Development Canada, the Honourable Joanne Thompson, Minister of Fisheries, Tom Osborne, Parliamentary Secretary to the President of the Treasury Board and Member of Parliament for Cape Spear–Mount Pearl–Paradise, the Honourable Tony Wakeham, Premier of Newfoundland and Labrador, the Honourable Barry Petten, Minister of Transportation and Infrastructure and Minister of Municipal and Community Affairs, and the Honourable Chris Tibbs, Minister of Housing and Minister of Social Supports and Well-Being.",
+      "matched_keywords": [
+        "support",
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "617ca0fd39c71a8df5fd",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Backgrounder : Federal government builds strong infrastructure across the Yukon",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder--federal-government-builds-strong-infrastructure-across-the-yukon.html",
+      "published_at": "2026-12-10T17:00:38+00:00",
+      "summary": "The Government of Canada is providing $18.75 million through the Build Communities Strong Fund Community stream for 23 recipients across Yukon in 2026-2027. These funds provide communities with stable and flexible funding for their infrastructure priorities across a wide range of categories. The funding enables local governments to plan for their current and future needs, improve housing supply, and create connected communities.",
+      "matched_keywords": [
+        "funding",
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "421b6bd4dbec34b73392",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Investing in modern and reliable infrastructure for the Yukon",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/investing-in-modern-and-reliable-infrastructure-for-the-yukon.html",
+      "published_at": "2026-12-10T17:00:31+00:00",
+      "summary": "The Government of Canada is delivering $18.75 million to the Yukon in 2026-27 to invest in modern and reliable infrastructure that builds stronger, more affordable communities. The Government of Yukon is administering the funding and working with municipalities, unincorporated communities and Yukon First Nations governments to support their infrastructure needs.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "9bac7282963b51684c0b",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "FedNor to announce targeted economic support for Sault Ste. Marie and area",
+      "url": "https://www.canada.ca/en/fednor/news/2026/12/fednor-to-announce-targeted-economic-support-for-sault-ste-marie-and-area.html",
+      "published_at": "2026-12-10T16:30:33+00:00",
+      "summary": "Terry Sheehan, Member of Parliament for Sault Ste. Marie—Algoma will announce FedNor support in support of the economy of Sault Ste. Marie and area. The announcement will be made on behalf of The Honourable Patty Hajdu, Minister of Jobs and Families and Minister responsible for FedNor.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "73904169fc7f3a840450",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Amateur radio contact between CSA astronaut Joshua Kutryk and students in Alberta",
+      "url": "https://www.canada.ca/en/space-agency/news/2026/12/amateur-radio-contact-between-csa-astronaut-joshua-kutryk-and-students-in-alberta.html",
+      "published_at": "2026-12-10T16:22:40+00:00",
+      "summary": "On December 11, as part of the Amateur Radio on the International Space Station (ARISS) program, Canadian Space Agency (CSA) astronaut Colonel Joshua Kutryk will connect with students at C.W. Perry School in Airdrie, Alberta, and answer their questions live from space.",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "897aa10f5ec00877039e",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada announces Employment Insurance benefit for parents welcoming children through adoption or surrogacy",
+      "url": "https://www.canada.ca/en/employment-social-development/news/2026/12/government-of-canada-announces-employment-insurance-benefit-for-parents-welcoming-children-through-adoption-or-surrogacy.html",
+      "published_at": "2026-12-10T14:48:21+00:00",
+      "summary": "Welcoming a child through adoption or surrogacy is a life-changing moment for a family. The Government of Canada is making Employment Insurance (EI) more inclusive so that every family can stay financially secure through this change, no matter how their family comes together.",
+      "matched_keywords": [
+        "benefit",
+        "family"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1701c99a91ec54bd3fd9",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada Growth Fund invests $125 million to expand Indigenous ownership of Northern telecommunications infrastructure and improve connectivity across the North",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/canada-growth-fund-invests-125-million-to-expand-indigenous-ownership-of-northern-telecommunications-infrastructure-and-improve-connectivity-across.html",
+      "published_at": "2026-12-10T14:16:30+00:00",
+      "summary": "Today, the Honourable Rebecca Chartrand, Minister of Northern and Arctic Affairs and Minister responsible for CanNor, on behalf of the Honourable François-Philippe Champagne, Minister of Finance and National Revenue, today announced a $125 million investment through the Canada Growth Fund to support Sixty North Unity’s acquisition of a 15 per cent stake in Northwestel– -- the largest telecommunications provider in Canada’s North.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "db3785929cdee71cdbec",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Secretary of State van Koeverden to announce funding for blind hockey through partnership between Hockey Canada and Canadian Blind Hockey",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/secretary-of-state-van-koeverden-to-announce-funding-for-blind-hockey-through-partnership-between-hockey-canada-and-canadian-blind-hockey.html",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "summary": "Funding will create more sport opportunities for Canadian athletes who are blind or partially sighted.",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "d6dec823ae448a29f6b0",
       "country_code": "GB",
