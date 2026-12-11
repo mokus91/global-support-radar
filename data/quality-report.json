@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T20:48:13.141809+00:00",
+  "generated_at": "2026-12-11T02:25:12.016585+00:00",
   "feeds_checked": 18,
   "records_checked": 2187,
-  "expired_deadlines": 1,
+  "expired_deadlines": 6,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 194,
-    "needs_verification": 1989,
-    "expired_or_closed": 4
+    "needs_verification": 1986,
+    "expired_or_closed": 7
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -602,10 +602,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -622,10 +622,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -642,10 +642,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -994,20 +994,40 @@
       ]
     },
     {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "15985COMPETITIVE_CALLen",
-      "title": "European Joint Master’s Programme in Digital Society, Social Innovation and Global Citizenship (DIGISOC)\nDIGISOC Scholarship Programme Academic Year 2026/2027 Call for Application",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064",
-      "deadline": "2026-12-10T23:59:00.000+0000",
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDQuHMAX",
+      "title": "令和７年度ＮＢＣ災害・テロ対策設備整備補助事業",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDQuHMAX",
+      "deadline": "2026-12-30T15:00:00.000Z",
       "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
       "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
+        "likely_available",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "funding_candidate",
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDaTCMA1",
+      "title": "令和８年_設備投資_事業化状況報告",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDaTCMA1",
+      "deadline": "2026-12-31T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1048,26 +1068,6 @@
         "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16201COMPETITIVE_CALLen",
-      "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
-      "deadline": "2026-12-11T02:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1302,10 +1302,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1355,16 +1355,17 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16181COMPETITIVE_CALLen",
-      "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Incoming, Cycle 1 – Academic Year 2026/2027",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
-      "deadline": "2026-12-10T01:00:00.000+0000",
+      "id": "16842COMPETITIVE_CALLen",
+      "title": " Cultural Horizons: Artistic Mobility",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47365875",
+      "deadline": "2026-12-28T17:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1374,16 +1375,17 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16202COMPETITIVE_CALLen",
-      "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027 – Universidad Rey Juan Carlos (URJC)",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
-      "deadline": "2026-12-10T02:00:00.000+0000",
+      "id": "17001COMPETITIVE_CALLen",
+      "title": " UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064",
+      "deadline": "2026-12-29T23:59:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1393,10 +1395,10 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "15803COMPETITIVE_CALLen",
-      "title": "UNITE Open Call 2 for Joint Interregional Projects",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45659376",
-      "deadline": "2026-12-10T17:00:00.000+0000",
+      "id": "16201COMPETITIVE_CALLen",
+      "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
+      "deadline": "2026-12-11T02:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "expired_or_closed",
