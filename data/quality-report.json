@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T20:02:43.222235+00:00",
+  "generated_at": "2026-12-12T02:26:47.169978+00:00",
   "feeds_checked": 18,
   "records_checked": 2194,
-  "expired_deadlines": 0,
+  "expired_deadlines": 11,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 195,
-    "needs_verification": 1997,
-    "expired_or_closed": 2
+    "needs_verification": 1988,
+    "expired_or_closed": 11
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -642,10 +642,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -1034,60 +1034,20 @@
       ]
     },
     {
-      "source_file": "spain-discovery.json",
-      "id": "947869",
-      "title": "Convocatoria de la III edición de los premios Ideas UCLMEmprende-Globalcaja 2026",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947869",
-      "deadline": "2026-12-11",
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000004IHhdUAG",
+      "title": "令和８年度在宅訪問実施薬局における防犯機器等導入支援事業",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004IHhdUAG",
+      "deadline": "2026-12-31T15:00:00.000Z",
       "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
       "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
+        "likely_available",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "947876",
-      "title": "Convocatoria del i concurso buenas prácticas UCLM-Globalcaja 2026",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947876",
-      "deadline": "2026-12-11",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16281COMPETITIVE_CALLen",
-      "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Advanced Digital Skills Scholarships for International Mobility at University of Camerino (UNICAM), Cycle 1 – Academic Year 2026/",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
-      "deadline": "2026-12-11T23:59:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1375,16 +1335,17 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16201COMPETITIVE_CALLen",
-      "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
-      "deadline": "2026-12-11T02:00:00.000+0000",
+      "id": "16861COMPETITIVE_CALLen",
+      "title": "BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46908840",
+      "deadline": "2026-12-31T17:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1394,16 +1355,57 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16481COMPETITIVE_CALLen",
-      "title": "SoS2LearnDBS 1st Open Call for Transition Agendas (OC-TAg1-SoS2LearnDBS-2026)",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46939903",
-      "deadline": "2026-12-11T16:00:00.000+0000",
+      "id": "13326COMPETITIVE_CALLen",
+      "title": "FuseNet Support of Master Students in attending Educational Events",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596",
+      "deadline": "2026-12-31T23:59:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "13328COMPETITIVE_CALLen",
+      "title": "FuseNet Call for the Organisation of Mini-Workshops in Fusion",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596",
+      "deadline": "2026-12-31T23:59:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "13327COMPETITIVE_CALLen",
+      "title": "FuseNet Support of Master Students going on an internship abroad",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596",
+      "deadline": "2026-12-31T23:59:23.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
