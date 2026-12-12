@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:25:44.098321+00:00",
+  "generated_at": "2026-12-12T13:59:39.265028+00:00",
   "feeds_checked": 18,
   "records_checked": 2194,
   "expired_deadlines": 11,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 195,
-    "needs_verification": 1988,
-    "expired_or_closed": 11
+    "needs_verification": 1987,
+    "expired_or_closed": 12
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -1055,26 +1055,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16721COMPETITIVE_CALLen",
-      "title": "Low threshold - Elérhető",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639",
-      "deadline": "2026-12-12T12:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "16482COMPETITIVE_CALLen",
       "title": "VALLEYS Open Call #1",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48351491",
@@ -1406,6 +1386,25 @@
       "priority_reasons": [
         "needs_verification",
         "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16721COMPETITIVE_CALLen",
+      "title": "Low threshold - Elérhető",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639",
+      "deadline": "2026-12-12T12:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
