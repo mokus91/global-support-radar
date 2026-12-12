@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T08:07:25.572227+00:00",
+  "generated_at": "2026-12-12T07:55:05.423874+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 12,
-  "pending_review": 236,
+  "new_candidates": 11,
+  "pending_review": 247,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 2,
+      "fetched": 4,
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 27,
+      "fetched": 28,
       "status": "ok"
     },
     {
@@ -67,6 +67,186 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "4de4130c803299caf822",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Joly to announce investments under the National Food Security Strategy",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-to-announce-investments-under-the-national-food-security-strategy.html",
+      "published_at": "2026-12-11T19:00:07+00:00",
+      "summary": "The Honourable Mélanie Joly, Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions, will announce investments to support innovation, food processing capacity and supply chain resilience across Canada, as well as new funding opportunities under the National Food Security Strategy.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "70bac1c619beab2d748f",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada to announce funding for mental health projects",
+      "url": "https://www.canada.ca/en/public-health/news/2026/12/government-of-canada-to-announce-funding-for-mental-health-projects.html",
+      "published_at": "2026-12-11T19:00:03+00:00",
+      "summary": "Maggie Chi, Parliamentary Secretary to the Minister of Health, on behalf of the Honourable Marjorie Michel, Minister of Health, will announce an investment to support positive mental health among children and youth.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "74efd1c1857ef163a3ab",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "We welcome the UN Office for Central Africa's efforts to support credible and inclusive elections: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/we-welcome-the-un-office-for-central-africas-efforts-to-support-credible-and-inclusive-elections-uk-statement-at-the-un-security-council",
+      "published_at": "2026-12-11T17:56:46+00:00",
+      "summary": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Central Africa.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "327670d9ee4afdecd495",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Academies revenue funding allocations",
+      "url": "https://www.gov.uk/guidance/academies-revenue-funding-allocations",
+      "published_at": "2026-12-11T17:52:14+00:00",
+      "summary": "Information for academies about their annual revenue funding.",
+      "matched_keywords": [
+        "funding",
+        "allocation"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "be9e72c37b7cae201fd3",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Competition Considerations for a Harmonized Consumer Protection Code for Communications Services",
+      "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-considerations-for-a-harmonized-consumer-protection-code-for-communications-services.html",
+      "published_at": "2026-12-11T17:03:34+00:00",
+      "summary": "The Bureau supports the CRTC’s ongoing efforts to promote competition in the communications sector. Making sure people have the information they need to make informed choices and that they’re able to act on those choices is not just important for consumer protection, but for fostering healthy competition.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "678a82cf3a905a539b0d",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Transparency data: Calcidiol",
+      "url": "https://www.gov.uk/government/publications/position-statement-on-the-effects-of-calcidiol-in-the-maternal-diet",
+      "published_at": "2026-12-11T16:39:00+00:00",
+      "summary": "Risk assessment of dietary Calcidiol exposure during pregnancy, supporting food safety advice on potential risks to maternal and offspring health.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "dcf2d96231614f7857a7",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Fishing and Coastal Growth Fund",
+      "url": "https://www.gov.uk/guidance/fishing-and-coastal-growth-fund",
+      "published_at": "2026-12-11T16:35:36+00:00",
+      "summary": "Find out how the new Fishing and Coastal Growth Fund (FCGF) will support UK fishing businesses and coastal communities.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "5cb733dd48d28761b326",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Parliamentary Secretary Myles to make a mining announcement in Bathurst",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/parliamentary-secretary-myles-to-make-a-mining-announcement-in-bathurst.html",
+      "published_at": "2026-12-11T16:13:00+00:00",
+      "summary": "David Myles will make a funding announcement regarding critical minerals. Media availability will follow.",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "234b6dbfe4c3613c8f73",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Secretary of State van Koeverden announces funding for blind hockey through partnership between Hockey Canada and Canadian Blind Hockey",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/secretary-of-state-van-koeverden-announces-funding-for-blind-hockey-through-partnership-between-hockey-canada-and-canadian-blind-hockey.html",
+      "published_at": "2026-12-11T15:45:23+00:00",
+      "summary": "The funding will support the growth of blind hockey and make the game more accessible for Canadians who are blind or partially sighted.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "6ac3cd93237f4c48ff29",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Secretary of State van Koeverden to make an announcement in support of the organizations behind Canadian sport",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/secretary-of-state-van-koeverden-to-make-an-announcement-in-support-of-the-organizations-behind-canadian-sport.html",
+      "published_at": "2026-12-11T13:00:00+00:00",
+      "summary": "The Honourable Adam van Koeverden, Secretary of State (Sport), will be in Oakville on Saturday to make an announcement in support of the organizations that bring Canada's sport community together.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1205b422129081db3467",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Hodgson to make clean fuels announcement",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/minister-hodgson-to-make-clean-fuels-announcement.html",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "summary": "The Honourable Tim Hodgson, Minister of Energy and Natural Resources, will make a significant funding announcement regarding low-carbon fuels.",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "0105aca1561a917ddd74",
       "country_code": "GB",
