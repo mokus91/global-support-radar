@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T19:55:28.693975+00:00",
+  "generated_at": "2026-12-13T02:23:28.880083+00:00",
   "feeds_checked": 18,
   "records_checked": 2194,
-  "expired_deadlines": 11,
+  "expired_deadlines": 12,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -1395,16 +1395,17 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16721COMPETITIVE_CALLen",
-      "title": "Low threshold - Elérhető",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639",
-      "deadline": "2026-12-12T12:00:00.000+0000",
+      "id": "17043COMPETITIVE_CALLen",
+      "title": "Restack Open Call (2027-01R)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48400841",
+      "deadline": "2027-01-03T12:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
