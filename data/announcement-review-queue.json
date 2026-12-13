@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T07:55:05.423874+00:00",
+  "generated_at": "2026-12-13T08:16:59.686624+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 11,
-  "pending_review": 247,
+  "new_candidates": 4,
+  "pending_review": 251,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 28,
+      "fetched": 29,
       "status": "ok"
     },
     {
@@ -67,6 +67,72 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "b70f004147a48f8f02e4",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Backgrounder: Building Canada Strong through sport: Government of Canada strengthens support for national multisport organizations",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/backgrounder-building-canada-strong-through-sport-government-of-canada-strengthens-support-for-national-multisport-organizations.html",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "summary": "The Honourable Adam van Keoverden, Secretary of State (Sport), announced support for national multisport organizations",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "80ce641d5fdd20ba5581",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Building Canada Strong through sport: Government of Canada strengthens support for national multisport service organizations.",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/building-canada-strong-through-sport-government-of-canada-strengthens-support-for-national-multisport-service-organizations.html",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "summary": "More than $69 million will help 23 national multisport service organizations strengthen the programs and services that families, coaches, athletes and communities rely on every day",
+      "matched_keywords": [
+        "support",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "121cb27cc776093f1d0c",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Guidance: Veterans of the LGBT Ban: Financial Recognition Scheme",
+      "url": "https://www.gov.uk/government/publications/veterans-of-the-lgbt-ban-financial-recognition-scheme",
+      "published_at": "2026-12-12T11:59:01+00:00",
+      "summary": "Guidance on the LGBT Financial Recognition Scheme for veterans who served under, and were impacted by, the ban on LGBT personnel in HM Armed Forces from 1967 to 2000.",
+      "matched_keywords": [
+        "scheme"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "d90f3ed84b593f85fc10",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Transparency data: Small boat activity in the English Channel",
+      "url": "https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats",
+      "published_at": "2026-12-12T08:21:29+00:00",
+      "summary": "Data on the number of migrants arriving in the UK in small boats and those who were prevented by French authorities from crossing the English Channel.",
+      "matched_keywords": [
+        "grant",
+        "grants"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "4de4130c803299caf822",
       "country_code": "CA",
