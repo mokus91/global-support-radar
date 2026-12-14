@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T15:57:19.519980+00:00",
+  "generated_at": "2026-12-14T20:42:54.181447+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 186,
+  "discovered_datasets_count": 189,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -293,6 +293,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "City of Helsinki grants",
+      "url": "https://avustukset.hel.fi",
+      "query": "government grants",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "CMTirano - Subsidies subsidies subsidies economic advantages",
       "url": "https://www.dati.gov.it/view-dataset/dataset_id/dd95c544b8a9508807bd93f90184f04b71af3287d19aa85695ef7bc243ea7b70#",
       "query": "subsidies",
@@ -357,6 +365,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Data from European-funded projects retrieved from Funding and Tenders",
+      "url": "https://www.data.gouv.fr/datasets/donnees-des-projets-finances-par-leurope-recuperees-du-site-funding-and-tenders",
+      "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Dataset Grants",
       "url": "https://www.data.gouv.fr/datasets/jeu-de-donnees-subventions",
       "query": "government grants",
@@ -367,6 +383,14 @@
     {
       "title": "Degree programmes figures",
       "url": "https://dati.unibo.it/dataset/d2ed5767-2086-485a-9b4f-42b4284f4d07#",
+      "query": "public support programmes",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "EDA43 - Early Start Pre-school Programmes",
+      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/EDA43/JSON-stat/2.0/en",
       "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -503,6 +527,14 @@
     {
       "title": "FSS - Scholarship students by grade and by training sector",
       "url": "https://data.iledefrance.fr/explore/dataset/fss_-_etudiants_boursiers_par_echelon_et_par_secteur_de_formation/",
+      "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "FSS — Scholarship students by level and sector of training",
+      "url": "https://www.data.gouv.fr/datasets/fss-etudiants-boursiers-par-echelon-et-par-secteur-de-formation-idf",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1077,14 +1109,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "PACA4JOB Business Events",
-      "url": "https://www.data.gouv.fr/datasets/paca4job-business-events",
-      "query": "business funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "PoliS - Lombardy Grants subsidies economic advantages - Grants Scholarships -",
       "url": "https://www.dati.gov.it/view-dataset/dataset_id/polis-lombardia-sovvenzioni-sussidi-vantaggi-economici-contributi-borse-di-studio#",
       "query": "scholarships",
@@ -1208,6 +1232,14 @@
       "title": "Retrofits for Energy Efficiency Housing Stock_FCC",
       "url": "https://data.smartdublin.ie/dataset/retrofits-for-energy-efficiency-housing-stock_fcc",
       "query": "energy efficiency support",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Sale of advertising media (€) of Companies",
+      "url": "https://www.ine.pt/xurl/indx/0006845",
+      "query": "public support programmes",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -1448,14 +1480,6 @@
       "title": "TÁMOGATÁSOK",
       "url": "https://data.gov.gr/dataset/epixorhghseis",
       "query": "government grants",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Undergraduate Scholarship Statistics",
-      "url": "https://data.gov.gr/dataset/statistika-proptychiakon-ypotrofion",
-      "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"

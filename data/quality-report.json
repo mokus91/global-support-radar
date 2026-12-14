@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-14T19:57:26.514744+00:00",
+  "generated_at": "2026-12-14T20:46:28.716407+00:00",
   "feeds_checked": 18,
-  "records_checked": 2191,
+  "records_checked": 2184,
   "expired_deadlines": 0,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1989,
+  "unverified_status": 1982,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 196,
-    "official_listing_candidate": 1908,
+    "official_listing_candidate": 1901,
     "unverified": 81,
     "other": 6
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 196,
-    "needs_verification": 1993,
+    "needs_verification": 1986,
     "expired_or_closed": 2
   },
   "verification_dimensions": {
@@ -119,11 +119,11 @@
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1345,
+      "records": 1338,
       "procurement_candidates": 0,
-      "unverified": 1345,
+      "unverified": 1338,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1345,
+      "official_listing_candidates": 1338,
       "historical_archive_records": 0
     },
     {
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1345,
+      "records_count": 1338,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -403,12 +403,12 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 556
+      "records": 545
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 789
+      "records": 793
     }
   ],
   "review_queue_count": 50,
@@ -1418,7 +1418,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 32,
+  "diagnostic_missing_urls": 33,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
