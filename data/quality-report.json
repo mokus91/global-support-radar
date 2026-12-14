@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:55:37.186943+00:00",
+  "generated_at": "2026-12-14T02:33:38.937412+00:00",
   "feeds_checked": 18,
   "records_checked": 2194,
   "expired_deadlines": 12,
@@ -1202,10 +1202,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
