@@ -57,6 +57,33 @@ def render_record(r, updated):
     summary = r.get("summary_hu") or "A támogatás részletes feltételeit a hivatalos forrás tartalmazza."
     beneficiary = r.get("beneficiary_hu") or "A jogosultságot az adott ellátás hatályos szabályai határozzák meg."
     publisher = r.get("publisher") or "Hivatalos magyar állami tájékoztató"
+    seo_title = (
+        "Családi pótlék igénylése és feltételei"
+        if rid == "hu-family-allowance"
+        else f"{title} – feltételek és igénylés | Global Support Radar"
+    )
+    family_allowance_guidance = ""
+    if rid == "hu-family-allowance":
+        family_allowance_guidance = f"""
+<section class="panel">
+<h2>Családi pótlék igénylése Magyarországon</h2>
+<p>A családi pótlék nevelési ellátásból és iskoláztatási támogatásból áll. A jogosultságot a gyermek, a kérelmező és a családi körülmények alapján a hatóság állapítja meg.</p>
+<h3>Hol lehet benyújtani a kérelmet?</h3>
+<ul>
+<li><strong>Online:</strong> a Magyarország.hu hivatalos elektronikus ügyintézési felületén.</li>
+<li><strong>Személyesen:</strong> a lakóhely szerint illetékes kormányhivatal családtámogatási ügyfélszolgálatán vagy kormányablakban.</li>
+<li><strong>Postán:</strong> az illetékes kormányhivatal megjelölésével, a hivatalos tájékoztató szerinti 1919 Budapest postacímre.</li>
+</ul>
+<p><a href="https://magyarorszag.hu/szuf_ugyleiras?id=d0a0c166-6d72-4cba-81e9-1fad2fd64027" target="_blank" rel="noopener noreferrer">Családi pótlék megállapítása – hivatalos elektronikus ügy leírása ↗</a></p>
+<h3>Milyen iratokra lehet szükség?</h3>
+<p>A hivatalos kérelem és útmutató alapján készítsd elő a kérelmező és a gyermek adatait, valamint az adott élethelyzethez előírt igazolásokat. Tartós betegség, súlyos fogyatékosság vagy tanulói jogviszony esetén külön igazolás is szükséges lehet. A pontos mellékleteket mindig az aktuális nyomtatvány útmutatója határozza meg.</p>
+<h3>Visszamenőleg is kérhető?</h3>
+<p>A Magyar Államkincstár tájékoztatója szerint az ellátás legfeljebb két hónapra visszamenőleg állapítható meg, ha a jogosultsági feltételek már abban az időszakban is fennálltak.</p>
+<h3>Mit kell bejelenteni később?</h3>
+<p>A folyósítást érintő fontos változásokat, például a lakcím vagy bankszámlaszám változását, illetve a jogosultságot érintő családi körülményeket a hivatalos szabályok szerint be kell jelenteni. A késedelmes vagy elmaradt bejelentés visszafizetési kötelezettséget okozhat.</p>
+<p class="muted">Az összegek és a részletes jogosultsági szabályok változhatnak. A mindenkor hatályos feltételeket, nyomtatványokat és összegeket a Magyar Államkincstár oldalán ellenőrizd.</p>
+<p><a class="button" href="https://www.allamkincstar.gov.hu/csaladok-tamogatasa/Csalad_gyermek/csaladi-potlek" target="_blank" rel="noopener noreferrer">Magyar Államkincstár – családi pótlék hivatalos tájékoztató ↗</a></p>
+</section>"""
     schema = {
         "@context": "https://schema.org",
         "@type": "WebPage",
@@ -71,7 +98,7 @@ def render_record(r, updated):
     return f"""<!doctype html>
 <html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<title>{esc(title)} – feltételek és igénylés | Global Support Radar</title>
+<title>{esc(seo_title)}</title>
 <meta name="description" content="{esc(title)}: hivatalos magyar tájékoztató, jogosulti kör és ügyintézési kiindulópont. Ellenőrizd az aktuális feltételeket az állami forrásnál.">
 <link rel="canonical" href="{BASE}countries/hu/programmes/{esc(rid)}/">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Global Support Radar">
@@ -99,6 +126,7 @@ footer{{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;color:
 <li>Nézd meg az aktuális kéreleműrlapot, a csatolandó igazolásokat és a benyújtás módját.</li>
 <li>A kérelmet a hivatalos ügyintézési csatornán add be; a Radar nem vesz át kérelmet és nem dönt jogosultságról.</li></ol>
 <p><a href="https://www.kormanyhivatalok.hu/csaladtamogatasok" target="_blank" rel="noopener noreferrer">Kormányhivatalok – családtámogatási ügyintézés</a></p></section>
+{family_allowance_guidance}
 <p class="muted">A nyilvántartás utolsó újraépítése: {esc(updated)}. A forrásoldal az irányadó, nem ez az összefoglaló.</p>
 <footer><a href="{BASE}countries/hu/programmes/">Vissza a magyar támogatásokhoz</a> · <a href="{BASE}methodology.html">Adatminőségi módszertan</a> · <a href="{BASE}privacy.html">Adatvédelem</a>
 <p>A Global Support Radar független tájékoztató oldal, nem állami szerv. Nem garantál jogosultságot, támogatási összeget vagy kifizetést.</p></footer>
