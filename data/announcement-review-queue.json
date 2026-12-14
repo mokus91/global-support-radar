@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T08:16:59.686624+00:00",
+  "generated_at": "2026-12-14T08:43:27.996638+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 4,
-  "pending_review": 251,
+  "new_candidates": 3,
+  "pending_review": 254,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 4,
+      "fetched": 3,
       "status": "ok"
     },
     {
@@ -67,6 +67,56 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "5548e929d422b0c64405",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Achieving your potential",
+      "url": "https://www.gov.uk/guidance/achieving-your-potential",
+      "published_at": "2026-12-14T08:00:01+00:00",
+      "summary": "Find out about this free development programme to help civil servants build the skills and knowledge they need to move into management.",
+      "matched_keywords": [
+        "programme",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "7f854e4e03ae2ef6da87",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Great British Railways and the public ownership programme",
+      "url": "https://www.gov.uk/guidance/great-british-railways",
+      "published_at": "2026-12-14T07:53:27+00:00",
+      "summary": "Updates on the programme to transfer rail services into public ownership and establish GBR as the body responsible for passenger services and infrastructure.",
+      "matched_keywords": [
+        "programme",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "3c3a34aa580ec985bb37",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Corporate report: Homes England gender, ethnicity and disability pay gap report — 1 April 2025 to 31 March 2026",
+      "url": "https://www.gov.uk/government/publications/homes-england-gender-ethnicity-and-disability-pay-gap-report-1-april-2025-to-31-march-2026",
+      "published_at": "2026-12-14T00:30:03+00:00",
+      "summary": "Gender, ethnicity and disability pay gap information for Homes England as of 31 March 2026.",
+      "matched_keywords": [
+        "disability"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "b70f004147a48f8f02e4",
       "country_code": "CA",
