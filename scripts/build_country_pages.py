@@ -84,7 +84,7 @@ def render_page(code: str, country: str, portal: dict | None, sources: list[dict
     source_summary = f'<p class="muted">A nyilvántartásban szereplő országos forráslinkek száma: {len(items)}. A linkek hivatalos kiindulópontok; nem mindegyik jelent aktuálisan nyitott támogatást.</p>'
     return f"""<!doctype html>
 <html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(country)} – hivatalos támogatási források | Global Support Radar</title>
+<title>{esc(country)}: állami támogatások</title>
 <meta name="description" content="{esc(country)} hivatalos állami támogatási, ellátási és finanszírozási forrásainak országoldala. Ellenőrizd az eredeti kiírásokat.">
 <link rel="canonical" href="{BASE_URL}countries/{code.lower()}/">
 <style>
