@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:01:34.259800+00:00",
+  "generated_at": "2026-12-14T19:57:26.514744+00:00",
   "feeds_checked": 18,
   "records_checked": 2191,
   "expired_deadlines": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 196,
-    "needs_verification": 1995,
-    "expired_or_closed": 0
+    "needs_verification": 1993,
+    "expired_or_closed": 2
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -995,46 +995,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16482COMPETITIVE_CALLen",
-      "title": "VALLEYS Open Call #1",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48351491",
-      "deadline": "2026-12-14T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16601COMPETITIVE_CALLen",
-      "title": "EIT STEM Tech Talent Induction Call: Building Future-Ready STEM Talent",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939712",
-      "deadline": "2026-12-14T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "16121COMPETITIVE_CALLen",
       "title": "European Joint Master’s Programme in Digital Society, Social Innovation and Global Citizenship (DIGISOC)\nDIGISOC Scholarship Programme Academic Year 2026/2027 UPOL Call for Application",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064",
@@ -1406,6 +1366,44 @@
       "priority_reasons": [
         "needs_verification",
         "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16482COMPETITIVE_CALLen",
+      "title": "VALLEYS Open Call #1",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48351491",
+      "deadline": "2026-12-14T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16601COMPETITIVE_CALLen",
+      "title": "EIT STEM Tech Talent Induction Call: Building Future-Ready STEM Talent",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939712",
+      "deadline": "2026-12-14T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
