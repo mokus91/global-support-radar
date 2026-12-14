@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-14T14:36:13.704452+00:00",
+  "generated_at": "2026-12-14T16:01:34.259800+00:00",
   "feeds_checked": 18,
-  "records_checked": 2194,
-  "expired_deadlines": 12,
+  "records_checked": 2191,
+  "expired_deadlines": 0,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1991,
+  "unverified_status": 1989,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 195,
+    "api_window_candidate": 196,
     "official_listing_candidate": 1908,
-    "unverified": 83,
-    "other": 8
+    "unverified": 81,
+    "other": 6
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 192,
-    "needs_verification": 1987,
-    "expired_or_closed": 15
+    "likely_available": 196,
+    "needs_verification": 1995,
+    "expired_or_closed": 0
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 195,
+      "records": 196,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 195,
+      "api_window_candidates": 196,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 8,
+      "records": 6,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 535,
+      "records": 532,
       "procurement_candidates": 0,
-      "unverified": 535,
+      "unverified": 532,
       "api_window_candidates": 0,
-      "official_listing_candidates": 535,
+      "official_listing_candidates": 532,
       "historical_archive_records": 0
     },
     {
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 6,
+      "records": 5,
       "procurement_candidates": 0,
-      "unverified": 6,
+      "unverified": 5,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 59,
+      "records": 58,
       "procurement_candidates": 0,
-      "unverified": 59,
+      "unverified": 58,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1342,
+      "records": 1345,
       "procurement_candidates": 0,
-      "unverified": 1342,
+      "unverified": 1345,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1342,
+      "official_listing_candidates": 1345,
       "historical_archive_records": 0
     },
     {
@@ -142,7 +142,7 @@
       "unverified": 0,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
-      "historical_archive_records": 200
+      "historical_archive_records": 4000
     },
     {
       "file": "ca-cihr-discovery.json",
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 195,
+      "records_count": 196,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 8,
+      "records_count": 6,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 535,
+      "records_count": 532,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 6,
+      "records_count": 5,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 59,
+      "records_count": 58,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1342,
+      "records_count": 1345,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -302,11 +302,11 @@
     {
       "name": "Australia — ARC",
       "file": "au-arc-grants-discovery.json",
-      "status": "temporarily-unavailable",
-      "records_count": 200,
+      "status": "checked",
+      "records_count": 4000,
       "http_status": null,
       "freshness": "fresh",
-      "note": "The read operation timed out"
+      "note": ""
     },
     {
       "name": "Canada — CIHR",
@@ -368,12 +368,12 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 6
+      "records": 5
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 59
+      "records": 58
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 305
+      "records": 302
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -393,17 +393,17 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 195
+      "records": 196
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 8
+      "records": 6
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 553
+      "records": 556
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -1215,9 +1215,29 @@
     },
     {
       "source_file": "spain-discovery.json",
-      "id": "947911",
-      "title": "SUBVENCION A LA FEDDRACIÓN PROVINCIAL DE PEÑAS FLAMENCAS PARA DIVERSAS ACTIVIDADES CULTURALES 2026",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947911",
+      "id": "948383",
+      "title": "Acuerdo de Pleno nº 76/26 de 24 de abril por el que se aprueban la bases que han de regir la Convocatoria del Plan V, ejercicio 2026",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948383",
+      "deadline": "2026-12-30",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "948289",
+      "title": "Ajut extra obra Santa Maria d`Escales",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948289",
       "deadline": "2026-12-31",
       "deadline_state": "upcoming",
       "source_status": "official-api-window-current",
@@ -1235,9 +1255,9 @@
     },
     {
       "source_file": "spain-discovery.json",
-      "id": "947912",
-      "title": "ALCANCES 2026 SUBVENCIÓN NOMINATIVA",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947912",
+      "id": "948298",
+      "title": "Concesión de subvención nominativa a FUNDACIÓN ANTONIO MORENO de Alicante para el Programa ¿CASA DE ACOGIDA DE NIÑOS/AS SAHARAUIS ENFERMOS (Dar Al Karama-Casa de la Dignidad)¿",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948298",
       "deadline": "2026-12-31",
       "deadline_state": "upcoming",
       "source_status": "official-api-window-current",
@@ -1334,6 +1354,26 @@
       ]
     },
     {
+      "source_file": "spain-discovery.json",
+      "id": "948311",
+      "title": "EXP 5004/2026 Subvencions per concurrència competitiva - Convocatòria Campanya Nadal 2026 `Comprar a Badia, té premi`",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948311",
+      "deadline": "2027-01-03",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "17043COMPETITIVE_CALLen",
       "title": "Restack Open Call (2027-01R)",
@@ -1354,57 +1394,20 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003dVevUAE",
-      "title": "GX地域共創補助金2026",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003dVevUAE",
-      "deadline": "2026-12-14T03:00:00.000Z",
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17237COMPETITIVE_CALLen",
+      "title": "Open Call for Implementing Participants of the Empowering Women in Agrifood (EWA) Programme 2027-2028",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719",
+      "deadline": "2027-01-05T12:00:00.000+0000",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDXkTMAX",
-      "title": "令和８年度展示会出展助成事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXkTMAX",
-      "deadline": "2026-12-14T07:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003rcVFUAY",
-      "title": "経営力強化に向けた創意工夫チャレンジ促進事業助成金（賃上げ重点コース）【令和8年度第3回】",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003rcVFUAY",
-      "deadline": "2026-12-14T07:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
+      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1415,9 +1418,9 @@
   "procurement_candidate_records": 0,
   "procurement_review_queue_count": 0,
   "procurement_review_queue": [],
-  "historical_archive_records": 200,
+  "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 31,
+  "diagnostic_missing_urls": 32,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

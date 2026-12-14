@@ -1,977 +1,3507 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T15:04:35+00:00",
-  "events_count": 121,
+  "generated_at": "2026-12-14T16:01:34+00:00",
+  "events_count": 500,
   "events": [
     {
-      "type": "changed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:187909prospectsen",
-      "title": "Une société civile engagée pour des villes résilientes et inclusives, des droits fondamentaux protégés et une faune préservée.",
-      "before": {
-        "status": "31094502",
-        "deadline": "2027-01-11T11:00:19.000+0000",
-        "title": "Une société civile engagée pour des villes résilientes et inclusives, des droits fondamentaux protégés et une faune préservée."
-      },
-      "after": {
-        "status": "31094502",
-        "deadline": "2027-01-11T11:00:25.000+0000",
-        "title": "Une société civile engagée pour des villes résilientes et inclusives, des droits fondamentaux protégés et une faune préservée."
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53381931topicsen",
-      "title": "Automatic recognition of qualifications and learning periods abroad, and European Higher Education Area (EHEA)",
-      "detected_at": "2026-12-11T15:04:35+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53381968topicsen",
-      "title": "Automatic recognition of qualifications and learning periods abroad, and European Higher Education Area (EHEA)",
-      "detected_at": "2026-12-11T15:04:35+00:00"
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:187757prospectsen",
-      "title": "Support to Civil Society Organisations (CSOs) and Support to Human Rights and Democracy (HR&D)",
-      "detected_at": "2026-12-11T15:04:35+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:361282",
-      "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
-      "before": {
-        "status": "forecasted",
-        "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-02-19",
-        "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:361281",
-      "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
-      "before": {
-        "status": "forecasted",
-        "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-02-19",
-        "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103201",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103205",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103207",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103208",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103209",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103230",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103231",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103246",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103257",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103259",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103271",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103278",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103289",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103290",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103307",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103324",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103328",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103334",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103352",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103362",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103385",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp240103404",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:in240100006",
+      "title": "Discovery Indigenous",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:in240100016",
+      "title": "Discovery Indigenous",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:in240100027",
+      "title": "Discovery Indigenous",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:in240100030",
+      "title": "Discovery Indigenous",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:in240100037",
+      "title": "Discovery Indigenous",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:in240100063",
+      "title": "Discovery Indigenous",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:in240100098",
+      "title": "Discovery Indigenous",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:in240100124",
+      "title": "Discovery Indigenous",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:in240100137",
+      "title": "Discovery Indigenous",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100001",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100006",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100014",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100030",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100032",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100038",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100040",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100042",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100059",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100066",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100068",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100074",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100080",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100091",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100092",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100095",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100097",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100100",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100105",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100109",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100115",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100120",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100128",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100131",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100136",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100144",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100149",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100150",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100154",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100159",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100161",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100165",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100168",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100176",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100179",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100184",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100188",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100189",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100200",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100201",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100202",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100204",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100206",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100207",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100232",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100236",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100259",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100260",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100267",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100269",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100272",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100282",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100295",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100301",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100305",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100316",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100317",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100318",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100321",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100327",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100336",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100337",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100338",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100340",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100352",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100386",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100388",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100398",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100408",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100410",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100416",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100417",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100433",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100447",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100449",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100452",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100454",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100458",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100466",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100475",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100477",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100480",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100481",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100483",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100497",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100501",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100502",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100507",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100519",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100530",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100531",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100532",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100533",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100535",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100548",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100552",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100561",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100562",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100573",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100575",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100582",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100584",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100587",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100590",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100606",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100611",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100614",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100616",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100623",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100625",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100627",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100633",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100635",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100636",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100650",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100652",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100654",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100660",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100661",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100664",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100668",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100674",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100699",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100707",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100711",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100719",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100722",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100730",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100743",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100755",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100756",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100780",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100787",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100793",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100802",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100810",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100816",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100817",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100822",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100827",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100839",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100842",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100846",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100863",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100868",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100883",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100885",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100917",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100931",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100933",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100950",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100952",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100959",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100960",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100962",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100967",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100987",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240100992",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101013",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101022",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101027",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101033",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101035",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101039",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101045",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101049",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101055",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101056",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101058",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101070",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101072",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101089",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101090",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101101",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101106",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101109",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101129",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101131",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101135",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101152",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101170",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101190",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101210",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101215",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101219",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101231",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101233",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101244",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101245",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101246",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101261",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101275",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101283",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101286",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101298",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101337",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101348",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101364",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101377",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de240101422",
+      "title": "Discovery Early Career Researcher Award",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ic230100001",
+      "title": "Industrial Transformation Training Centres",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ih230100005",
+      "title": "Industrial Transformation Research Hubs",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ic230100015",
+      "title": "Industrial Transformation Training Centres",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ic230100016",
+      "title": "Industrial Transformation Training Centres",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ih230100006",
+      "title": "Industrial Transformation Research Hubs",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ic230100027",
+      "title": "Industrial Transformation Training Centres",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ih230100010",
+      "title": "Industrial Transformation Research Hubs",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ih230100011",
+      "title": "Industrial Transformation Research Hubs",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ic230100035",
+      "title": "Industrial Transformation Training Centres",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ic230100036",
+      "title": "Industrial Transformation Training Centres",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ih230100013",
+      "title": "Industrial Transformation Research Hubs",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ic230100042",
+      "title": "Industrial Transformation Training Centres",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ic230100046",
+      "title": "Industrial Transformation Training Centres",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100001",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100002",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100010",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100021",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100030",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100054",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100058",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100059",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100062",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100065",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100067",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100084",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100092",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100104",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100109",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100115",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100116",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100119",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100121",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100125",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100126",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100131",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100138",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100154",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100158",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100172",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100180",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100192",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100193",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100203",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100207",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100209",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100214",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100220",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100229",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100230",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100234",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100235",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100237",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100240",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100243",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100249",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100251",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100257",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100276",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100283",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100296",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100297",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100316",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100333",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100340",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100348",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100352",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100388",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100396",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100400",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100401",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100402",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100423",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100426",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100436",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100462",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100465",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100468",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100475",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100476",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100478",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100480",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100489",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100499",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100504",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100513",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100517",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100519",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100524",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100526",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100537",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100545",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100547",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100549",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100559",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100560",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100563",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100565",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100571",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100588",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100595",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100598",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100612",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100629",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100648",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100651",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100653",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100656",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364375",
-      "title": "OJP FY 2026 Special Attorneys Program Round 13",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100658",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364377",
-      "title": "Preventive Health and Health Services Block Grant - 2027",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100681",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:361284",
-      "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
-      "before": {
-        "status": "forecasted",
-        "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-02-19",
-        "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100683",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:362950",
-      "title": "Childhood Asthma in Urban Settings Clinical Research Network (UM1 Clinical Trial Required)",
-      "before": {
-        "status": "forecasted",
-        "title": "Childhood Asthma in Urban Settings Clinical Research Network"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-05-28",
-        "title": "Childhood Asthma in Urban Settings Clinical Research Network (UM1 Clinical Trial Required)"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100697",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364378",
-      "title": "Chesapeake Bay Program 2027/28 Submerged Aquatic Vegetation Aerial Survey",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100710",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:362731",
-      "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
-      "before": {
-        "status": "forecasted",
-        "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-02-16",
-        "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ft230100724",
+      "title": "ARC Future Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364376",
-      "title": "FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl230100011",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100143",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100021",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100156",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100022",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100159",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100023",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100167",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100030",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100169",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100033",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100177",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100075",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100180",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100088",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100190",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100095",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100191",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100100",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100193",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100104",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100196",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100131",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100198",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100159",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100204",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100176",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100207",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100178",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100215",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100201",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100216",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:fl230100256",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100223",
+      "key": "id:lp220200004",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100226",
+      "key": "id:lp220200115",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100239",
+      "key": "id:lp220200159",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100245",
+      "key": "id:lp220200160",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100246",
+      "key": "id:lp220200182",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100247",
+      "key": "id:lp220200184",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100251",
+      "key": "id:lp220200211",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100254",
+      "key": "id:lp220200287",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100256",
+      "key": "id:lp220200329",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100257",
+      "key": "id:lp220200350",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100258",
+      "key": "id:lp220200369",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100262",
+      "key": "id:lp220200396",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100264",
+      "key": "id:lp220200548",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100270",
+      "key": "id:lp220200559",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100276",
+      "key": "id:lp220200572",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100284",
+      "key": "id:lp220200578",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100290",
+      "key": "id:lp220200583",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100291",
+      "key": "id:lp220200591",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100294",
+      "key": "id:lp220200602",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100295",
+      "key": "id:lp220200614",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100309",
+      "key": "id:lp220200649",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100314",
+      "key": "id:lp220200719",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100318",
+      "key": "id:lp220200721",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100320",
+      "key": "id:lp220200724",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100324",
+      "key": "id:lp220200746",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100325",
+      "key": "id:lp220200780",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100331",
+      "key": "id:lp220200787",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100339",
+      "key": "id:lp220200792",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100340",
+      "key": "id:lp220200796",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100343",
+      "key": "id:lp220200808",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100351",
+      "key": "id:lp220200819",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100359",
+      "key": "id:lp220200824",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100362",
+      "key": "id:lp220200834",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100368",
+      "key": "id:lp220200839",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100375",
+      "key": "id:lp220200856",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100377",
+      "key": "id:lp220200866",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100380",
+      "key": "id:lp220200872",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100391",
+      "key": "id:lp220200874",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100396",
+      "key": "id:lp220200882",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100397",
+      "key": "id:lp220200893",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100400",
+      "key": "id:lp220200897",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100411",
+      "key": "id:lp220200901",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100418",
+      "key": "id:lp220200906",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100419",
+      "key": "id:lp220200912",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100422",
+      "key": "id:lp220200915",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100427",
+      "key": "id:lp220200920",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100433",
+      "key": "id:lp220200934",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100436",
+      "key": "id:lp220200938",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100438",
+      "key": "id:lp220200939",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100443",
+      "key": "id:lp220200944",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100451",
+      "key": "id:lp220200949",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100457",
+      "key": "id:lp220200950",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100468",
+      "key": "id:lp220200956",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100481",
+      "key": "id:lp220200957",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100501",
+      "key": "id:lp220200963",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100503",
+      "key": "id:lp220200965",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100513",
+      "key": "id:lp220200969",
       "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100517",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:il230100020",
+      "title": "Industry Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100521",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:il230100039",
+      "title": "Industry Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100523",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:il230100072",
+      "title": "Industry Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100529",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:il230100116",
+      "title": "Industry Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100530",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:il230100154",
+      "title": "Industry Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100532",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:il230100173",
+      "title": "Industry Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100535",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:il230100175",
+      "title": "Industry Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100536",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:il230100205",
+      "title": "Industry Laureate Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100543",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100040",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100554",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100042",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100559",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100048",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100562",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100098",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100565",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100103",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100568",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100119",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100573",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100135",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100574",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100140",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100578",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100160",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100583",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100169",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100587",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100179",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100595",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100200",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100599",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100215",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100600",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100245",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100601",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100257",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100607",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100263",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100612",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100268",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100617",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100282",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
       "type": "new",
       "feed": "au-arc-grants-discovery.json",
-      "key": "id:lp260100621",
-      "title": "Linkage Projects",
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "key": "id:ie230100300",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100323",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100365",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100380",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100385",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100410",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100420",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100422",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100435",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100437",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100441",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100443",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100449",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100464",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100467",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100468",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100476",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100498",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100545",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100561",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100564",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100571",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100578",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100593",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100594",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100635",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100647",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100648",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100672",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100675",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100678",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:ie230100697",
+      "title": "Early Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100002",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100008",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100025",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100030",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100042",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100048",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100079",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100090",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100125",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100132",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100154",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100157",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100184",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100222",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100371",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100396",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
-      "type": "changed",
-      "feed": "hu-nkfih-discovery.json",
-      "key": "id:nkfih-2",
-      "title": "Kétoldalú tudományos és technológiai (TÉT) együttműködés támogatása (2026-1.2.2-TÉT )",
-      "before": {
-        "status": "listed-on-official-current-calls-page",
-        "deadline": "2026-11-20",
-        "title": "Európai kutatási-innovációs szakmai szervezetekben való részvétel támogatása (2026-1.2.3-NETWORKING)"
-      },
-      "after": {
-        "status": "listed-on-official-current-calls-page",
-        "deadline": "2027-01-15",
-        "title": "Kétoldalú tudományos és technológiai (TÉT) együttműködés támogatása (2026-1.2.2-TÉT )"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100527",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
-      "type": "changed",
-      "feed": "hu-nkfih-discovery.json",
-      "key": "id:nkfih-3",
-      "title": "Technológiaspecifikus Kockázati Tőkeprogram (GINOP Plusz-2.5.2-26) . . 200-2000 MFt 2029.12.31",
-      "before": {
-        "status": "listed-on-official-current-calls-page",
-        "deadline": "2027-01-15",
-        "title": "Kétoldalú tudományos és technológiai (TÉT) együttműködés támogatása (2026-1.2.2-TÉT )"
-      },
-      "after": {
-        "status": "listed-on-official-current-calls-page",
-        "title": "Technológiaspecifikus Kockázati Tőkeprogram (GINOP Plusz-2.5.2-26) . . 200-2000 MFt 2029.12.31"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100534",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
-      "type": "changed",
-      "feed": "hu-nkfih-discovery.json",
-      "key": "id:nkfih-4",
-      "title": "Korai fázisú kutatás-fejlesztési kockázati tőkeprogram (GINOP Plusz-2.5.1-25) . . 2029.12.31",
-      "before": {
-        "status": "listed-on-official-current-calls-page",
-        "title": "Technológiaspecifikus Kockázati Tőkeprogram (GINOP Plusz-2.5.2-26) . . 200-2000 MFt 2029.12.31"
-      },
-      "after": {
-        "status": "listed-on-official-current-calls-page",
-        "title": "Korai fázisú kutatás-fejlesztési kockázati tőkeprogram (GINOP Plusz-2.5.1-25) . . 2029.12.31"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100544",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
-      "type": "changed",
-      "feed": "hu-nkfih-discovery.json",
-      "key": "id:nkfih-5",
-      "title": "Az EUREKA programban való magyar részvétel támogatása (2025-1.2.2-EUREKA )",
-      "before": {
-        "status": "listed-on-official-current-calls-page",
-        "title": "Korai fázisú kutatás-fejlesztési kockázati tőkeprogram (GINOP Plusz-2.5.1-25) . . 2029.12.31"
-      },
-      "after": {
-        "status": "listed-on-official-current-calls-page",
-        "deadline": "2027-10-15",
-        "title": "Az EUREKA programban való magyar részvétel támogatása (2025-1.2.2-EUREKA )"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100644",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
-      "type": "changed",
-      "feed": "hu-nkfih-discovery.json",
-      "key": "id:nkfih-6",
-      "title": "Szellemi alkotások hazai és nemzetközi szellemitulajdon-védelmét szolgáló tevékenységek támogatása az alkotások hasznosulásának előmozdítása érdekében (2025-1.1.1-IPARJOG)",
-      "before": {
-        "status": "listed-on-official-current-calls-page",
-        "deadline": "2027-10-15",
-        "title": "Az EUREKA programban való magyar részvétel támogatása (2025-1.2.2-EUREKA )"
-      },
-      "after": {
-        "status": "listed-on-official-current-calls-page",
-        "deadline": "2026-12-18",
-        "title": "Szellemi alkotások hazai és nemzetközi szellemitulajdon-védelmét szolgáló tevékenységek támogatása az alkotások hasznosulásának előmozdítása érdekében (2025-1.1.1-IPARJOG)"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100702",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
-      "type": "changed",
-      "feed": "hu-nkfih-discovery.json",
-      "key": "id:nkfih-7",
-      "title": "KKV-k innovációs képességének támogatása (GINOP Plusz 2.1.3-24)",
-      "before": {
-        "status": "listed-on-official-current-calls-page",
-        "deadline": "2026-12-18",
-        "title": "Szellemi alkotások hazai és nemzetközi szellemitulajdon-védelmét szolgáló tevékenységek támogatása az alkotások hasznosulásának előmozdítása érdekében (2025-1.1.1-IPARJOG)"
-      },
-      "after": {
-        "status": "listed-on-official-current-calls-page",
-        "deadline": "2027-05-04",
-        "title": "KKV-k innovációs képességének támogatása (GINOP Plusz 2.1.3-24)"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100745",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
-      "type": "changed",
-      "feed": "hu-nkfih-discovery.json",
-      "key": "id:nkfih-8",
-      "title": "A Horizont Európa keretprogram II. pillér partnerkereső rendezvényein való részvétel támogatása (WIDERA Travel Grants)",
-      "before": {
-        "status": "listed-on-official-current-calls-page",
-        "deadline": "2027-05-04",
-        "title": "KKV-k innovációs képességének támogatása (GINOP Plusz 2.1.3-24)"
-      },
-      "after": {
-        "status": "listed-on-official-current-calls-page",
-        "deadline": "2027-01-31",
-        "title": "A Horizont Európa keretprogram II. pillér partnerkereső rendezvényein való részvétel támogatása (WIDERA Travel Grants)"
-      },
-      "detected_at": "2026-12-11T15:04:35+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100767",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "hu-nkfih-discovery.json",
-      "key": "id:nkfih-9",
-      "title": "A Horizont Európa keretprogram II. pillér partnerkereső rendezvényein való részvétel támogatása (WIDERA Travel Grants)",
-      "detected_at": "2026-12-11T15:04:35+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im230100831",
+      "title": "Mid-Career Industry Fellowships",
+      "detected_at": "2026-12-14T16:01:34+00:00"
     }
   ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."

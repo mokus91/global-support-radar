@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-11T15:01:20+00:00",
+  "checked_at": "2026-12-14T15:57:17+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 31,
+    "connection_error": 32,
     "http_error": 8,
     "not_found": 4,
-    "reachable": 243,
-    "restricted": 27
+    "reachable": 240,
+    "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -42,9 +42,8 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.moet.gov.ae/en/national-programme"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -283,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=230bfa8f-4074-4dea-b034-94fe280e7043&ssb=33546295853&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=d66f3285-dxzy-4174-8de8-e8c5abd72a89&ssk=botmanager_support@radware.com&ssm=04097420377037961105624127597876&ssn=48f007927342430feb77c364db988ad46d4ccd4dc761-14c6-46ea-a99707&sso=c651fd90-02b16479ff8e18722c7411d6f14d40e240a656ce913186bd&ssp=94612570471797094156179708225216739&ssq=02300850118745721361401187648888778239600&ssr=MTcyLjE2OS4yNTUuMTIy&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNmQ4ZDEyZTUtZmMyMC00NWE0LWIyNzItZmNlYzY3ODM1M2IxMS0xNzk3MDAxMTg3NjM3MC0wMTFlZDk3MzU5ODQzMTUyMzIwMTAiLCJfX3V6bWYiOiI3ZjkwMDBjZDRkYzc2MS0xNGM2LTQ2ZWEtYWQ5MC0wMmIxNjQ3OWZmOGUxLTE3OTcwMDExODc2MzcwLTAwMmEzZWU3ZTcwZmFmODcyZTMxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=7b7e415f-1330-4bfd-a261-0f0fa9761bcd&ssb=48475200588&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=9bb547ca-dxzy-4967-9412-d6a24b808182&ssk=botmanager_support@radware.com&ssm=95943525604560023108453607646632&ssn=baae5e6fd38db70ebbabb46ae3bd2210a478deddd1eb-f605-4263-b3289c&sso=b4c30de1-ff1cac5d06f1717a6ed544d1ad1093f59003f7d651bcc08f&ssp=43946194381797251582179721422506672&ssq=39015776375097636578663750858817887517498&ssr=NDAuNjcuMTY1LjI=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMjFjYTA4ZmUtODA3NC00YjcwLTk3ZDctN2ZmOWFiNThlYzhkMS0xNzk3MjYzNzUwMTUzMC0wMTI1ZjEyZWExY2Q0OTZkNmRjMTAiLCJfX3V6bWYiOiI3ZjkwMDBkZWRkZDFlYi1mNjA1LTQyNjMtYmRlMS1mZjFjYWM1ZDA2ZjExLTE3OTcyNjM3NTAxNTMwLTAwMjA0ZWIzZTMxNjE1NzNlNWIxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -375,8 +374,8 @@
     },
     {
       "id": "eu-national-single-portals",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "restricted",
+      "http_status": 429,
       "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
@@ -763,13 +762,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -844,9 +843,9 @@
     },
     {
       "id": "national-my-business-3",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.bnm.gov.my/our-roles/financial-inclusion/sme-financing/bnms-fund-for-smes/"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.bnm.gov.my/funds4sme"
     },
     {
       "id": "ng-boi-guaranteed-loans-women",
@@ -887,7 +886,7 @@
     {
       "id": "ng-smedan-adep-agribusiness-support",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://smedan.gov.ng/our-programs/adep/"
     },
     {
@@ -934,7 +933,7 @@
     {
       "id": "np-social-security-allowance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
     },
     {
@@ -1561,7 +1560,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {

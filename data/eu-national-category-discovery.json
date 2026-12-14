@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T15:03:32Z",
+  "generated_at": "2026-12-14T15:59:59Z",
   "source_id": "eu-national-funding-portals",
   "source_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en",
   "scope": "Category-related links discovered on 27 official EU national shared-management funding portals. Results are unverified leads, not confirmed open calls.",
   "portals_total": 27,
   "portals_checked": 18,
-  "records_count": 59,
+  "records_count": 58,
   "records": [
     {
       "id": "eu-dk-business-1",
@@ -48,20 +48,6 @@
       "verification_status": "unverified",
       "status": "unverified-directory-lead",
       "description": "Business-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
-    },
-    {
-      "id": "eu-ee-energy-1",
-      "country_code": "EE",
-      "country_en": "Estonia",
-      "country_hu": "Észtország",
-      "category": "energy",
-      "title": "Omavalitsused saavad taotleda toetust hoonete energiatõhususe parandamiseks",
-      "official_url": "https://www.rtk.ee/uudised/omavalitsused-saavad-taotleda-toetust-hoonete-energiatohususe-parandamiseks",
-      "portal_url": "https://www.rtk.ee/",
-      "publisher": "Official national EU funding portal",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Energy-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
       "id": "eu-fi-business-1",

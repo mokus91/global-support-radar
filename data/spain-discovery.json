@@ -1,23 +1,204 @@
 {
-  "generated_at": "2026-12-11T15:02:15.841117+00:00",
+  "generated_at": "2026-12-14T15:58:00.465994+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 8,
+  "records_count": 6,
   "query_errors": [],
   "records": [
     {
-      "id": "947912",
+      "id": "948427",
       "country_code": "ES",
-      "title_original": "ALCANCES 2026 SUBVENCIÓN NOMINATIVA",
+      "title_original": "Convocatoria de movilidad internacional Erasmus+ KA131 de corta duración, para estudiantes de doctorado. Curso académico 2026/27 (Código UCLM 1235)",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE CÁDIZ · DIPUTACIÓN PROVINCIAL DE CÁDIZ",
+      "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
       "regions": [
-        "ES612 - Cádiz"
+        "ES42 - CASTILLA LA MANCHA"
       ],
       "eligible_beneficiaries_original": [
-        "GRAN EMPRESA",
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Educación",
+      "start_date": "2026-12-10",
+      "deadline": "2027-01-21",
+      "indefinite_open": false,
+      "total_call_budget": 60000,
+      "total_call_budget_original": 60000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "education",
+        "transport"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948427",
+      "application_url": null,
+      "legal_bases_url": "https://www.uclm.es/global/promotores/organos-de-gobierno/vicerrectorado-de-politica-internacional-y-alianzas-globales/ori_publicaciones/2026-12-10-convocatoria-erasmus-ka131-estancias-cortas-de-doctorado-2026-27",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "948383",
+      "country_code": "ES",
+      "title_original": "Acuerdo de Pleno nº 76/26 de 24 de abril por el que se aprueban la bases que han de regir la Convocatoria del Plan V, ejercicio 2026",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE VALLADOLID · DIPUTACIÓN PROVINCIAL DE VALLADOLID",
+      "regions": [
+        "ES418 - Valladolid"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Otras Prestaciones económicas",
+      "start_date": "2026-05-04",
+      "deadline": "2026-12-30",
+      "indefinite_open": false,
+      "total_call_budget": 4494368,
+      "total_call_budget_original": 4494368,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "all"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948383",
+      "application_url": null,
+      "legal_bases_url": "https://www.diputaciondevalladolid.es/documents/10181/1090769/ORDENANZA+GENERAL+DE+SUBVENCIONES/d5d6fb94-fd7a-444b-bb18-6c50ffec90e0",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "948325",
+      "country_code": "ES",
+      "title_original": "Premio Josep Gras a trabajos de investigación de bachillerato del ayuntamiento de Sant Llorenç Savall, curso 2026-2027",
+      "coofficial_title": "Premi Josep Gras a treballs de recerca de batxillerat de l'ajuntament de Sant Llorenç Savall, curs 2026-2027",
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · SANT LLORENÇ SAVALL · AYUNTAMIENTO DE SANT LLORENÇ SAVALL",
+      "regions": [
+        "ES511 - Barcelona"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Educación",
+      "start_date": "2026-12-14",
+      "deadline": "2027-04-02",
+      "indefinite_open": false,
+      "total_call_budget": 500,
+      "total_call_budget_original": 500,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "education",
+        "business"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948325",
+      "application_url": "https://www.savall.cat",
+      "legal_bases_url": "https://www.boe.es/eli/es/l/2003/11/17/38/con",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "948311",
+      "country_code": "ES",
+      "title_original": "EXP 5004/2026 Subvencions per concurrència competitiva - Convocatòria Campanya Nadal 2026 `Comprar a Badia, té premi`",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · BADIA DEL VALLÈS · AYUNTAMIENTO DE BADIA DEL VALLÈS",
+      "regions": [
+        "ES511 - Barcelona"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-12-04",
+      "deadline": "2027-01-03",
+      "indefinite_open": false,
+      "total_call_budget": 600,
+      "total_call_budget_original": 600,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "business"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948311",
+      "application_url": null,
+      "legal_bases_url": "https://bop.diba.cat/anunci/4022463/aprovacio-de-les-bases-reguladores-especifiques-del-sorteig-de-tres-paneres-per-al-foment-del-comerc-local-campanya-de-nadal-2026-ajuntament-de-badia-del-valles",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "948298",
+      "country_code": "ES",
+      "title_original": "Concesión de subvención nominativa a FUNDACIÓN ANTONIO MORENO de Alicante para el Programa ¿CASA DE ACOGIDA DE NIÑOS/AS SAHARAUIS ENFERMOS (Dar Al Karama-Casa de la Dignidad)¿",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · ALICANTE/ALACANT · AYUNTAMIENTO DE ALICANTE/ALACANT",
+      "regions": [
+        "ES521 - Alicante / Alacant"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": "2026-01-01",
+      "deadline": "2026-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 10000,
+      "total_call_budget_original": 10000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "social_support"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948298",
+      "application_url": null,
+      "legal_bases_url": "https://www.alicante.es/es/contenidos/presupuesto-general-ayuntamiento-alicante-ejercicio-2026",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "948289",
+      "country_code": "ES",
+      "title_original": "Ajut extra obra Santa Maria d`Escales",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE GIRONA · DIPUTACIÓN PROVINCIAL DE GIRONA",
+      "regions": [
+        "ES51 - CATALUÑA"
+      ],
+      "eligible_beneficiaries_original": [
         "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
         "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
         "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
@@ -27,274 +208,17 @@
       "start_date": "2026-01-01",
       "deadline": "2026-12-31",
       "indefinite_open": false,
-      "total_call_budget": 7000,
-      "total_call_budget_original": 7000,
+      "total_call_budget": 8000,
+      "total_call_budget_original": 8000,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
         "all"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947912",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948289",
       "application_url": null,
-      "legal_bases_url": "https://www.bopcadiz.es",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "947911",
-      "country_code": "ES",
-      "title_original": "SUBVENCION A LA FEDDRACIÓN PROVINCIAL DE PEÑAS FLAMENCAS PARA DIVERSAS ACTIVIDADES CULTURALES 2026",
-      "coofficial_title": "SUBVENCION A LA FEDDRACIÓN PROVINCIAL DE PEÑAS FLAMENCAS PARA DIVERSAS ACTIVIDADES CULTURALES 2026",
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE CÁDIZ · DIPUTACIÓN PROVINCIAL DE CÁDIZ",
-      "regions": [
-        "ES612 - Cádiz"
-      ],
-      "eligible_beneficiaries_original": [
-        "GRAN EMPRESA",
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Cultura",
-      "start_date": "2026-01-01",
-      "deadline": "2026-12-31",
-      "indefinite_open": false,
-      "total_call_budget": 55000,
-      "total_call_budget_original": 55000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "all"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947911",
-      "application_url": null,
-      "legal_bases_url": "https://www.bopcadiz.es",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "947898",
-      "country_code": "ES",
-      "title_original": "convocatoria de movilidad internacional erasmus+ KA 131 con estados miembros de la EU y terceros países asociados al programa, con fines de formación. Fase 1 2027 (código UCLM 1233)",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
-      "regions": [
-        "ES42 - CASTILLA LA MANCHA"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Educación",
-      "start_date": "2026-12-09",
-      "deadline": "2027-01-21",
-      "indefinite_open": false,
-      "total_call_budget": 50000,
-      "total_call_budget_original": 50000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "education",
-        "transport"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947898",
-      "application_url": null,
-      "legal_bases_url": "https://www.uclm.es/global/promotores/organos-de-gobierno/vicerrectorado-de-politica-internacional-y-alianzas-globales/ori_publicaciones/2026-12-09-convocatoria-erasmus-ka131-formacion-2027",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "947897",
-      "country_code": "ES",
-      "title_original": "Convocatoria de movilidad internacional erasmus+ KA131 con estados miembros de la UE y terceros países asociados al programa y terceros países no asociados al programa, con fines de docencia. Fase 1 2027 (identif UCLM 1234)",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
-      "regions": [
-        "ES42 - CASTILLA LA MANCHA"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Educación",
-      "start_date": "2026-12-03",
-      "deadline": "2027-01-21",
-      "indefinite_open": false,
-      "total_call_budget": 115000,
-      "total_call_budget_original": 115000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "education",
-        "transport"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947897",
-      "application_url": null,
-      "legal_bases_url": "https://www.uclm.es/global/promotores/organos-de-gobierno/vicerrectorado-de-politica-internacional-y-alianzas-globales/ori_publicaciones/2026-12-03-convocatoria-erasmus-ka131-docencia-2026-27",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "947883",
-      "country_code": "ES",
-      "title_original": "Orden SND/1339/2026, de 25 de noviembre, por la que se aprueban las bases reguladoras y se convoca la selección de operaciones destinadas a entidades locales en el marco del programa «Tardes con Plan»",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "ESTADO · MINISTERIO DE SANIDAD · DIRECCIÓN GENERAL DE SALUD PÚBLICA Y EQUIDAD EN SALUD",
-      "regions": [
-        "ES - ESPAÑA "
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Servicios Sociales y Promoción Social",
-      "start_date": "2026-12-06",
-      "deadline": "2027-02-06",
-      "indefinite_open": false,
-      "total_call_budget": 53894499,
-      "total_call_budget_original": 53894499,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "social_support"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947883",
-      "application_url": "https://sede.mscbs.gob.es/registroElectronico/formularios.htm#idTRAM_TARDESCONPLAN",
-      "legal_bases_url": "https://boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25626.pdf",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "947876",
-      "country_code": "ES",
-      "title_original": "Convocatoria del i concurso buenas prácticas UCLM-Globalcaja 2026",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
-      "regions": [
-        "ES42 - CASTILLA LA MANCHA"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Educación",
-      "start_date": "2026-11-05",
-      "deadline": "2026-12-11",
-      "indefinite_open": false,
-      "total_call_budget": 3000,
-      "total_call_budget_original": 3000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "education"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947876",
-      "application_url": null,
-      "legal_bases_url": "https://www.uclm.es/global/promotores/organos-de-gobierno/vicerrectorado-de-estudiantes-y-responsabilidad-social/convocatorias-premios/premio-ideas-uclm-emprende-2026#",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "947869",
-      "country_code": "ES",
-      "title_original": "Convocatoria de la III edición de los premios Ideas UCLMEmprende-Globalcaja 2026",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
-      "regions": [
-        "ES42 - CASTILLA LA MANCHA"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Educación",
-      "start_date": "2026-11-05",
-      "deadline": "2026-12-11",
-      "indefinite_open": false,
-      "total_call_budget": 3500,
-      "total_call_budget_original": 3500,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "education",
-        "business"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947869",
-      "application_url": null,
-      "legal_bases_url": "https://www.uclm.es/global/promotores/organos-de-gobierno/vicerrectorado-de-estudiantes-y-responsabilidad-social/convocatorias-premios/premio-ideas-uclm-emprende-2026",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "947732",
-      "country_code": "ES",
-      "title_original": "SUBVENCIÓN ASOCIACIÓN AMICS DEL TEATRE DE VILA-SECA",
-      "coofficial_title": "SUBVENCIÓ ASSOCIACIÓ AMICS DEL TEATRE DE VILA-SECA",
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · VILA-SECA · AYUNTAMIENTO DE VILA-SECA",
-      "regions": [
-        "ES514 - Tarragona"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Cultura",
-      "start_date": null,
-      "deadline": null,
-      "indefinite_open": true,
-      "total_call_budget": 12500,
-      "total_call_budget_original": 12500,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "all"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947732",
-      "application_url": null,
-      "legal_bases_url": "https://seu-e.cat/ca/web/vilaseca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/pla-estrategic-de-subvencions-188",
+      "legal_bases_url": "https://www.ddgi.cat/basescast/2023/ordenanza_general_subvenciones_SL_16_1scc.pdf",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
