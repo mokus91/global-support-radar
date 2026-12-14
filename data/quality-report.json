@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:33:38.937412+00:00",
+  "generated_at": "2026-12-14T09:13:13.302242+00:00",
   "feeds_checked": 18,
   "records_checked": 2194,
   "expired_deadlines": 12,
@@ -17,9 +17,9 @@
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 195,
+    "likely_available": 192,
     "needs_verification": 1987,
-    "expired_or_closed": 12
+    "expired_or_closed": 15
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -413,66 +413,6 @@
   ],
   "review_queue_count": 50,
   "review_queue": [
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003dVevUAE",
-      "title": "GX地域共創補助金2026",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003dVevUAE",
-      "deadline": "2026-12-14T03:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDXkTMAX",
-      "title": "令和８年度展示会出展助成事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXkTMAX",
-      "deadline": "2026-12-14T07:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003rcVFUAY",
-      "title": "経営力強化に向けた創意工夫チャレンジ促進事業助成金（賃上げ重点コース）【令和8年度第3回】",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003rcVFUAY",
-      "deadline": "2026-12-14T07:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
     {
       "source_file": "jgrants-discovery.json",
       "id": "a0WfQ000003ao2zUAA",
@@ -1408,6 +1348,63 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003dVevUAE",
+      "title": "GX地域共創補助金2026",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003dVevUAE",
+      "deadline": "2026-12-14T03:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDXkTMAX",
+      "title": "令和８年度展示会出展助成事業",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXkTMAX",
+      "deadline": "2026-12-14T07:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003rcVFUAY",
+      "title": "経営力強化に向けた創意工夫チャレンジ促進事業助成金（賃上げ重点コース）【令和8年度第3回】",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003rcVFUAY",
+      "deadline": "2026-12-14T07:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
