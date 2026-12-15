@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T20:46:28.716407+00:00",
+  "generated_at": "2026-12-15T19:50:47.181521+00:00",
   "feeds_checked": 18,
   "records_checked": 2184,
-  "expired_deadlines": 0,
+  "expired_deadlines": 12,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -17,9 +17,9 @@
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 196,
-    "needs_verification": 1986,
-    "expired_or_closed": 2
+    "likely_available": 189,
+    "needs_verification": 1971,
+    "expired_or_closed": 24
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -413,106 +413,6 @@
   ],
   "review_queue_count": 50,
   "review_queue": [
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003ao2zUAA",
-      "title": "令和８年度 第３回 事業承継支援助成金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003ao2zUAA",
-      "deadline": "2026-12-15T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003iibVUAQ",
-      "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和８年熊本地震）＞２次公募【商工会議所地区】",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003iibVUAQ",
-      "deadline": "2026-12-15T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003kEuHUAU",
-      "title": "小規模事業者持続化補助金＜創業型＞ 第４回受付締切",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003kEuHUAU",
-      "deadline": "2026-12-15T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003lu8IUAQ",
-      "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003lu8IUAQ",
-      "deadline": "2026-12-15T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003tCA5UAM",
-      "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003tCA5UAM",
-      "deadline": "2026-12-15T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
     {
       "source_file": "jgrants-discovery.json",
       "id": "a0WJ200000CDYBxMAP",
@@ -994,60 +894,20 @@
       ]
     },
     {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16121COMPETITIVE_CALLen",
-      "title": "European Joint Master’s Programme in Digital Society, Social Innovation and Global Citizenship (DIGISOC)\nDIGISOC Scholarship Programme Academic Year 2026/2027 UPOL Call for Application",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064",
-      "deadline": "2026-12-14T23:59:00.000+0000",
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000004TGALUA4",
+      "title": "R8年度第2回 インキュベーション施設支援機能強化事業助成金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004TGALUA4",
+      "deadline": "2027-01-07T14:59:00.000Z",
       "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
       "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
+        "likely_available",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16381COMPETITIVE_CALLen",
-      "title": "VIC FSTP – UNINT Advanced Training Programme Scholarships 2026-2027",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
-      "deadline": "2026-12-15T13:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "13903COMPETITIVE_CALLen",
-      "title": "WoodStock Grants to support climate-smart wood construction solutions",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45656490",
-      "deadline": "2026-12-15T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1375,10 +1235,145 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16482COMPETITIVE_CALLen",
-      "title": "VALLEYS Open Call #1",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48351491",
-      "deadline": "2026-12-14T17:00:00.000+0000",
+      "id": "17121COMPETITIVE_CALLen",
+      "title": "VIC FSTP – ISTEC Lisboa Master's Degree Scholarships 2026 – 2027",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
+      "deadline": "2027-01-05T23:59:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16761COMPETITIVE_CALLen",
+      "title": "CIPHER Open Call 1",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47039365",
+      "deadline": "2027-01-06T22:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003ao2zUAA",
+      "title": "令和８年度 第３回 事業承継支援助成金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003ao2zUAA",
+      "deadline": "2026-12-15T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003iibVUAQ",
+      "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和８年熊本地震）＞２次公募【商工会議所地区】",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003iibVUAQ",
+      "deadline": "2026-12-15T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003kEuHUAU",
+      "title": "小規模事業者持続化補助金＜創業型＞ 第４回受付締切",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003kEuHUAU",
+      "deadline": "2026-12-15T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003lu8IUAQ",
+      "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003lu8IUAQ",
+      "deadline": "2026-12-15T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000003tCA5UAM",
+      "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003tCA5UAM",
+      "deadline": "2026-12-15T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16381COMPETITIVE_CALLen",
+      "title": "VIC FSTP – UNINT Advanced Training Programme Scholarships 2026-2027",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
+      "deadline": "2026-12-15T13:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "expired_or_closed",
@@ -1394,10 +1389,10 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16601COMPETITIVE_CALLen",
-      "title": "EIT STEM Tech Talent Induction Call: Building Future-Ready STEM Talent",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939712",
-      "deadline": "2026-12-14T17:00:00.000+0000",
+      "id": "13903COMPETITIVE_CALLen",
+      "title": "WoodStock Grants to support climate-smart wood construction solutions",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45656490",
+      "deadline": "2026-12-15T17:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "expired_or_closed",
