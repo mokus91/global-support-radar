@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:55:34.206297+00:00",
+  "generated_at": "2026-12-16T21:22:59.751817+00:00",
   "feeds_checked": 18,
   "records_checked": 2184,
   "expired_deadlines": 29,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 188,
-    "needs_verification": 1966,
-    "expired_or_closed": 30
+    "needs_verification": 1965,
+    "expired_or_closed": 31
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -915,26 +915,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "17239COMPETITIVE_CALLen",
-      "title": "Seedbed Venture Catalyst Call for Startups",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719",
-      "deadline": "2026-12-16T12:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "187897PROSPECTSEN",
       "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
       "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187897",
@@ -1406,6 +1386,25 @@
       "priority_reasons": [
         "needs_verification",
         "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17239COMPETITIVE_CALLen",
+      "title": "Seedbed Venture Catalyst Call for Startups",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719",
+      "deadline": "2026-12-16T12:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
