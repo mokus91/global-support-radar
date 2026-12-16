@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T08:14:19.721501+00:00",
+  "generated_at": "2026-12-16T17:18:23.232706+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 24,
-  "pending_review": 278,
+  "new_candidates": 42,
+  "pending_review": 320,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 0,
+      "fetched": 8,
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 35,
+      "fetched": 40,
       "status": "ok"
     },
     {
@@ -67,6 +67,687 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "1ea3436fa7dce90723fc",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Modernizing dental services for children in the Yukon",
+      "url": "https://www.canada.ca/en/health-canada/news/2026/12/modernizing-dental-services-for-children-in-the-yukon.html",
+      "published_at": "2026-12-16T17:10:00+00:00",
+      "summary": "Today, Brendan Hanley, Member of Parliament for Yukon, on behalf of the Honourable Marjorie Michel, Minister of Health, joined by the Honourable Brad Cathers, Yukon’s Minister of Health and Social Services, announced over $1.1 million in funding to the Government of Yukon for an Oral Health Access Fund (OHAF) project to modernize dental services for children in the Yukon.",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "3b5a73963cae3fe47703",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Correspondence: Castle Point Borough Council: Local Plan intervention letters",
+      "url": "https://www.gov.uk/government/publications/castle-point-borough-council-local-plan-intervention-letter",
+      "published_at": "2026-12-16T17:09:14+00:00",
+      "summary": "Local Plan Intervention Direction: letters from the Minister of State for Housing and Planning, the Right Honourable Matthew Pennycook MP, regarding the Castle Point Borough Council Local Plan.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "88d6449c8f126facf26a",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Homelessness and housing announcement in Halifax",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/homelessness-and-housing-announcement-in-halifax.html",
+      "published_at": "2026-12-16T17:00:38+00:00",
+      "summary": "Members of the media are invited to a homelessness and housing announcement with the Honourable Lena Metlege Diab, Minister of Immigration, Refugees and Citizenship; Shannon Miedema, Member of Parliament for Halifax; and the Honourable Susan Corkum-Greek, Nova Scotia Minister of Opportunities and Social Development.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "079918daab8f4e423251",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Official Statistics: Agri-environment scheme uptake in protected landscapes 2025",
+      "url": "https://www.gov.uk/government/statistics/agri-environment-scheme-uptake-in-protected-landscapes-2025",
+      "published_at": "2026-12-16T16:52:37+00:00",
+      "summary": "Agri-Environment Scheme uptake in Protected Landscapes for the Sustainable Farming Incentive, Countryside Stewardship and Environmental Stewardship.",
+      "matched_keywords": [
+        "scheme"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ed582965c57ffb5f3790",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Official Statistics: Attendance at grant aided primary, post primary and special schools in Northern Ireland 2025/26",
+      "url": "https://www.gov.uk/government/statistics/announcements/attendance-at-grant-aided-primary-post-primary-and-special-schools-in-northern-ireland-202526",
+      "published_at": "2026-12-16T16:52:33+00:00",
+      "summary": "The purpose of this statistical bulletin is to present final attendance figures for schools for the 2025/26 academic year. It includes information on the rates of absence, type of absence and reason for absence.",
+      "matched_keywords": [
+        "grant",
+        "aide"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ad78592a4e53933a6607",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Guidance: Waste electrical and electronic equipment (WEEE) public registers",
+      "url": "https://www.gov.uk/government/publications/waste-electrical-and-electronic-equipment-weee-public-registers",
+      "published_at": "2026-12-16T16:52:20+00:00",
+      "summary": "Registers of electrical and electronic equipment (EEE) producers, approved exporters, approved authorised treatment facilities and producer compliance schemes.",
+      "matched_keywords": [
+        "scheme"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "c6b20a7695dcf6ce35a6",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Official Statistics: Universal Credit Health statistics, April 2019 to September 2026",
+      "url": "https://www.gov.uk/government/statistics/universal-credit-health-statistics-april-2019-to-september-2026",
+      "published_at": "2026-12-16T16:50:01+00:00",
+      "summary": "These statistics cover the number of people on Universal Credit with a health condition or disability restricting their ability to work.",
+      "matched_keywords": [
+        "disability"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ee73b1a681f7885fcc35",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Official Statistics: Adult social care client level data, England: quarterly update to March 2026",
+      "url": "https://www.gov.uk/government/statistics/announcements/adult-social-care-client-level-data-england-quarterly-update-to-march-2026--2",
+      "published_at": "2026-12-16T16:49:02+00:00",
+      "summary": "Official statistics in development on insights from client level data from local authorities, including information on assessments and long-term support. We are updating this release to correct a previously identified error in the data processing that impacted the figures originally published on 2 July 2026. For this updated release, the data tables and commentary will be replaced using the corrected data.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "671eef1a2593767ca036",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Park homes: reasons for commission payments",
+      "url": "https://www.gov.uk/government/calls-for-evidence/park-homes-reasons-for-commission-payments",
+      "published_at": "2026-12-16T16:47:29+00:00",
+      "summary": "This call for evidence seeks to understand the reasons why commission is paid when a park home is sold.",
+      "matched_keywords": [
+        "payment"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1401ef0d8b258b67aed3",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Quota use statistics",
+      "url": "https://www.gov.uk/government/statistical-data-sets/quota-use-statistics",
+      "published_at": "2026-12-16T16:46:01+00:00",
+      "summary": "UK quota management spreadsheets showing uptake of fish catches by each producer organisation against their allocations for the year.",
+      "matched_keywords": [
+        "allocation"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1e1114c6da2d26f62ddf",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada supports 11 organizations to strengthen opportunities for Black-led businesses and entrepreneurs across southern Ontario",
+      "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/government-of-canada-supports-11-organizations-to-strengthen-opportunities-for-black-led-businesses-and-entrepreneurs-across-southern-ontario.html",
+      "published_at": "2026-12-16T16:25:41+00:00",
+      "summary": "Today, Chi Nguyen, Member of Parliament for Spadina–Harbourfront, on behalf of the Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario (FedDev Ontario), announced a combined non-repayable investment of over $23.2 million to support 11 organizations in southern Ontario in expanding entrepreneurship programming, business growth services and innovation-focused supports for Black entrepreneurs and business owners.",
+      "matched_keywords": [
+        "support",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "7c7f284c04eb7f65a92a",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada investment to strengthen Black entrepreneurship and business growth across southern Ontario",
+      "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/government-of-canada-investment-to-strengthen-black-entrepreneurship-and-business-growth-across-southern-ontario.html",
+      "published_at": "2026-12-16T16:25:37+00:00",
+      "summary": "FedDev Ontario invests over $23.2 million to help 11 organizations enhance business supports and unlock opportunities for Black entrepreneurs and business owners.",
+      "matched_keywords": [
+        "support",
+        "business support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ec0b9bb36f36c8ee2624",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada highlights more than $142 million to grow Canada’s food processing sector",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-highlights-more-than-142-million-to-grow-canadas-food-processing-sector.html",
+      "published_at": "2026-12-16T15:45:00+00:00",
+      "summary": "Investment to expand Punjab Milk Foods Inc.’s production and new funding opportunities to strengthen regional food supply chains and advance Canada’s food sovereignty",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "bfcd984333452590a1a4",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Expanding opportunities for recreation and active living in Robertville",
+      "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/12/expanding-opportunities-for-recreation-and-active-living-in-robertville.html",
+      "published_at": "2026-12-16T14:45:44+00:00",
+      "summary": "Government supports the North-East Francophone School District in developing new community recreational spaces",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "0216deb858c4ada82e1a",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Nadine Valcin’s Seeking Shelter, a docuseries on community-led solutions to the housing crisis, premieres November 22 on NFB platforms",
+      "url": "https://www.canada.ca/en/national-film-board/news/2026/12/nadine-valcins-seeking-shelter-a-docuseries-on-community-led-solutions-to-the-housing-crisis-premieres-november-22-on-nfb-platforms.html",
+      "published_at": "2026-12-16T14:36:09+00:00",
+      "summary": "As Canada struggles with an escalating housing crisis, people are refusing to wait for solutions. Premiering November 22, National Housing Day, on NFB platforms, the National Film Board of Canada (NFB) docuseries Seeking Shelter by Toronto filmmaker and media artist Nadine Valcin highlights individuals and organizations across Ontario building creative, inclusive responses to housing instability—showing what becomes possible when communities come together.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "fad1be6c2237d25ab031",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Over $600,000 in federal funding will support firehall expansion and upgrades in Belfast",
+      "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/12/over-600000-in-federal-funding-will-support-firehall-expansion-and-upgrades-in-belfast.html",
+      "published_at": "2026-12-16T14:25:22+00:00",
+      "summary": "Kent MacDonald, Member of Parliament for Cardigan, announced a federal investment of $634,003 for the Rural Municipality of Belfast.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "22c5fa04350edb2f41da",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada and Italy deepen cooperation in polar science and research",
+      "url": "https://www.canada.ca/en/polar-knowledge/news/2026/12/canada-and-italy-deepen-cooperation-in-polar-science-and-research.html",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "summary": "POLAR welcomed the signing of a Memorandum of Understanding (MoU) with CNR-DSSTTA, which aims to establish a framework for cooperation in polar science and technology research and logistical support.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1447fd91148efbc2b981",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Over $300,000 in federal funding will support community infrastructure upgrades in Rothesay",
+      "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/12/over-300000-in-federal-funding-will-support-community-infrastructure-upgrades-in-rothesay.html",
+      "published_at": "2026-12-16T12:35:30+00:00",
+      "summary": "The Build Communities Strong Fund supports communities across Atlantic Canada by building reliable infrastructure at a speed and scale not seen in generations",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "2bf18f69e647c526a293",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Jean-François Desmarais O’Bomsawin appointed NFB Director General, Indigenous Programming and Strategy",
+      "url": "https://www.canada.ca/en/national-film-board/news/2026/12/jean-francois-desmarais-obomsawin-appointed-nfb-director-general-indigenous-programming-and-strategy.html",
+      "published_at": "2026-12-15T21:44:47+00:00",
+      "summary": "Jean-François Desmarais O’Bomsawin has been appointed Director General, Indigenous Programming and Strategy, at the National Film Board of Canada (NFB). As a member of the Executive Committee reporting to the Chairperson and Government Film Commissioner, he will contribute to the overall management of the NFB, with particular responsibility for championing the NFB’s commitment to Indigenous narrative sovereignty and the right of First Nations, Inuit and Métis Peoples to shape, share and safeguard their own stories on their own terms.",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "4a6e43d701840f041cc5",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "The Government of Canada, Government of Quebec and the City of Québec celebrate the official opening of the Yahndawa’ community living environment",
+      "url": "https://www.canada.ca/en/indigenous-services-canada/news/2026/12/the-government-of-canada-government-of-quebec-and-the-city-of-quebec-celebrate-the-official-opening-of-the-yahndawa-community-living-environment.html",
+      "published_at": "2026-12-15T19:56:09+00:00",
+      "summary": "The Government of Canada, the Government of Quebec, the City of Québec and many partners celebrated today the official opening of the Yahndawa’ community living environment, a 94-unit social and affordable housing project for Indigenous students and their families. Born of an initiative spearheaded by the Société immobilière du Regroupement des centres d’amitié autochtones du Québec (SIRCAAQ) and managed by the same organization, Yahndawa’ offers numerous facilities and services to residents who come from Quebec’s various Indigenous communities.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "60a145f499780f213f02",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada to announce funding to support dental services in the Yukon",
+      "url": "https://www.canada.ca/en/health-canada/news/2026/12/government-of-canada-to-announce-funding-to-support-dental-services-in-the-yukon.html",
+      "published_at": "2026-12-15T19:35:00+00:00",
+      "summary": "Brendan Hanley, Member of Parliament for Yukon, on behalf of the Honourable Marjorie Michel, Minister of Health, joined by the Honorable Brad Cathers, Yukon's Minister of Health and Social Services, will make an important announcement about modernizing dental services for children in the Yukon.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "f1fd717893d2f526f4c8",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "The Honourable Jill McKnight to make shipbuilding announcement",
+      "url": "https://www.canada.ca/en/public-services-procurement/news/2026/12/the-honourable-jill-mcknight-to-make-shipbuilding-announcement.html",
+      "published_at": "2026-12-15T19:00:27+00:00",
+      "summary": "The Honourable Jill McKnight, Minister of Veterans Affairs and Associate Minister of National Defence, on behalf of the Honourable Joël Lightbound, Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant, will announce a contract award under the National Shipbuilding Strategy to support the Royal Canadian Navy.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "0b55f9273b45ea63fcd3",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada invests more than $913,000 in rural Nova Scotia infrastructure to build stronger communities",
+      "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/12/government-of-canada-invests-more-than-913000-in-rural-nova-scotia-infrastructure-to-build-stronger-communities0.html",
+      "published_at": "2026-12-15T18:35:03+00:00",
+      "summary": "The Build Communities Strong Fund supports communities across Atlantic Canada by building reliable infrastructure at a speed and scale not seen in generations",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "6a593a326621076f5e12",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Infrastructure Announcement in Trois-Rivières",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-trois-rivieres.html",
+      "published_at": "2026-12-15T18:30:18+00:00",
+      "summary": "Members of the media are invited to an infrastructure announcement with Caroline Desrochers, Parliamentary Secretary for the Minister of Housing and Infrastructure and Member of Parliament for Trois-Rivières, and Michelle Bélanger, Executive Director for Musée POP.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "0da0bcfcf5f2c1a9bade",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "His Majesty’s Canadian Ship Regina returns from Operations HORIZON and NEON",
+      "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/his-majestys-canadian-ship-regina-returns-from-operations-horizon-and-neon.html",
+      "published_at": "2026-12-15T17:59:20+00:00",
+      "summary": "Today, His Majesty’s Canadian Ship (HMCS) Regina returned to its home port of Esquimalt, British Columbia, following a six-month deployment to the Indo-Pacific region in support of Operations HORIZON and NEON.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "96ceeaa4e68e9e6d3b84",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Secretary of State Randeep Sarai to highlight support for Punjab Milk Foods Inc. and new funding opportunities",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/secretary-of-state-randeep-sarai-to-highlight-support-for-punjab-milk-foods-inc-and-new-funding-opportunities.html",
+      "published_at": "2026-12-15T17:38:53+00:00",
+      "summary": "Secretary of State Randeep Sarai will highlight an investment in Punjab Milk Foods Inc. and new funding opportunities and investments under the National Food Security Strategy",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "48e86cf66addfa0aaf72",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Alty to make housing announcement in Behchokǫ̀ (NWT)",
+      "url": "https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2026/12/minister-alty-to-make-housing-announcement-in-behchoko-nwt.html",
+      "published_at": "2026-12-15T17:29:17+00:00",
+      "summary": "Behchokǫ̀, Northwest Territories. — Please be advised that the Honourable Rebecca Alty, Minister of Crown-Indigenous Relations, will be making a housing announcement in Behchokǫ̀, Northwest Territories.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "a7bee4f3ce56500113bc",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada and Ontario investing $2.2 million to support Indigenous agri-food initiatives",
+      "url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/canada-and-ontario-investing-22-million-to-support-indigenous-agri-food-initiatives.html",
+      "published_at": "2026-12-15T17:21:57+00:00",
+      "summary": "As part of building a more sovereign, secure and self-reliant agri-food sector, the governments of Canada and Ontario are investing up to $2.2 million through the new Northern Indigenous Agri-food Project to support good-paying jobs, strengthen agri-food development and enhance food sovereignty in Northern Ontario.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "a6770530a6af7a71925c",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Build Canada Homes and Nesting Ground advance partnership to deliver more than 1,250 rental homes across Ontario",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/build-canada-homes-and-nesting-ground-advance-partnership-to-deliver-more-than-1250-rental-homes-across-ontario.html",
+      "published_at": "2026-12-15T17:03:45+00:00",
+      "summary": "Through Build Canada Homes, the Government of Canada is taking action to build more affordable and non-market housing in communities across the country. A priority of this work is to expand the supply of purpose-built rental homes and preserve affordability over the long term.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ce8ccdc593ad9c441a77",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Thompson announces rebuild of Bauline’s Small Craft Harbour to support harvesters and local jobs",
+      "url": "https://www.canada.ca/en/fisheries-oceans/news/2026/12/improvements-to-bauline-small-craft-harbour-support-fishing-activities-and-local-jobs.html",
+      "published_at": "2026-12-15T17:00:08+00:00",
+      "summary": "Today, the Honourable Joanne Thompson, Minister of Fisheries, announced infrastructure improvements at the Bauline Small Craft Harbour.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "5114d1f5ead9c0fb23cb",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Building Canada strong by investing in the Crystal Pool and Wellness Centre",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-crystal-pool-and-wellness-centre.html",
+      "published_at": "2026-12-15T16:45:00+00:00",
+      "summary": "Building a strong Canada starts with investing in the modern and reliable infrastructure that makes it possible to increase housing supply and create resilient communities.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "32fe43fd7aebd0f717ec",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Berens River Bridge Project Reaches Key Milestone",
+      "url": "https://www.canada.ca/en/indigenous-services-canada/news/2026/12/berens-river-bridge-project-reaches-key-milestone.html",
+      "published_at": "2026-12-15T16:36:46+00:00",
+      "summary": "Pikangikum First Nation, the Whitefeather Forest Community Resource Management Authority, the Government of Ontario and the Government of Canada are pleased to announce that construction of the temporary trestle bridge across the Berens River is now complete. This is an important step in the construction of the new Berens River Bridge, which will support forest management activities in the Whitefeather Forest, connect Pikangikum First Nation to the provincial highway network year-round and improve winter road use for six First Nation communities beyond the river. By connecting communities with new infrastructure, this project will support greater access to jobs, education and services for all communities across the region.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "8daae682ccdf626992d0",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada invests in building to net zero by 2050 by advancing clean fuels projects across Western Canada",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-building-to-net-zero-by-2050-by-advancing-clean-fuels-projects-across-western-canada.html",
+      "published_at": "2026-12-15T16:30:00+00:00",
+      "summary": "Today, the Honourable Corey Hogan, Parliamentary Secretary to the Minister of Energy and Natural Resources, announced an investment of more than $10 million for projects across British Columbia, Alberta, Saskatchewan and Manitoba that will advance the development and commercialization of low-carbon fuels. These investments will reduce emissions from heavy industry, transportation and other hard-to-abate sectors — supporting jobs while fighting climate change.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "31816c747a9ba7f09aff",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister McKnight to highlight support for Windset Farms and new funding opportunities",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-mcknight-to-highlight-support-for-windset-farms-and-new-funding-opportunities.html",
+      "published_at": "2026-12-15T15:55:19+00:00",
+      "summary": "The Honourable Jill McKnight, Minister of Veterans Affairs and Associate Minister of National Defence, will highlight an investment in Windset Farms and new funding opportunities and investments under the National Food Security Strategy to support innovation, food processing capacity and supply chain resilience across Canada.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "3db1705cd41a7414625e",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Building Canada strong by investing in water and wastewater infrastructure in Oro-Medonte",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-water-and-wastewater-infrastructure-in-oro-medonte.html",
+      "published_at": "2026-12-15T15:44:47+00:00",
+      "summary": "Jennifer McKelvie, Parliamentary Secretary to the Minister of Housing and Infrastructure, announced a federal investment of more than $30 million in water and wastewater infrastructure in the Township of Oro-Medonte through the Direct Delivery stream of the Build Communities Strong Fund.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "6e19476d523a77ee9369",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada to support Black entrepreneurship ecosystem across southern Ontario",
+      "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/government-of-canada-to-support-black-entrepreneurship-ecosystem-across-southern-ontario.html",
+      "published_at": "2026-12-15T15:31:28+00:00",
+      "summary": "Chi Nguyen, Member of Parliament for Spadina–Harbourfront, on behalf of the Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario (FedDev Ontario), will make an important announcement in support of Black entrepreneurs and business owners in the region.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "906ccf9be6d23e016598",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada invests in critical minerals recovery from historic mine sites in New Brunswick",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-critical-minerals-recovery-from-historic-mine-sites-in-new-brunswick.html",
+      "published_at": "2026-12-15T15:18:35+00:00",
+      "summary": "Today, the Government of Canada announced a total investment of up to $10.5 million from Natural Resources Canada and the Atlantic Canada Opportunities Agency in support of Regeneration Enterprises’ work to recover critical minerals from mining waste at the Nigadoo and Heath Steele legacy mine sites in New Brunswick’s historic Bathurst Mining Camp. By transforming waste from historic mine sites into a potential source of new strategic minerals, Canada can extract greater value from what we already have while advancing more sustainable approaches to resource development in the future.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ca7ab970eb0d33451d5c",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada and Prince Edward Island announce funding to address unsheltered homelessness and encampments",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-prince-edward-island-announce-funding-to-address-unsheltered-homelessness-and-encampments.html",
+      "published_at": "2026-12-15T15:15:18+00:00",
+      "summary": "Today, the Governments of Canada and Prince Edward Island announced that an agreement to support people experiencing unsheltered homelessness, including those living in encampments, has been signed through the Unsheltered Homelessness and Encampments Initiative (UHEI).",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "cc007fd08fd7382090c2",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "The Government of Canada announces an investment to expand the capacity of the Port of Québec through the Trade Diversification Corridors Fund",
+      "url": "https://www.canada.ca/en/transport-canada/news/2026/12/the-government-of-canada-announces-an-investment-to-expand-the-capacity-of-the-port-of-quebec-through-the-trade-diversification-corridors-fund.html",
+      "published_at": "2026-12-15T15:03:28+00:00",
+      "summary": "Today, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, joined by the Honorable Joël Lightbound, Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant, announced an investment of up to $299.6 million through the Trade Diversification Corridors Fund to support the modernization of the Port of Québec, in partnership with the Government of Québec, Parrish & Heimbecker, and QSL International Ltd. This investment will improve port infrastructure, support future trade growth and expand access to international markets.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "28aacf078bbb1d4f3b95",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Backgrounder: Canada invests in clean energy, innovation and Indigenous-led initiative in Newfoundland and Labrador",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-invests-in-clean-energy-innovation-and-indigenous-led-initiative-in-newfoundland-and-labrador.html",
+      "published_at": "2026-12-15T14:25:53+00:00",
+      "summary": "On December 15, 2026, the Honourable Joanne Thompson, Minister of Fisheries, announced nearly $14 million in federal funding for five projects across Newfoundland and Labrador.",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "abf79e5589209c442f80",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Miller to announce support for Canada’s history and heritage",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/minister-miller-to-announce-support-for-canadas-history-and-heritage.html",
+      "published_at": "2026-12-15T13:00:00+00:00",
+      "summary": "Government of Canada to announce investment that helps Canadians explore the stories that shape our country.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "6abf9321e4edc4ac3e25",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada to make energy announcement",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/government-of-canada-to-make-energy-announcement.html",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "summary": "The Honourable Greg Fergus, Member of Parliament for Hull—Aylmer, will make a funding announcement on behalf of the Minister of Energy and Natural Resources at the Energy Modelling Hub’s Annual Forum.",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "ab4b61dee27c84846ada",
       "country_code": "CA",
