@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-16T21:22:59.751817+00:00",
+  "generated_at": "2026-12-16T21:55:18.137605+00:00",
   "feeds_checked": 18,
-  "records_checked": 2184,
-  "expired_deadlines": 29,
+  "records_checked": 2175,
+  "expired_deadlines": 0,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1982,
+  "unverified_status": 1977,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 196,
-    "official_listing_candidate": 1901,
-    "unverified": 81,
-    "other": 6
+    "api_window_candidate": 195,
+    "official_listing_candidate": 1894,
+    "unverified": 83,
+    "other": 3
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 188,
-    "needs_verification": 1965,
-    "expired_or_closed": 31
+    "likely_available": 195,
+    "needs_verification": 1979,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 196,
+      "records": 195,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 196,
+      "api_window_candidates": 195,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 6,
+      "records": 3,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,47 +83,47 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 532,
+      "records": 531,
       "procurement_candidates": 0,
-      "unverified": 532,
+      "unverified": 531,
       "api_window_candidates": 0,
-      "official_listing_candidates": 532,
+      "official_listing_candidates": 531,
       "historical_archive_records": 0
     },
     {
       "file": "eu-cap-network-discovery.json",
-      "records": 3,
+      "records": 2,
       "procurement_candidates": 0,
-      "unverified": 3,
+      "unverified": 2,
       "api_window_candidates": 0,
-      "official_listing_candidates": 3,
+      "official_listing_candidates": 2,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 5,
+      "records": 6,
       "procurement_candidates": 0,
-      "unverified": 5,
+      "unverified": 6,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 58,
+      "records": 59,
       "procurement_candidates": 0,
-      "unverified": 58,
+      "unverified": 59,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1338,
+      "records": 1333,
       "procurement_candidates": 0,
-      "unverified": 1338,
+      "unverified": 1333,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1338,
+      "official_listing_candidates": 1333,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 196,
+      "records_count": 195,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 6,
+      "records_count": 3,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 532,
+      "records_count": 531,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -258,7 +258,7 @@
       "name": "EU — CAP Network",
       "file": "eu-cap-network-discovery.json",
       "status": "checked",
-      "records_count": 3,
+      "records_count": 2,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 5,
+      "records_count": 6,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 58,
+      "records_count": 59,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1338,
+      "records_count": 1333,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -363,27 +363,27 @@
     {
       "source_file": "eu-cap-network-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 2
+      "records": 1
     },
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 5
+      "records": 6
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 58
+      "records": 59
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 230
+      "records": 214
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 302
+      "records": 317
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -393,22 +393,22 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 196
+      "records": 195
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 6
+      "records": 3
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 545
+      "records": 544
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 793
+      "records": 789
     }
   ],
   "review_queue_count": 50,
@@ -954,6 +954,26 @@
       ]
     },
     {
+      "source_file": "spain-discovery.json",
+      "id": "949057",
+      "title": "CELEBRACIÓN DEL VII CONCURSO DE DECORACIÓN NAVIDEÑA DE BALCONES, VENTANAS Y FACHADAS DE VIVIENDAS PARTICULARES Y ESCAPARATES DE ESTABLECIMIENTOS.",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949057",
+      "deadline": "2026-12-23",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "16801COMPETITIVE_CALLen",
       "title": "Call for proposals for large grants No. 4/SPLOT/GD/2026",
@@ -1008,66 +1028,6 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "948383",
-      "title": "Acuerdo de Pleno nº 76/26 de 24 de abril por el que se aprueban la bases que han de regir la Convocatoria del Plan V, ejercicio 2026",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948383",
-      "deadline": "2026-12-30",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "948289",
-      "title": "Ajut extra obra Santa Maria d`Escales",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948289",
-      "deadline": "2026-12-31",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "948298",
-      "title": "Concesión de subvención nominativa a FUNDACIÓN ANTONIO MORENO de Alicante para el Programa ¿CASA DE ACOGIDA DE NIÑOS/AS SAHARAUIS ENFERMOS (Dar Al Karama-Casa de la Dignidad)¿",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948298",
-      "deadline": "2026-12-31",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1148,26 +1108,6 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "948311",
-      "title": "EXP 5004/2026 Subvencions per concurrència competitiva - Convocatòria Campanya Nadal 2026 `Comprar a Badia, té premi`",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948311",
-      "deadline": "2027-01-03",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1379,6 +1319,66 @@
       "title": "Innovation Validation Call 2027",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939726",
       "deadline": "2027-01-13T16:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16741COMPETITIVE_CALLen",
+      "title": "Call for Proposals 2026",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939733",
+      "deadline": "2027-01-13T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16841COMPETITIVE_CALLen",
+      "title": "GETS - Getting Everyone Together for Sustainable food systems: empowered consumers, innovative sustainable products and trusted value chains",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45652931",
+      "deadline": "2027-01-13T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17061COMPETITIVE_CALLen",
+      "title": "DIGISOC Scholarship Programme - Call for Application - Academic Year 2026/2027 - Issued by the Palacky University in Olomouc (UPOL)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064",
+      "deadline": "2027-01-13T23:59:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",

@@ -1,127 +1,3507 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T20:46:28+00:00",
-  "events_count": 11,
+  "generated_at": "2026-12-16T21:55:18+00:00",
+  "events_count": 500,
   "events": [
     {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:358940",
-      "title": "Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites  (U01 Clinical Trials Optional)",
-      "before": {
-        "status": "forecasted",
-        "title": "Forecast to Publish a Funding Opportunity Announcement for Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites (U01 Clinical Trials Optional)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-02-10",
-        "title": "Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites  (U01 Clinical Trials Optional)"
-      },
-      "detected_at": "2026-12-14T20:46:28+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100840",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
     },
     {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:361439",
-      "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
-      "before": {
-        "status": "forecasted",
-        "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2029-09-25",
-        "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)"
-      },
-      "detected_at": "2026-12-14T20:46:28+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101607",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
     },
     {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:358941",
-      "title": "Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional)",
-      "before": {
-        "status": "forecasted",
-        "title": "Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-02-10",
-        "title": "Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional)"
-      },
-      "detected_at": "2026-12-14T20:46:28+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103834",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
     },
     {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:358942",
-      "title": "Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA)  Data Analysis Resource (U24 Clinical Trials Optional)",
-      "before": {
-        "status": "forecasted",
-        "title": "Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Data Analysis Resource (U24 Clinical Trials Optional)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-02-10",
-        "title": "Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA)  Data Analysis Resource (U24 Clinical Trials Optional)"
-      },
-      "detected_at": "2026-12-14T20:46:28+00:00"
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103962",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364389",
-      "title": "Healthy Start Supplement: Maternal Hypertension Care Coordination Program",
-      "detected_at": "2026-12-14T20:46:28+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100403",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364390",
-      "title": "Pediatric Pulmonary Centers (PPC) Program",
-      "detected_at": "2026-12-14T20:46:28+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103487",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364387",
-      "title": "National Coordinating Center for Regional Excellence for Access to Comprehensive Care for Hemophilia (NCC REACH)",
-      "detected_at": "2026-12-14T20:46:28+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100828",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364388",
-      "title": "Supporting Healthy Start Performance Project: Tribal Technical Assistance Supplement",
-      "detected_at": "2026-12-14T20:46:28+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100134",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364391",
-      "title": "Autism Secondary Data Analysis Research (Autism SDAR)",
-      "detected_at": "2026-12-14T20:46:28+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100565",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364386",
-      "title": "Tribal Healthy Start Initiative",
-      "detected_at": "2026-12-14T20:46:28+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101670",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364385",
-      "title": "Autism CARES Act National Interdisciplinary Training Resource Center",
-      "detected_at": "2026-12-14T20:46:28+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104921",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103019",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102384",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101281",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104168",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104927",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101030",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100447",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101413",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100370",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100400",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103551",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104883",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102729",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101445",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101557",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105080",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102472",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100879",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103307",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101590",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100081",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101383",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102353",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101369",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102626",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101723",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103698",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103603",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101792",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103319",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102648",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104655",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101969",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101814",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101257",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100796",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103432",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103518",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100077",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104427",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100108",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104105",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101265",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103801",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102546",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104176",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101963",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100810",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100967",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103156",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101980",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102281",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100418",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100851",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103545",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102739",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100185",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102154",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101387",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103328",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102631",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102840",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102038",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101796",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101246",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102553",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101083",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105414",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100458",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101811",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104170",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104745",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101504",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102929",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103474",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101333",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101340",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103884",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100348",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100399",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100510",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100780",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100681",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101611",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104099",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100740",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103699",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100750",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100614",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101314",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101443",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100625",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101890",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102715",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100660",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100540",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100364",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100337",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101346",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104516",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103890",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101267",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101536",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104280",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100654",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104014",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101793",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101169",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101263",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100012",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100895",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103870",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100922",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105498",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102617",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100513",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101867",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101051",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100875",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104112",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100641",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102333",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102102",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101556",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102266",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105476",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104363",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102422",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101252",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102608",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103718",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101968",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104136",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103852",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103981",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100179",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103445",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101911",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101829",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100255",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102348",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102623",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102463",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100659",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101949",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104527",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104416",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101856",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104293",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100738",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103907",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103630",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101617",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100351",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103157",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102706",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104357",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103501",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102207",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103103",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100462",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103916",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101342",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102033",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105320",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104452",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100999",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103354",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100344",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101302",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100305",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100392",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102678",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101001",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103754",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103879",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104391",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105362",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101609",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101612",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102185",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100930",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101268",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101151",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102969",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101115",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104430",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101896",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100247",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100288",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102208",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100405",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103836",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100955",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100815",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101039",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102743",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102087",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101203",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101474",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100649",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104684",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103866",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103176",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102460",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100795",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104827",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105469",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100367",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104555",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105531",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103250",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104243",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104306",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104400",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100560",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103539",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103928",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101438",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101119",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101134",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103507",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101026",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102001",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103547",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101334",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102827",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100723",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102186",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104017",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100958",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103341",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101230",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100502",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101910",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103900",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102358",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103666",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102350",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101634",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101069",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101176",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104753",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101155",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101534",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103865",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103737",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100732",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103266",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101072",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103386",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100384",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101653",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103371",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104169",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102063",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103926",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100178",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100892",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103527",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103848",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103930",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105030",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102341",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103073",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101012",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103772",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103275",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101971",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103975",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103099",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102082",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102130",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102424",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101278",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102687",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101564",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103978",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104038",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100195",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101498",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101982",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101422",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100152",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102201",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104239",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104602",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105090",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102078",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101872",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103880",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104481",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102379",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102691",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102736",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102803",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101711",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103418",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105552",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103216",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103302",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101160",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103534",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103090",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101592",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100500",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100440",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105300",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101079",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103639",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100411",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103473",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100675",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103593",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102805",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103863",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105524",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104698",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103344",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104408",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103108",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103109",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104102",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103911",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103324",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100531",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103578",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105200",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102701",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103016",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103878",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104893",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102615",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101132",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101719",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102012",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102180",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101019",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104789",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100189",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102044",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104330",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104001",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104671",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102400",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101789",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101845",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101339",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103696",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102820",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105507",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102810",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104383",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100279",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104623",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102852",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105212",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101938",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100709",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105221",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101599",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102105",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104019",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105207",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104395",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100012",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100015",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100021",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100029",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100034",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100648",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101468",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100049",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100059",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100076",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100079",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100082",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103561",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101841",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100094",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104616",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104187",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104983",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103891",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105523",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100125",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100556",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100131",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102429",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100152",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105274",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102760",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100948",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100342",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100163",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104653",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104719",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104468",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103679",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100173",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104968",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100194",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100023",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100205",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103118",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103034",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100207",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100215",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100216",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102684",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105050",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105099",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101897",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101619",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100986",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103889",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104546",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103305",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100251",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100255",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102346",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103750",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102887",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100830",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100805",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100274",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100279",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101729",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103000",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101335",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102539",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104839",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104122",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101957",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102457",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105011",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104802",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104473",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102953",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100305",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104257",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102336",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101414",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103923",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104367",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102032",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105131",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103582",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100320",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103669",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270100379",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105383",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102920",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100339",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103038",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104500",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104663",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104812",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104855",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102529",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104852",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105100",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270101272",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100375",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105026",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105460",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103782",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100385",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100386",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103552",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104585",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104813",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100409",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104551",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104972",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100421",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100426",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100427",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270103642",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102960",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104755",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270105098",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102234",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102996",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100474",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270102039",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104960",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:dp270104412",
+      "title": "Discovery Projects",
+      "detected_at": "2026-12-16T21:55:18+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:fl270100494",
+      "title": "Australian Laureate Fellowships",
+      "detected_at": "2026-12-16T21:55:18+00:00"
     }
   ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."

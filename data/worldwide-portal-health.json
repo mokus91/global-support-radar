@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-14T20:42:42+00:00",
+  "checked_at": "2026-12-16T21:50:40+00:00",
   "records_count": 313,
   "summary": {
     "connection_error": 33,
@@ -42,8 +42,9 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.moet.gov.ae/en/national-programme"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -282,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=bf533b5d-6566-4408-b5b8-40791b51dd8f&ssb=96266249096&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=f96c562d-dxzy-4d19-8e08-306cc2d7cec7&ssk=botmanager_support@radware.com&ssm=65045366260774504102589406360142&ssn=b63da7050f6b24f3fddc6d23d60182b0e8b8d94a2ab6-38f8-4809-926bb9&sso=eb4e3739-c5954674c5a7a02ebbca663a6523f1764b249a29528c7f51&ssp=62187842771797260975179729315164913&ssq=94783418086764930655980867938069967377702&ssr=MTcyLjE3NC4xNTAuODE=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBkOTRhMmFiNi0zOGY4LTQ4MDktOTczOS1jNTk1NDY3NGM1YTcxLTE3OTcyODA4Njc5MjYwLTAwMjIzYWU4ODdmOGNlOTczODgxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUiLCJ1em14IjoiN2ZjMDAwZDA4NTExMTUtOGZkNS00MThhLWIxZTAtMDlhZmE4ZjI5OTIzMS0xNzk3MjgwODY3OTI2MC0wMTI1NDlhNTg2ZDRhMzMxOTg2MTAifQ=="
+      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -356,8 +357,9 @@
     },
     {
       "id": "eu-access-finance",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "http_error",
+      "http_status": 500,
+      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
     },
     {
       "id": "eu-funding-guide",
@@ -373,8 +375,8 @@
     },
     {
       "id": "eu-national-single-portals",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "restricted",
+      "http_status": 429,
       "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
@@ -515,14 +517,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr/"
     },
     {
       "id": "hk-bud-fund",
@@ -891,7 +893,7 @@
     {
       "id": "ng-smedan-awake-women-agriculture",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://smedan.gov.ng/our-programs/advancement-for-women-in-agriculture-agro-allied-and-cottage-enterprises-program/"
     },
     {
@@ -990,9 +992,8 @@
     },
     {
       "id": "national-ph-agriculture-2",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.da.gov.ph/services/agricultural-credit-and-financing-programs/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "national-ph-business-3",
@@ -1264,14 +1265,13 @@
     },
     {
       "id": "to-trade-facilitation-project-implementation-grant",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.mted.gov.to/tnp/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "to-tupulaki-community-grants",
-      "status": "http_error",
-      "http_status": 520,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://tonga.highcommission.gov.au/nkfa/DirectAidProgram.html"
     },
     {
@@ -1559,7 +1559,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1613,13 +1613,13 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
       "id": "pl-social-assistance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/gov/skorzystaj-z-pomocy-spolecznej"
     },
     {
