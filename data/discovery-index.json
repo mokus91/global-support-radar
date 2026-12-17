@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T21:50:51.121267+00:00",
+  "generated_at": "2026-12-17T07:24:10.997423+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 187,
+  "discovered_datasets_count": 186,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -117,7 +117,15 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Advertising medium line Vienna",
+      "title": "A MEZŐGAZDASÁGI GYÓGYSZERÉSZETI ÁRUOSZTÁLYOK NYILVÁNTARTÁSBA VÉTELE FTIÓTIÁBAN",
+      "url": "https://data.gov.gr/dataset/eggrafh-sto-mhtrwo-katasthmatwn-gewrgikwn-farmakwn-pe-f8iwtidas",
+      "query": "agricultural funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Advertising medium Punkt Wien",
       "url": "https://www.data.gv.at/infos/geowebservices-potenzial-besser-nutzen/",
       "query": "public support programmes",
       "source_id": "eu-data",
@@ -215,7 +223,7 @@
     {
       "title": "BPI ALAPÍTÓ JOG - ORGANOGRAM - MÓDOSÍTÁSOK - FELELŐSSÉG",
       "url": "https://data.gov.gr/dataset/idrytikos-nomos-mfi-organogramma-tropopoihseis-armodiothtesn",
-      "query": "business funding",
+      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -309,6 +317,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Comparison of cities - Business 2022",
+      "url": "https://open-data.dortmund.de/explore/dataset/stadtevergleich-gewerbe-2022/",
+      "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Conservatories – CD92 Grants",
       "url": "https://data.seineouest.fr/explore/dataset/conservatoires-subventions-du-conseil-departemental-des-hauts-de-seine/",
       "query": "government grants",
@@ -333,25 +349,9 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Cost of advertising media (€) of companies",
-      "url": "https://www.ine.pt/xurl/indx/0006846",
-      "query": "public support programmes",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Curriculum Swimming Support Programme",
       "url": "http://www.cm-lisboa.pt/viver/educacao/dentro-da-escola/projetos-promovidos-pelo-municipio",
       "query": "public support programmes",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Data from European-funded projects retrieved from Funding and Tenders",
-      "url": "https://www.data.gouv.fr/datasets/donnees-des-projets-finances-par-leurope-recuperees-du-site-funding-and-tenders",
-      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -847,14 +847,6 @@
     {
       "title": "Inventories of subsidies - Jette",
       "url": "https://datastore.brussels/web/data/dataset/fc8249ba-fb94-49d3-bf63-3303185cef27",
-      "query": "subsidies",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Inventories of subsidies - Molenbeek-Saint-Jean",
-      "url": "https://datastore.brussels/web/data/dataset/d7af67fc-6631-4a1b-b5d2-486de24d65e5",
       "query": "subsidies",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",

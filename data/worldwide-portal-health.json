@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-16T21:50:40+00:00",
+  "checked_at": "2026-12-17T07:24:02+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 33,
+    "connection_error": 32,
     "http_error": 8,
     "not_found": 4,
-    "reachable": 240,
+    "reachable": 241,
     "restricted": 28
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -283,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
+      "final_url": "https://validate.perfdrive.com/?ssa=133e1946-cd23-4d77-abe4-7ac5ea3a3411&ssb=24486205490&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=416fa21e-dxzy-491b-8711-f597244db9b6&ssk=botmanager_support@radware.com&ssm=06286080046348811101310256468355&ssn=ff34e5ca0fc2d5f12e2739e5918b2ad79f4cf3b1e33e-546f-4dc9-aff9af&sso=a298742a-0a214f5060530692019b9650ee1a0816b4490599bec1639c&ssp=60139286101797458334179749706193095&ssq=14178289214249968739292142629652000591263&ssr=NDguMjE3Ljc2LjE2Mg==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmM2IxZTMzZS01NDZmLTRkYzktYTQyYS0wYTIxNGY1MDYwNTMxLTE3OTc0OTIxNDIwNTYwLTAwMjJkYmE1MzAxNDMxYzUyZjAxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUiLCJ1em14IjoiN2ZjMDAwNzBkZDlmNmYtYjFmYi00MGI0LTgwY2YtMGU4MGVlMTg0YTA2MS0xNzk3NDkyMTQyMDU2MC0wMTIyNjg1MzEwNjIzMWZkNjkwMTAifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -375,8 +375,8 @@
     },
     {
       "id": "eu-national-single-portals",
-      "status": "restricted",
-      "http_status": 429,
+      "status": "reachable",
+      "http_status": 206,
       "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
@@ -517,14 +517,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr/"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "hk-bud-fund",
@@ -763,13 +763,13 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -893,7 +893,7 @@
     {
       "id": "ng-smedan-awake-women-agriculture",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://smedan.gov.ng/our-programs/advancement-for-women-in-agriculture-agro-allied-and-cottage-enterprises-program/"
     },
     {
@@ -992,8 +992,9 @@
     },
     {
       "id": "national-ph-agriculture-2",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.da.gov.ph/services/agricultural-credit-and-financing-programs/"
     },
     {
       "id": "national-ph-business-3",
@@ -1009,9 +1010,8 @@
     },
     {
       "id": "ph-4ps-pantawid",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://pantawid.dswd.gov.ph/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "ph-dost-cradle-rd-commercialization-grant",
@@ -1265,8 +1265,9 @@
     },
     {
       "id": "to-trade-facilitation-project-implementation-grant",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.mted.gov.to/tnp/"
     },
     {
       "id": "to-tupulaki-community-grants",
@@ -1613,7 +1614,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {

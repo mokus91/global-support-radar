@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-17T06:35:12.423716+00:00",
+  "generated_at": "2026-12-17T07:27:40.185870+00:00",
   "feeds_checked": 18,
-  "records_checked": 2175,
-  "expired_deadlines": 5,
+  "records_checked": 2179,
+  "expired_deadlines": 0,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1977,
+  "unverified_status": 1981,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 195,
-    "official_listing_candidate": 1894,
-    "unverified": 83,
-    "other": 3
+    "api_window_candidate": 196,
+    "official_listing_candidate": 1895,
+    "unverified": 86,
+    "other": 2
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 195,
-    "needs_verification": 1975,
-    "expired_or_closed": 5
+    "likely_available": 196,
+    "needs_verification": 1983,
+    "expired_or_closed": 0
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 195,
+      "records": 196,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 195,
+      "api_window_candidates": 196,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 3,
+      "records": 2,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 531,
+      "records": 536,
       "procurement_candidates": 0,
-      "unverified": 531,
+      "unverified": 536,
       "api_window_candidates": 0,
-      "official_listing_candidates": 531,
+      "official_listing_candidates": 536,
       "historical_archive_records": 0
     },
     {
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 6,
+      "records": 8,
       "procurement_candidates": 0,
-      "unverified": 6,
+      "unverified": 8,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 59,
+      "records": 60,
       "procurement_candidates": 0,
-      "unverified": 59,
+      "unverified": 60,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1333,
+      "records": 1329,
       "procurement_candidates": 0,
-      "unverified": 1333,
+      "unverified": 1329,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1333,
+      "official_listing_candidates": 1329,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 195,
+      "records_count": 196,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 3,
+      "records_count": 2,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 531,
+      "records_count": 536,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 6,
+      "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 59,
+      "records_count": 60,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1333,
+      "records_count": 1329,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -368,22 +368,22 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 6
+      "records": 8
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 59
+      "records": 60
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 214
+      "records": 215
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 317
+      "records": 321
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -393,12 +393,12 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 195
+      "records": 196
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 3
+      "records": 2
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -408,7 +408,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 789
+      "records": 785
     }
   ],
   "review_queue_count": 50,
@@ -914,6 +914,26 @@
       ]
     },
     {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDK7NMAX",
+      "title": "中小企業の外国人従業員に対する研修等支援助成金（一般コース）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDK7NMAX",
+      "deadline": "2027-01-14T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "187897PROSPECTSEN",
       "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
@@ -948,26 +968,6 @@
         "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "949057",
-      "title": "CELEBRACIÓN DEL VII CONCURSO DE DECORACIÓN NAVIDEÑA DE BALCONES, VENTANAS Y FACHADAS DE VIVIENDAS PARTICULARES Y ESCAPARATES DE ESTABLECIMIENTOS.",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949057",
-      "deadline": "2026-12-23",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 33,
+  "diagnostic_missing_urls": 32,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T21:51:31.584474+00:00",
+  "generated_at": "2026-12-17T07:24:44.180774+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 3,
+  "records_count": 2,
   "query_errors": [],
   "records": [
     {
@@ -73,43 +73,6 @@
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949114",
       "application_url": null,
       "legal_bases_url": "https://bop.diba.cat/anunci/3159658/aprovacio-inicial-de-l-ordenanca-general-de-subvencions-i-les-bases-reguladores-de-les-subvencions-a-entitats-sense-afany-de-lucre-ajuntament-de-palau-solita-i-plegamans",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "949057",
-      "country_code": "ES",
-      "title_original": "CELEBRACIÓN DEL VII CONCURSO DE DECORACIÓN NAVIDEÑA DE BALCONES, VENTANAS Y FACHADAS DE VIVIENDAS PARTICULARES Y ESCAPARATES DE ESTABLECIMIENTOS.",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · CERVERA DE PISUERGA · AYUNTAMIENTO DE CERVERA DE PISUERGA",
-      "regions": [
-        "ES414 - Palencia"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Cultura",
-      "start_date": "2026-12-16",
-      "deadline": "2026-12-23",
-      "indefinite_open": false,
-      "total_call_budget": 600,
-      "total_call_budget_original": 600,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "housing"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949057",
-      "application_url": null,
-      "legal_bases_url": "https://cerveradepisuerga.sedelectronica.es/preview-document/45f38d5d-2917-4f5e-9102-1cb7f7344f28/",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
