@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T21:55:18.137605+00:00",
+  "generated_at": "2026-12-17T06:35:12.423716+00:00",
   "feeds_checked": 18,
   "records_checked": 2175,
-  "expired_deadlines": 0,
+  "expired_deadlines": 5,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 195,
-    "needs_verification": 1979,
-    "expired_or_closed": 1
+    "needs_verification": 1975,
+    "expired_or_closed": 5
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -502,10 +502,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -1395,16 +1395,17 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "17239COMPETITIVE_CALLen",
-      "title": "Seedbed Venture Catalyst Call for Startups",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719",
-      "deadline": "2026-12-16T12:00:00.000+0000",
+      "id": "16261COMPETITIVE_CALLen",
+      "title": "Multi-national Investigator-Initiated Clinical Studies in Cardiovascular, Autoimmune, Metabolic, and Non-Communicable Respiratory Diseases, including Underrepresented Populations (IICS4all 2027)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43971674",
+      "deadline": "2027-01-14T12:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
