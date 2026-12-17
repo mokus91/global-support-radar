@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-17T22:28:05.011326+00:00",
+  "generated_at": "2026-12-17T22:59:56.114250+00:00",
   "feeds_checked": 18,
-  "records_checked": 2147,
+  "records_checked": 2188,
   "expired_deadlines": 0,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1949,
+  "unverified_status": 1991,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 196,
-    "official_listing_candidate": 1894,
-    "unverified": 55,
+    "api_window_candidate": 195,
+    "official_listing_candidate": 1919,
+    "unverified": 72,
     "other": 2
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 195,
-    "needs_verification": 1951,
-    "expired_or_closed": 1
+    "needs_verification": 1993,
+    "expired_or_closed": 0
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 196,
+      "records": 195,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 196,
+      "api_window_candidates": 195,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 535,
+      "records": 556,
       "procurement_candidates": 0,
-      "unverified": 535,
+      "unverified": 556,
       "api_window_candidates": 0,
-      "official_listing_candidates": 535,
+      "official_listing_candidates": 556,
       "historical_archive_records": 0
     },
     {
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 5,
+      "records": 6,
       "procurement_candidates": 0,
-      "unverified": 5,
+      "unverified": 6,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 32,
+      "records": 48,
       "procurement_candidates": 0,
-      "unverified": 32,
+      "unverified": 48,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1329,
+      "records": 1333,
       "procurement_candidates": 0,
-      "unverified": 1329,
+      "unverified": 1333,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1329,
+      "official_listing_candidates": 1333,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 196,
+      "records_count": 195,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 535,
+      "records_count": 556,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 5,
+      "records_count": 6,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 32,
+      "records_count": 48,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1329,
+      "records_count": 1333,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -368,22 +368,22 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 5
+      "records": 6
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 32
+      "records": 48
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 215
+      "records": 234
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 320
+      "records": 322
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -393,7 +393,7 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 196
+      "records": 195
     },
     {
       "source_file": "spain-discovery.json",
@@ -403,12 +403,12 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 544
+      "records": 541
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 785
+      "records": 792
     }
   ],
   "review_queue_count": 50,
@@ -914,26 +914,6 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDK7NMAX",
-      "title": "中小企業の外国人従業員に対する研修等支援助成金（一般コース）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDK7NMAX",
-      "deadline": "2027-01-14T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "187897PROSPECTSEN",
       "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
@@ -1174,6 +1154,26 @@
       ]
     },
     {
+      "source_file": "spain-discovery.json",
+      "id": "949499",
+      "title": "BASES ESPECÍFICAS Y CONVOCATORIA PARA LA CAMPAÑA DE DINAMIZACIÓN DEL COMERCIO LOCAL NAVIDAD 2026/2027",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949499",
+      "deadline": "2027-01-06",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "16761COMPETITIVE_CALLen",
       "title": "CIPHER Open Call 1",
@@ -1228,6 +1228,26 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "949613",
+      "title": "Convocatoria de una beca de colaboración en el área de Derecho Constitucional. Facultad de Derecho de la Universidad de Castilla la Mancha. Año 2027",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949613",
+      "deadline": "2027-01-11",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1392,26 +1412,6 @@
       "missing_details": [
         "eligibility"
       ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16261COMPETITIVE_CALLen",
-      "title": "Multi-national Investigator-Initiated Clinical Studies in Cardiovascular, Autoimmune, Metabolic, and Non-Communicable Respiratory Diseases, including Underrepresented Populations (IICS4all 2027)",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43971674",
-      "deadline": "2027-01-14T12:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
     }
   ],
   "non_opportunity_records": 5,
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 49,
+  "diagnostic_missing_urls": 47,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

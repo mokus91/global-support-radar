@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:33:02.665529+00:00",
+  "generated_at": "2026-12-17T22:55:52.131129+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
@@ -7,35 +7,34 @@
   "query_errors": [],
   "records": [
     {
-      "id": "949244",
+      "id": "949613",
       "country_code": "ES",
-      "title_original": "Convocatoria anticipada con cuantía adicional de PEIS 2027",
+      "title_original": "Convocatoria de una beca de colaboración en el área de Derecho Constitucional. Facultad de Derecho de la Universidad de Castilla la Mancha. Año 2027",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · SAGUNTO/SAGUNT · AYUNTAMIENTO DE SAGUNTO/SAGUNT",
+      "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
       "regions": [
-        "ES523 - Valencia / València"
+        "ES42 - CASTILLA LA MANCHA"
       ],
       "eligible_beneficiaries_original": [
         "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Servicios Sociales y Promoción Social",
-      "start_date": "2026-12-01",
-      "deadline": "2027-12-14",
+      "purpose_original": "Educación",
+      "start_date": "2026-12-17",
+      "deadline": "2027-01-11",
       "indefinite_open": false,
-      "total_call_budget": 700000,
-      "total_call_budget_original": 700000,
+      "total_call_budget": 1345.02,
+      "total_call_budget_original": 1345.02,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
-        "healthcare",
-        "social_support"
+        "education"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949244",
-      "application_url": "https://aytosagunto.es/sede/es/",
-      "legal_bases_url": "https://aytosagunto.es/sede/es/subvenciones-becas-y-premios/",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949613",
+      "application_url": null,
+      "legal_bases_url": "https://abderecho.uclm.es/",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
@@ -44,35 +43,34 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
-      "id": "949114",
+      "id": "949499",
       "country_code": "ES",
-      "title_original": "Convenio Haribala 2026",
+      "title_original": "BASES ESPECÍFICAS Y CONVOCATORIA PARA LA CAMPAÑA DE DINAMIZACIÓN DEL COMERCIO LOCAL NAVIDAD 2026/2027",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · PALAU-SOLITÀ I PLEGAMANS · AYUNTAMIENTO DE PALAU-SOLITÀ I PLEGAMANS",
+      "granting_authority": "LOCAL · MEDINA DEL CAMPO · AYUNTAMIENTO DE MEDINA DEL CAMPO",
       "regions": [
-        "ES511 - Barcelona"
+        "ES41 - CASTILLA Y LEON"
       ],
       "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Cooperación internacional para el desarrollo y cultural",
-      "start_date": "2026-01-01",
-      "deadline": "2027-03-31",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-12-16",
+      "deadline": "2027-01-06",
       "indefinite_open": false,
-      "total_call_budget": 5000,
-      "total_call_budget_original": 5000,
+      "total_call_budget": 12003.71,
+      "total_call_budget_original": 12003.71,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
-        "healthcare",
-        "social_support"
+        "business"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949114",
-      "application_url": null,
-      "legal_bases_url": "https://bop.diba.cat/anunci/3159658/aprovacio-inicial-de-l-ordenanca-general-de-subvencions-i-les-bases-reguladores-de-les-subvencions-a-entitats-sense-afany-de-lucre-ajuntament-de-palau-solita-i-plegamans",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949499",
+      "application_url": "https://sede.medinadelcampo.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_HOME",
+      "legal_bases_url": "https://www.ayto-medinadelcampo.es/",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

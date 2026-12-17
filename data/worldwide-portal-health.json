@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-17T14:32:04+00:00",
+  "checked_at": "2026-12-17T22:54:53+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 49,
-    "http_error": 8,
+    "connection_error": 47,
+    "http_error": 7,
     "not_found": 4,
-    "reachable": 224,
-    "restricted": 28
+    "reachable": 226,
+    "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -42,9 +42,8 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.moet.gov.ae/en/national-programme"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -60,8 +59,9 @@
     },
     {
       "id": "au-benefits",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.servicesaustralia.gov.au/paymentfinder"
     },
     {
       "id": "au-business",
@@ -133,23 +133,27 @@
     },
     {
       "id": "br-bolsa-familia-2026",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/pt-br/servicos/receber-o-bolsa-familia"
     },
     {
       "id": "br-cadastro-unico-programmes",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/cadastro-unico"
     },
     {
       "id": "br-fomento-rural",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/acesso-a-alimentos-e-a-agua/programa-fomento-rural"
     },
     {
       "id": "br-social-programmes",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas"
     },
     {
       "id": "bw-poverty-eradication-enterprise-support",
@@ -164,9 +168,8 @@
     },
     {
       "id": "ca-business-support",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://ised-isde.canada.ca/site/ised/en/supports-for-business"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "ca-grants",
@@ -279,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
+      "final_url": "https://validate.perfdrive.com/?ssa=6f47cfd9-b903-4276-9938-a211c7ec19b2&ssb=57297282014&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=18cb1ce2-dxzy-4f37-b84a-f0211665e44e&ssk=botmanager_support@radware.com&ssm=27737499467734884101678086633548&ssn=acc8af780d6c61b8c65a721cd2aced417308079213a2-0a3d-4aae-9d3d54&sso=103bfa75-3297c15791b1ab899790d797151602821ce48a93129cfb25&ssp=69988343851797500541179751312013287&ssq=66675864794659421779047946726385768631679&ssr=My40Mi4xNTcuMTE4&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNjYzZmRiYzktYTNiMS00N2RlLWJhZDgtZmRiNWZiMWEyNWFhMS0xNzk3NTQ3OTQ2NTkyMC0wMTI3ZTBmNjc4ZmYyYmZmMTljMTAiLCJfX3V6bWYiOiI3ZjkwMDAwNzkyMTNhMi0wYTNkLTRhYWUtOWE3NS0zMjk3YzE1NzkxYjExLTE3OTc1NDc5NDY1OTIwLTAwMjZmMTMyNTdiODUxMTEwMTcxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -353,9 +356,8 @@
     },
     {
       "id": "eu-access-finance",
-      "status": "http_error",
-      "http_status": 500,
-      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "eu-funding-guide",
@@ -373,7 +375,7 @@
       "id": "eu-national-single-portals",
       "status": "restricted",
       "http_status": 429,
-      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
+      "final_url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
       "id": "eu-step-funding",
@@ -879,7 +881,7 @@
     {
       "id": "ng-smedan-adep-agribusiness-support",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://smedan.gov.ng/our-programs/adep/"
     },
     {
@@ -926,7 +928,7 @@
     {
       "id": "np-social-security-allowance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
     },
     {
@@ -1037,13 +1039,15 @@
     },
     {
       "id": "eu-national-funds-pl",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://funduszeeuropejskie.gov.pl/"
     },
     {
       "id": "pl-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://funduszeeuropejskie.gov.pl/"
     },
     {
       "id": "eu-national-funds-pt",
@@ -1212,13 +1216,15 @@
     },
     {
       "id": "eu-national-funds-sk",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.eurofondy.gov.sk/"
     },
     {
       "id": "sk-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.eurofondy.gov.sk/"
     },
     {
       "id": "sn-fadsr-rural-sector-financing",
@@ -1263,15 +1269,13 @@
     },
     {
       "id": "national-tr-all-2",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://yatirimadestek.gov.tr/searchsupport"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "national-tr-business-1",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.kosgeb.gov.tr/site/tr/ulusaldestekler/destekkategorileri"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "tw-siir-grant",
@@ -1387,15 +1391,13 @@
     },
     {
       "id": "za-sassa",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://services.sassa.gov.za/portal/r/sassa/sassa/home"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "za-sassa-services",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://services.sassa.gov.za/portal/r/sassa/sassa/home"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "za-sedfa",
@@ -1533,9 +1535,8 @@
     },
     {
       "id": "it-family-department",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://famiglia.governo.it/it/politiche-e-attivita/finanziamenti-avvisi-e-bandi/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "it-cliclavoro",
@@ -1546,7 +1547,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1606,7 +1607,7 @@
     {
       "id": "pl-social-assistance",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/gov/skorzystaj-z-pomocy-spolecznej"
     },
     {
@@ -1765,8 +1766,9 @@
     },
     {
       "id": "dk-energy",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://ens.dk/en"
     },
     {
       "id": "no-nav-benefits",

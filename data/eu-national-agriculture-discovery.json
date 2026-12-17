@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T14:34:42Z",
+  "generated_at": "2026-12-17T22:57:04Z",
   "source_id": "eu-national-funding-portals",
   "source_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en",
   "scope": "Agriculture-related links discovered on the 27 official EU national shared-management funding portals. Results are unverified leads, not confirmed open calls.",
   "portals_total": 27,
-  "portals_checked": 16,
-  "records_count": 5,
+  "portals_checked": 18,
+  "records_count": 6,
   "records": [
     {
       "id": "national-agri-cz-1",
@@ -81,6 +81,21 @@
       "verification_status": "unverified",
       "status": "unverified-directory-lead",
       "description": "Agriculture-related link discovered on the country official EU funding portal. Confirm the current call, eligibility and deadline on the linked page."
+    },
+    {
+      "id": "national-agri-sk-1",
+      "country_code": "SK",
+      "country_en": "Slovakia",
+      "country_hu": "Szlovákia",
+      "title": "Integrovaný územný rozvoj",
+      "official_url": "https://eurofondy.gov.sk/program-slovensko/integrovany-uzemny-rozvoj/",
+      "portal_url": "https://www.eurofondy.gov.sk/",
+      "publisher": "Official national EU funding portal",
+      "category": "agriculture",
+      "record_type": "national-agriculture-link-discovery",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Agriculture-related link discovered on the country official EU funding portal. Confirm the current call, eligibility and deadline on the linked page."
     }
   ],
   "fetch_failures": [
@@ -113,20 +128,12 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "country_code": "PL",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "country_code": "RO",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "country_code": "SE",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "country_code": "SK",
-      "error": "<urlopen error timed out>"
     }
   ]
 }
