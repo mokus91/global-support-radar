@@ -1,171 +1,31 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T07:27:40+00:00",
-  "events_count": 17,
+  "generated_at": "2026-12-17T14:38:02+00:00",
+  "events_count": 2,
   "events": [
     {
-      "type": "new",
+      "type": "changed",
       "feed": "jgrants-discovery.json",
-      "key": "id:a0wfq000004snklua4",
-      "title": "令和８年度医療機関診療情報サイバーセキュリティ対策支援事業（事業拡充用）",
-      "detected_at": "2026-12-17T07:27:40+00:00"
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:949057",
-      "title": "CELEBRACIÓN DEL VII CONCURSO DE DECORACIÓN NAVIDEÑA DE BALCONES, VENTANAS Y FACHADAS DE VIVIENDAS PARTICULARES Y ESCAPARATES DE ESTABLECIMIENTOS.",
-      "detected_at": "2026-12-17T07:27:40+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "changed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:15342competitive_callen",
-      "title": "European Partnership on Innovative SMEs/Eurostars: joint transnational call for proposals (CALL 12 of Eurostars-3)",
+      "key": "id:a0wj200000cdx1kmax",
+      "title": "中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】",
       "before": {
-        "status": "31094501",
-        "deadline": "2027-03-04T14:00:00.000+0000",
-        "title": "European Partnership on Innovative SMEs/Eurostars: joint transnational call for proposals (CALL 12 of Eurostars-3)"
+        "status": "acceptance-open-api-filtered",
+        "acceptance_end": "2026-12-17T08:00:00.000Z",
+        "title_original": "中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】"
       },
       "after": {
-        "status": "31094502",
-        "deadline": "2027-03-04T14:00:00.000+0000",
-        "title": "European Partnership on Innovative SMEs/Eurostars: joint transnational call for proposals (CALL 12 of Eurostars-3)"
+        "status": "acceptance-open-api-filtered",
+        "acceptance_end": "2026-12-17T15:00:00.000Z",
+        "title_original": "中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】"
       },
-      "detected_at": "2026-12-17T07:27:40+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53294913topicsen",
-      "title": "Capacity Building in the Field of Sport",
-      "before": {
-        "status": "31094501",
-        "deadline": "2027-03-09T00:00:00.000+0000",
-        "title": "Capacity Building in the Field of Sport"
-      },
-      "after": {
-        "status": "31094502",
-        "deadline": "2027-03-09T00:00:00.000+0000",
-        "title": "Capacity Building in the Field of Sport"
-      },
-      "detected_at": "2026-12-17T07:27:40+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53346112topicsen",
-      "title": "SPORT 2027",
-      "before": {
-        "status": "31094501",
-        "deadline": "2027-03-09T00:00:00.000+0000",
-        "title": "SPORT 2027"
-      },
-      "after": {
-        "status": "31094502",
-        "deadline": "2027-03-09T00:00:00.000+0000",
-        "title": "SPORT 2027"
-      },
-      "detected_at": "2026-12-17T07:27:40+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53346144topicsen",
-      "title": "SPORT 2027",
-      "before": {
-        "status": "31094501",
-        "deadline": "2027-03-09T00:00:00.000+0000",
-        "title": "SPORT 2027"
-      },
-      "after": {
-        "status": "31094502",
-        "deadline": "2027-03-09T00:00:00.000+0000",
-        "title": "SPORT 2027"
-      },
-      "detected_at": "2026-12-17T07:27:40+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53159062topicsen",
-      "title": "NETWORKS OF TOWNS 2027",
-      "detected_at": "2026-12-17T07:27:40+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53044258topicsen",
-      "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
-      "detected_at": "2026-12-17T07:27:40+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53044265topicsen",
-      "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
-      "detected_at": "2026-12-17T07:27:40+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53044272topicsen",
-      "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
-      "detected_at": "2026-12-17T07:27:40+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53044278topicsen",
-      "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
-      "detected_at": "2026-12-17T07:27:40+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53044304topicsen",
-      "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
-      "detected_at": "2026-12-17T07:27:40+00:00"
+      "detected_at": "2026-12-17T14:38:02+00:00"
     },
     {
       "type": "removed_from_feed",
       "feed": "eu-open-calls-discovery.json",
-      "key": "id:17239competitive_callen",
-      "title": "Seedbed Venture Catalyst Call for Startups",
-      "detected_at": "2026-12-17T07:27:40+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:362893",
-      "title": "F26AS00104 State ANS Management Plan 2026",
-      "detected_at": "2026-12-17T07:27:40+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364098",
-      "title": "Public Humanities Projects",
-      "detected_at": "2026-12-17T07:27:40+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364276",
-      "title": "Evidence-Informed Practices in the Management of Women&rsquo;s Prisons",
-      "detected_at": "2026-12-17T07:27:40+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364352",
-      "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program",
-      "detected_at": "2026-12-17T07:27:40+00:00",
+      "key": "id:53198863topicsen",
+      "title": "Capacity Building in Higher Education",
+      "detected_at": "2026-12-17T14:38:02+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],
