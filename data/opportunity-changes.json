@@ -1,52 +1,47 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T06:49:00+00:00",
-  "events_count": 6,
+  "generated_at": "2026-12-18T14:04:48+00:00",
+  "events_count": 4,
   "events": [
     {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:949698",
-      "title": "CONVOCATORIA Y BASES DEL “CONCURSO DEL CARTEL ANUNCIADOR DE LA FERIA DE GANADO DE DOLORES 2027 (FEGADO)”",
-      "detected_at": "2026-12-18T06:49:00+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:949696",
-      "title": "CONVOCATORIA Y BASES DEL CONCURSO DE DECORACIÓN NAVIDEÑA DE BALCONES, FACHADAS Y ESCAPARATES, DOLORES 2026.",
-      "detected_at": "2026-12-18T06:49:00+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:949562",
-      "title": "CONVOCATORIA VAL JOGUET 2026",
-      "detected_at": "2026-12-18T06:49:00+00:00"
+      "type": "removed_from_feed",
+      "feed": "jgrants-discovery.json",
+      "key": "id:a0wj200000cddicmad",
+      "title": "【徳島県】令和８年度_中小企業等海外展開支援事業費補助金（海外出願支援事業）",
+      "detected_at": "2026-12-18T14:04:48+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
+      "feed": "jgrants-discovery.json",
+      "key": "id:a0wj200000cdybxmap",
+      "title": "INPIT事業再編計画支援事業補助金（令和８年度）",
+      "detected_at": "2026-12-18T14:04:48+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "changed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:187897prospectsen",
+      "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
+      "before": {
+        "status": "31094502",
+        "deadline": "2026-12-18T11:00:12.000+0000",
+        "title": "Support to Civil Society initiatives in the Kyrgyz Republic"
+      },
+      "after": {
+        "status": "31094502",
+        "deadline": "2026-12-22T11:00:20.000+0000",
+        "title": "Support to Civil Society initiatives in the Kyrgyz Republic"
+      },
+      "detected_at": "2026-12-18T14:04:48+00:00"
+    },
+    {
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:53198747topicsen",
       "title": "Capacity Building in Higher Education",
-      "detected_at": "2026-12-18T06:49:00+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364008",
-      "title": "The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement",
-      "detected_at": "2026-12-18T06:49:00+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364143",
-      "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program &ndash; Invited Notice of Funding Opportunity",
-      "detected_at": "2026-12-18T06:49:00+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-12-18T14:04:48+00:00"
     }
   ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."
