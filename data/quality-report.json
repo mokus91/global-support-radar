@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-18T05:53:25.284685+00:00",
+  "generated_at": "2026-12-18T06:49:00.807771+00:00",
   "feeds_checked": 18,
-  "records_checked": 2188,
-  "expired_deadlines": 2,
+  "records_checked": 2192,
+  "expired_deadlines": 0,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1991,
+  "unverified_status": 1992,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 195,
-    "official_listing_candidate": 1919,
-    "unverified": 72,
-    "other": 2
+    "official_listing_candidate": 1916,
+    "unverified": 76,
+    "other": 5
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 195,
-    "needs_verification": 1991,
-    "expired_or_closed": 2
+    "needs_verification": 1997,
+    "expired_or_closed": 0
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 2,
+      "records": 5,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 556,
+      "records": 555,
       "procurement_candidates": 0,
-      "unverified": 556,
+      "unverified": 555,
       "api_window_candidates": 0,
-      "official_listing_candidates": 556,
+      "official_listing_candidates": 555,
       "historical_archive_records": 0
     },
     {
@@ -110,20 +110,20 @@
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 48,
+      "records": 52,
       "procurement_candidates": 0,
-      "unverified": 48,
+      "unverified": 52,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1333,
+      "records": 1331,
       "procurement_candidates": 0,
-      "unverified": 1333,
+      "unverified": 1331,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1333,
+      "official_listing_candidates": 1331,
       "historical_archive_records": 0
     },
     {
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 2,
+      "records_count": 5,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 556,
+      "records_count": 555,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 48,
+      "records_count": 52,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1333,
+      "records_count": 1331,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "checked",
+      "status": "temporarily-unavailable",
       "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
-      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
+      "note": "<urlopen error timed out>"
     },
     {
       "name": "Worldwide — portal reachability",
@@ -373,7 +373,7 @@
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 48
+      "records": 52
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 322
+      "records": 321
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -398,7 +398,7 @@
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 2
+      "records": 5
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -408,7 +408,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 792
+      "records": 790
     }
   ],
   "review_queue_count": 50,
@@ -934,6 +934,26 @@
       ]
     },
     {
+      "source_file": "spain-discovery.json",
+      "id": "949696",
+      "title": "CONVOCATORIA Y BASES DEL CONCURSO DE DECORACIÓN NAVIDEÑA DE BALCONES, FACHADAS Y ESCAPARATES, DOLORES 2026.",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949696",
+      "deadline": "2026-12-21",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "16821COMPETITIVE_CALLen",
       "title": "European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
@@ -948,6 +968,26 @@
         "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "949562",
+      "title": "CONVOCATORIA VAL JOGUET 2026",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949562",
+      "deadline": "2026-12-24",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1194,6 +1234,26 @@
       ]
     },
     {
+      "source_file": "spain-discovery.json",
+      "id": "949698",
+      "title": "CONVOCATORIA Y BASES DEL “CONCURSO DEL CARTEL ANUNCIADOR DE LA FERIA DE GANADO DE DOLORES 2027 (FEGADO)”",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949698",
+      "deadline": "2027-01-08",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "17243COMPETITIVE_CALLen",
       "title": "Open Call 4 - Short Term and Long Term Funding to support ICT standardisation",
@@ -1352,66 +1412,6 @@
       "missing_details": [
         "eligibility"
       ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16741COMPETITIVE_CALLen",
-      "title": "Call for Proposals 2026",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939733",
-      "deadline": "2027-01-13T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16841COMPETITIVE_CALLen",
-      "title": "GETS - Getting Everyone Together for Sustainable food systems: empowered consumers, innovative sustainable products and trusted value chains",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45652931",
-      "deadline": "2027-01-13T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "17061COMPETITIVE_CALLen",
-      "title": "DIGISOC Scholarship Programme - Call for Application - Academic Year 2026/2027 - Issued by the Palacky University in Olomouc (UPOL)",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064",
-      "deadline": "2027-01-13T23:59:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
     }
   ],
   "non_opportunity_records": 5,
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 47,
+  "diagnostic_missing_urls": 35,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

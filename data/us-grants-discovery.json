@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T22:58:15.717748+00:00",
+  "generated_at": "2026-12-18T06:46:10.200679+00:00",
   "source_id": "us-grants-gov",
   "source_url": "https://www.grants.gov/",
   "api_url": "https://api.grants.gov/v1/api/search2",
   "purpose": "Posted and forecasted federal funding opportunities returned by the official public Grants.gov API. Forecasted items are not presented as currently open application windows. Posted status, deadlines, funding amounts and eligibility must be checked on each official detail page; the API search result alone does not verify applicant eligibility.",
-  "total_available": 1333,
-  "records_count": 1333,
+  "total_available": 1331,
+  "records_count": 1331,
   "records": [
     {
       "id": "355824",
@@ -24248,26 +24248,6 @@
       "verification_status": "unverified"
     },
     {
-      "id": "364008",
-      "title": "The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement",
-      "identifier": "W911NF-27-R-A001",
-      "agency": "DOD-AMC",
-      "open_date": "2026-09-30",
-      "start_date": "2026-09-30",
-      "deadline": "2026-12-17",
-      "country_code": "US",
-      "source_language": "en",
-      "status": "posted",
-      "application_window_status": "posted_status_requires_detail_page_check",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "category_codes": [],
-      "official_url": "https://www.grants.gov/search-results-detail/364008",
-      "source_id": "us-grants-gov",
-      "record_type": "official-api-discovery-candidate",
-      "verification_status": "unverified"
-    },
-    {
       "id": "358821",
       "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
       "identifier": "RFA-AA-28-005",
@@ -26523,26 +26503,6 @@
       "amount_verified": false,
       "category_codes": [],
       "official_url": "https://www.grants.gov/search-results-detail/364430",
-      "source_id": "us-grants-gov",
-      "record_type": "official-api-discovery-candidate",
-      "verification_status": "unverified"
-    },
-    {
-      "id": "364143",
-      "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program &ndash; Invited Notice of Funding Opportunity",
-      "identifier": "O-OVC-2026-172807",
-      "agency": "USDOJ-OJP-OVC",
-      "open_date": "2026-10-22",
-      "start_date": "2026-10-22",
-      "deadline": "2026-12-17",
-      "country_code": "US",
-      "source_language": "en",
-      "status": "posted",
-      "application_window_status": "posted_status_requires_detail_page_check",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "category_codes": [],
-      "official_url": "https://www.grants.gov/search-results-detail/364143",
       "source_id": "us-grants-gov",
       "record_type": "official-api-discovery-candidate",
       "verification_status": "unverified"

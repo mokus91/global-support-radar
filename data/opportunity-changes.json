@@ -1,284 +1,52 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T22:59:56+00:00",
-  "events_count": 34,
+  "generated_at": "2026-12-18T06:49:00+00:00",
+  "events_count": 6,
   "events": [
     {
-      "type": "removed_from_feed",
-      "feed": "jgrants-discovery.json",
-      "key": "id:a0wj200000cdx1kmax",
-      "title": "中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】",
-      "detected_at": "2026-12-17T22:59:56+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:949698",
+      "title": "CONVOCATORIA Y BASES DEL “CONCURSO DEL CARTEL ANUNCIADOR DE LA FERIA DE GANADO DE DOLORES 2027 (FEGADO)”",
+      "detected_at": "2026-12-18T06:49:00+00:00"
     },
     {
       "type": "new",
       "feed": "spain-discovery.json",
-      "key": "id:949613",
-      "title": "Convocatoria de una beca de colaboración en el área de Derecho Constitucional. Facultad de Derecho de la Universidad de Castilla la Mancha. Año 2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
+      "key": "id:949696",
+      "title": "CONVOCATORIA Y BASES DEL CONCURSO DE DECORACIÓN NAVIDEÑA DE BALCONES, FACHADAS Y ESCAPARATES, DOLORES 2026.",
+      "detected_at": "2026-12-18T06:49:00+00:00"
     },
     {
       "type": "new",
       "feed": "spain-discovery.json",
-      "key": "id:949499",
-      "title": "BASES ESPECÍFICAS Y CONVOCATORIA PARA LA CAMPAÑA DE DINAMIZACIÓN DEL COMERCIO LOCAL NAVIDAD 2026/2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
+      "key": "id:949562",
+      "title": "CONVOCATORIA VAL JOGUET 2026",
+      "detected_at": "2026-12-18T06:49:00+00:00"
     },
     {
       "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:949244",
-      "title": "Convocatoria anticipada con cuantía adicional de PEIS 2027",
-      "detected_at": "2026-12-17T22:59:56+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:949114",
-      "title": "Convenio Haribala 2026",
-      "detected_at": "2026-12-17T22:59:56+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "new",
       "feed": "eu-open-calls-discovery.json",
-      "key": "id:53198863topicsen",
+      "key": "id:53198747topicsen",
       "title": "Capacity Building in Higher Education",
-      "detected_at": "2026-12-17T22:59:56+00:00"
+      "detected_at": "2026-12-18T06:49:00+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:188213prospectsen",
-      "title": "Support to Albania's EU Accession in Customs and Taxation",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579246topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579269topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579292topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579315topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579338topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579361topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579384topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579407topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579430topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579453topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579476topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579499topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579522topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579545topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579568topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579592topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579638topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579661topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:53579684topicsen",
-      "title": "HORIZON-JU-SNS-2027",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "changed",
+      "type": "removed_from_feed",
       "feed": "us-grants-discovery.json",
-      "key": "id:363533",
-      "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
-      "before": {
-        "status": "forecasted",
-        "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-02-15",
-        "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)"
-      },
-      "detected_at": "2026-12-17T22:59:56+00:00"
+      "key": "id:364008",
+      "title": "The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement",
+      "detected_at": "2026-12-18T06:49:00+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "changed",
+      "type": "removed_from_feed",
       "feed": "us-grants-discovery.json",
-      "key": "id:363826",
-      "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)",
-      "before": {
-        "status": "forecasted",
-        "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-05-28",
-        "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)"
-      },
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:363532",
-      "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
-      "before": {
-        "status": "forecasted",
-        "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-01-26",
-        "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center"
-      },
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:363523",
-      "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
-      "before": {
-        "status": "forecasted",
-        "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)"
-      },
-      "after": {
-        "status": "posted",
-        "deadline": "2027-02-16",
-        "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)"
-      },
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364432",
-      "title": "Celebrating 250 years of bilateral U.S. &ndash; Morocco relations",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364433",
-      "title": "Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364422",
-      "title": "NSWCDD NEEC NOFO N00178-27-0001",
-      "detected_at": "2026-12-17T22:59:56+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364440",
-      "title": "Fire Science Innovations through Research and Education (FIRE)",
-      "detected_at": "2026-12-17T22:59:56+00:00"
+      "key": "id:364143",
+      "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program &ndash; Invited Notice of Funding Opportunity",
+      "detected_at": "2026-12-18T06:49:00+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."
