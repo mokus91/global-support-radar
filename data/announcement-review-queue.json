@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T13:11:19.280149+00:00",
+  "generated_at": "2026-12-18T12:50:43.280326+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 14,
-  "pending_review": 334,
+  "new_candidates": 17,
+  "pending_review": 351,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
@@ -67,6 +67,285 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "f87a042cc69c34f7fab7",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Alcoholic Ingredients Relief (Excise Notice 41)",
+      "url": "https://www.gov.uk/guidance/alcoholic-ingredients-relief-excise-notice-41",
+      "published_at": "2026-12-18T12:31:45+00:00",
+      "summary": "Find out about Alcoholic Ingredients Relief (AIR), which is the repayment of Alcohol Duty charged on spirits, beer, wine, other fermented products and cider.",
+      "matched_keywords": [
+        "payment"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "89ff6ce2939c76b6746c",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Official Statistics: Annual statistical work programme at DfT",
+      "url": "https://www.gov.uk/government/statistics/annual-statistical-work-programme-at-dft",
+      "published_at": "2026-12-18T12:31:36+00:00",
+      "summary": "Overview of the strategy for official statistics at the Department for Transport.",
+      "matched_keywords": [
+        "programme",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "e3e19f534a71dd17718e",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "The Government of Canada is investing over $11.1 million to support 20 infrastructure projects across Quebec",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/the-government-of-canada-is-investing-over-111-million-to-support-20-infrastructure-projects-across-quebec.html",
+      "published_at": "2026-12-17T21:19:27+00:00",
+      "summary": "The federal government is investing over $11.1 million to support 20 projects to build and strengthen core infrastructure across Quebec. These strategic investments, ranging from recreational spaces to wastewater systems to critical transportation networks, will help build infrastructure that supports trade, economic growth, and growing communities.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "23ac496bc4ee77139f95",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Backgrounder: The Government of Canada is investing over $11.1 million to support 20 infrastructure projects across Quebec",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-the-government-of-canada-is-investing-over-111-million-to-support-20-infrastructure-projects-across-quebec.html",
+      "published_at": "2026-12-17T21:19:16+00:00",
+      "summary": "The federal government is investing $11,109,015 to support the completion of 20 infrastructure projects across Quebec.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "f5de8aae781e9097f76d",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Secretary of State Belanger to announce support for Search and Rescue coordination in northern Saskatchewan",
+      "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/secretary-of-state-belanger-to-announce-support-for-search-and-rescue-coordination-in-northern-saskatchewan.html",
+      "published_at": "2026-12-17T20:31:06+00:00",
+      "summary": "Members of the media are invited to join the Honourable Buckley Belanger, Secretary of State for Rural Development, on behalf of the Honourable Eleanor Olszewski, Minister of Emergency Management and Community Resilience and Minister responsible for Prairies Economic Development Canada, for an announcement on Government of Canada funding to strengthen search and rescue coordination in northern Saskatchewan.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "f3abac9632344284c686",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Secretary of State Fuhr to announce funding to strengthen emergency response capacity in Kelowna",
+      "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/secretary-of-state-fuhr-to-announce-funding-to-strengthen-emergency-response-capacity-in-kelowna.html",
+      "published_at": "2026-12-17T19:58:22+00:00",
+      "summary": "Members of the media are invited to join the Honourable Stephen Fuhr, Member of Parliament for Kelowna and Secretary of State (Defence Procurement), on behalf of the Honourable Eleanor Olszewski, Minister of Emergency Management and Community Resilience and Minister responsible for Prairies Economic Development Canada, for an announcement with The Salvation Army to strengthen emergency response capacity and support communities across Canada during emergencies.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "329acf78d9cb47eb6ec6",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Infrastructure Announcement in Miramichi",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-miramichi.html",
+      "published_at": "2026-12-17T18:49:27+00:00",
+      "summary": "Members of the media are invited to an infrastructure announcement with the Honourable Wayne Long, Secretary of State for Canada Revenue Agency and Financial Institutions and Member of Parliament for Saint John—Kennebecasis, the Honourable Gilles LePage, Minister of Environment and Climate Change and Minister responsible for the Regional Development Corporation, Her Worship Veronique Arsenault, Mayor of the City of Miramichi, and His Worship Ken Stannix, Mayor of the Village of McAdam.",
+      "matched_keywords": [
+        "beca"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "20b5d74b24a3a14aa767",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Building Canada strong by investing in the expansion of the Chuck Bailey Recreation Centre",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-expansion-of-the-chuck-bailey-recreation-centre.html",
+      "published_at": "2026-12-17T18:15:12+00:00",
+      "summary": "Building a strong Canada starts with investing in the modern and reliable infrastructure that makes it possible to increase housing supply and create resilient communities.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "cc3873ab66631afe2c83",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada and Nova Scotia announce funding to address unsheltered homelessness and encampments",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-nova-scotia-announce-funding-to-address-unsheltered-homelessness-and-encampments.html",
+      "published_at": "2026-12-17T17:15:46+00:00",
+      "summary": "Today, the Governments of Canada and Nova Scotia announced that an agreement to support people experiencing unsheltered homelessness, including those living in encampments, has been signed through the Unsheltered Homelessness and Encampments Initiative (UHEI).",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "aebd316495d60cb10fe4",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada provides nearly $2 billion in funding to extend affordable early learning and child care across Alberta for one year",
+      "url": "https://www.canada.ca/en/employment-social-development/news/2026/12/government-of-canada-provides-nearly-2-billion-in-funding-to-extend-affordable-early-learning-and-child-care-across-alberta-for-one-year.html",
+      "published_at": "2026-12-17T16:55:00+00:00",
+      "summary": "Affordable child care is essential to Canada’s economy. Every child deserves a great start in life, and every parent deserves the peace of mind that comes from knowing their child is cared for in a safe and inclusive environment.",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "31e8c93ad6803c03487d",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada awards contract for mission and rescue boats to be built in Canada using Canadian-sourced aluminum",
+      "url": "https://www.canada.ca/en/public-services-procurement/news/2026/12/government-of-canada-awards-contract-for-mission-and-rescue-boats-to-be-built-in-canada-using-canadian-sourced-aluminum.html",
+      "published_at": "2026-12-17T16:30:59+00:00",
+      "summary": "Today, the Honourable Jill McKnight, Minister of Veterans Affairs and Associate Minister of National Defence, on behalf of the Honourable Joël Lightbound, Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant, announced that the Government of Canada has awarded a $65.9-million contract to Zodiac Hurricane Technologies Inc. of Delta, British Columbia, to build mission and rescue boats in Canada for the future River-class destroyer (RCD) fleet. Built by Canadian workers and maximizing the use of Canadian-sourced aluminum, these boats will support skilled jobs, strengthen domestic manufacturing capabilities and create opportunities for Canadian suppliers.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "8c4f6a152d1438e5cad4",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "The federal government is investing in the redevelopment of Chic Resto Pop in Montreal",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/the-federal-government-is-investing-in-the-redevelopment-of-chic-resto-pop-in-montreal.html",
+      "published_at": "2026-12-17T16:30:32+00:00",
+      "summary": "Chic Resto Pop will be renovated, which will allow it to reduce its environmental footprint thanks to an investment of more than $2.3 million from the federal government under the Green and Inclusive Community Buildings Program (GICB).",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "5447dcd255102b34bf1d",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Federal government invests in a new energy-efficient roof for the Rozynski Art",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-a-new-energy-efficient-roof-for-the-rozynski-art.html",
+      "published_at": "2026-12-17T15:15:28+00:00",
+      "summary": "The Rozynski Art Centre is getting a new roof that will enable it to achieve significant energy savings thanks to a $156,200 investment from the federal government under the Green and Inclusive Community Buildings Program (GICB).",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "730fa34f2951278b1f98",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada invests nearly $1 million in Cumberland County infrastructure to build stronger communities",
+      "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/12/government-of-canada-invests-nearly-1-million-in-cumberland-county-infrastructure-to-build-stronger-communities.html",
+      "published_at": "2026-12-17T15:07:09+00:00",
+      "summary": "The Build Communities Strong Fund supports communities across Atlantic Canada by building reliable infrastructure at a speed and scale not seen in generations",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "f144e4f766884adb3108",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "PS Rochefort to announce FedNor funding to help Nipissing University move forward with a major expansion to support new programming",
+      "url": "https://www.canada.ca/en/fednor/news/2026/12/ps-rochefort-to-announce-fednor-funding-to-help-nipissing-university-move-forward-with-a-major-expansion-to-support-new-programming.html",
+      "published_at": "2026-12-17T15:05:00+00:00",
+      "summary": "Pauline Rochefort, Parliamentary Secretary to the Secretary of State (Rural Development), and Member of Parliament for Nipissing-Timiskaming, will make a significant FedNor announcement to pave the way for Nipissing University to expand and build for the future. The announcement will be made on behalf of the Honourable Patty Hajdu, Minister of Jobs and Families and Minister responsible for FedNor, and Member of Parliament for Thunder Bay—Superior North.",
+      "matched_keywords": [
+        "support",
+        "funding",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "825f2b74da61898f05f2",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Statement from Minister of National Defence on the Final Report on the Restorative Engagement Program",
+      "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/statement-from-minister-of-national-defence-on-the-final-report-on-the-restorative-engagement-program.html",
+      "published_at": "2026-12-17T14:23:17+00:00",
+      "summary": "The Honourable Minister of National Defence, David J. McGuinty, issued the following statement on the Final Report on the Restorative Engagement Program on sexual misconduct.",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ea83a161767c260be0e9",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Transport Canada approves Marine Atlantic to continue operation of the MV Leif Ericson during the peak 2027 season to meet growing passenger demand for ferry services",
+      "url": "https://www.canada.ca/en/transport-canada/news/2026/12/transport-canada-approves-marine-atlantic-to-continue-operation-of-the-mv-leif-ericson-during-the-peak-2027-season-to-meet-growing-demand-for-ferry.html",
+      "published_at": "2026-12-17T14:04:42+00:00",
+      "summary": "Reliable ferry service is vital to Newfoundland and Labrador's economy. It supports tourism, enables businesses to move goods and connect with markets, and provides residents with a link to services, family, and opportunities elsewhere in Canada. Marine Atlantic Inc. operates Canada’s only constitutionally mandated ferry service, providing a vital transportation link between Newfoundland and mainland Canada.",
+      "matched_keywords": [
+        "support",
+        "family"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "d61088eb6066a273839d",
       "country_code": "GB",
