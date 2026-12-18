@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:49:00.807771+00:00",
+  "generated_at": "2026-12-18T13:21:22.199397+00:00",
   "feeds_checked": 18,
   "records_checked": 2192,
   "expired_deadlines": 0,
@@ -17,9 +17,9 @@
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 195,
-    "needs_verification": 1997,
-    "expired_or_closed": 0
+    "likely_available": 193,
+    "needs_verification": 1996,
+    "expired_or_closed": 3
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -413,46 +413,6 @@
   ],
   "review_queue_count": 50,
   "review_queue": [
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYBxMAP",
-      "title": "INPIT事業再編計画支援事業補助金（令和８年度）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYBxMAP",
-      "deadline": "2026-12-18T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDdicMAD",
-      "title": "【徳島県】令和８年度_中小企業等海外展開支援事業費補助金（海外出願支援事業）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDdicMAD",
-      "deadline": "2026-12-18T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
     {
       "source_file": "jgrants-discovery.json",
       "id": "a0WfQ000003wLYbUAM",
@@ -908,26 +868,6 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "187897PROSPECTSEN",
-      "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
-      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187897",
-      "deadline": "2026-12-18T11:00:12.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1406,6 +1346,63 @@
       "priority_reasons": [
         "needs_verification",
         "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDYBxMAP",
+      "title": "INPIT事業再編計画支援事業補助金（令和８年度）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYBxMAP",
+      "deadline": "2026-12-18T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDdicMAD",
+      "title": "【徳島県】令和８年度_中小企業等海外展開支援事業費補助金（海外出願支援事業）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDdicMAD",
+      "deadline": "2026-12-18T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "187897PROSPECTSEN",
+      "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
+      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187897",
+      "deadline": "2026-12-18T11:00:12.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
