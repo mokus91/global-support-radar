@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:01:20.986055+00:00",
+  "generated_at": "2026-12-18T22:54:56.310227+00:00",
   "source_id": "eu-funding",
   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
   "purpose": "Compact audit summary of the official API discovery run. The curated candidate feed is stored separately in eu-open-calls-discovery.json. Raw API payloads are intentionally not committed.",
@@ -10,9 +10,9 @@
   "sort_field": "deadlineDate",
   "sort_order": "ASC",
   "page_size": 100,
-  "records_received": 1253,
-  "total_results_reported": 1253,
-  "candidate_records": 556,
+  "records_received": 1255,
+  "total_results_reported": 1255,
+  "candidate_records": 558,
   "expired_deadline_records_excluded": 696,
   "error": null
 }

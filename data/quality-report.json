@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-18T22:25:44.247669+00:00",
+  "generated_at": "2026-12-18T22:58:18.854099+00:00",
   "feeds_checked": 18,
-  "records_checked": 2194,
+  "records_checked": 2213,
   "expired_deadlines": 0,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1996,
+  "unverified_status": 2018,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 193,
-    "official_listing_candidate": 1917,
-    "unverified": 79,
-    "other": 5
+    "api_window_candidate": 192,
+    "official_listing_candidate": 1933,
+    "unverified": 85,
+    "other": 3
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 192,
-    "needs_verification": 2001,
-    "expired_or_closed": 1
+    "needs_verification": 2021,
+    "expired_or_closed": 0
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 193,
+      "records": 192,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 193,
+      "api_window_candidates": 192,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 5,
+      "records": 3,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 556,
+      "records": 558,
       "procurement_candidates": 0,
-      "unverified": 556,
+      "unverified": 558,
       "api_window_candidates": 0,
-      "official_listing_candidates": 556,
+      "official_listing_candidates": 558,
       "historical_archive_records": 0
     },
     {
@@ -110,20 +110,20 @@
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 54,
+      "records": 60,
       "procurement_candidates": 0,
-      "unverified": 54,
+      "unverified": 60,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1331,
+      "records": 1345,
       "procurement_candidates": 0,
-      "unverified": 1331,
+      "unverified": 1345,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1331,
+      "official_listing_candidates": 1345,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 193,
+      "records_count": 192,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 5,
+      "records_count": 3,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 556,
+      "records_count": 558,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 54,
+      "records_count": 60,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1331,
+      "records_count": 1345,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -373,7 +373,7 @@
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 54
+      "records": 60
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 322
+      "records": 324
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -393,22 +393,22 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 193
+      "records": 192
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 5
+      "records": 3
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 541
+      "records": 549
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 790
+      "records": 796
     }
   ],
   "review_queue_count": 50,
@@ -854,18 +854,18 @@
       ]
     },
     {
-      "source_file": "spain-discovery.json",
-      "id": "949696",
-      "title": "CONVOCATORIA Y BASES DEL CONCURSO DE DECORACIÓN NAVIDEÑA DE BALCONES, FACHADAS Y ESCAPARATES, DOLORES 2026.",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949696",
-      "deadline": "2026-12-21",
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDK7NMAX",
+      "title": "中小企業の外国人従業員に対する研修等支援助成金（一般コース）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDK7NMAX",
+      "deadline": "2027-01-14T14:59:00.000Z",
       "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
       "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
+        "likely_available",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -908,26 +908,6 @@
         "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "949562",
-      "title": "CONVOCATORIA VAL JOGUET 2026",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949562",
-      "deadline": "2026-12-24",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -988,6 +968,46 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "949887",
+      "title": "Resolución publica acuerdo 18 diciembre 2026 Consejo Administración Consorcio de Santiago que modifica acuerdo que aprueban las bases y convocatoria de subvención directa en especie para reconstrucción muro oeste cementerio San Domingos de ",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949887",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "950002",
+      "title": "ANUNCIO",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950002",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1074,6 +1094,26 @@
       ]
     },
     {
+      "source_file": "spain-discovery.json",
+      "id": "949949",
+      "title": "Bases reguladoras y Convocatoria del sorteo de bonos de consumo local con motivo de la campaña de Navidad «VILLANAVIDAD 2026»",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949949",
+      "deadline": "2027-01-02",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "17043COMPETITIVE_CALLen",
       "title": "Restack Open Call (2027-01R)",
@@ -1134,26 +1174,6 @@
       ]
     },
     {
-      "source_file": "spain-discovery.json",
-      "id": "949499",
-      "title": "BASES ESPECÍFICAS Y CONVOCATORIA PARA LA CAMPAÑA DE DINAMIZACIÓN DEL COMERCIO LOCAL NAVIDAD 2026/2027",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949499",
-      "deadline": "2027-01-06",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "16761COMPETITIVE_CALLen",
       "title": "CIPHER Open Call 1",
@@ -1168,26 +1188,6 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "949698",
-      "title": "CONVOCATORIA Y BASES DEL “CONCURSO DEL CARTEL ANUNCIADOR DE LA FERIA DE GANADO DE DOLORES 2027 (FEGADO)”",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949698",
-      "deadline": "2027-01-08",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1228,26 +1228,6 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "949613",
-      "title": "Convocatoria de una beca de colaboración en el área de Derecho Constitucional. Facultad de Derecho de la Universidad de Castilla la Mancha. Año 2027",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949613",
-      "deadline": "2027-01-11",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1394,19 +1374,40 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003wLYbUAM",
-      "title": "令和８年度　宿泊事業者向け省力化推進事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003wLYbUAM",
-      "deadline": "2026-12-18T14:59:00.000Z",
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17061COMPETITIVE_CALLen",
+      "title": "DIGISOC Scholarship Programme - Call for Application - Academic Year 2026/2027 - Issued by the Palacky University in Olomouc (UPOL)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064",
+      "deadline": "2027-01-13T23:59:00.000+0000",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "unclassified",
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16261COMPETITIVE_CALLen",
+      "title": "Multi-national Investigator-Initiated Clinical Studies in Cardiovascular, Autoimmune, Metabolic, and Non-Communicable Respiratory Diseases, including Underrepresented Populations (IICS4all 2027)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43971674",
+      "deadline": "2027-01-14T12:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"

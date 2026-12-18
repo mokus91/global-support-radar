@@ -1,184 +1,112 @@
 {
-  "generated_at": "2026-12-18T14:00:57.321563+00:00",
+  "generated_at": "2026-12-18T22:54:26.418004+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 5,
+  "records_count": 3,
   "query_errors": [],
   "records": [
     {
-      "id": "949698",
+      "id": "950002",
       "country_code": "ES",
-      "title_original": "CONVOCATORIA Y BASES DEL “CONCURSO DEL CARTEL ANUNCIADOR DE LA FERIA DE GANADO DE DOLORES 2027 (FEGADO)”",
+      "title_original": "ANUNCIO",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · DOLORES · AYUNTAMIENTO DE DOLORES",
+      "granting_authority": "LOCAL · XERMADE · AYUNTAMIENTO DE XERMADE",
       "regions": [
-        "ES521 - Alicante / Alacant"
+        "ES112 - Lugo"
       ],
       "eligible_beneficiaries_original": [
         "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Comercio, Turismo y Pymes",
-      "start_date": "2026-12-11",
-      "deadline": "2027-01-08",
-      "indefinite_open": false,
-      "total_call_budget": 1000,
-      "total_call_budget_original": 1000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "business"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949698",
-      "application_url": null,
-      "legal_bases_url": "https://dolores.sedelectronica.es/transparency/d838df7f-a835-4b0c-b759-30c3aca36b55/",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "949696",
-      "country_code": "ES",
-      "title_original": "CONVOCATORIA Y BASES DEL CONCURSO DE DECORACIÓN NAVIDEÑA DE BALCONES, FACHADAS Y ESCAPARATES, DOLORES 2026.",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · DOLORES · AYUNTAMIENTO DE DOLORES",
-      "regions": [
-        "ES521 - Alicante / Alacant"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Comercio, Turismo y Pymes",
-      "start_date": "2026-12-11",
-      "deadline": "2026-12-21",
-      "indefinite_open": false,
-      "total_call_budget": 1300,
-      "total_call_budget_original": 1300,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "business"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949696",
-      "application_url": null,
-      "legal_bases_url": "https://dolores.sedelectronica.es/transparency/d838df7f-a835-4b0c-b759-30c3aca36b55/",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "949613",
-      "country_code": "ES",
-      "title_original": "Convocatoria de una beca de colaboración en el área de Derecho Constitucional. Facultad de Derecho de la Universidad de Castilla la Mancha. Año 2027",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
-      "regions": [
-        "ES42 - CASTILLA LA MANCHA"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Educación",
-      "start_date": "2026-12-17",
-      "deadline": "2027-01-11",
-      "indefinite_open": false,
-      "total_call_budget": 1345.02,
-      "total_call_budget_original": 1345.02,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "education"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949613",
-      "application_url": null,
-      "legal_bases_url": "https://abderecho.uclm.es/",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "949562",
-      "country_code": "ES",
-      "title_original": "CONVOCATORIA VAL JOGUET 2026",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · VALL D'UIXÓ, LA · AYUNTAMIENTO DE VALL D'UIXÓ, LA",
-      "regions": [
-        "ES522 - Castellón / Castelló"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Servicios Sociales y Promoción Social",
-      "start_date": "2026-12-18",
-      "deadline": "2026-12-24",
-      "indefinite_open": false,
-      "total_call_budget": 12800,
-      "total_call_budget_original": 12800,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "social_support"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949562",
-      "application_url": "https://sede.lavallduixo.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269006410472078307121",
-      "legal_bases_url": "https://www.lavallduixo.es/sites/L01121264/files/2023-07/ORDENANZA%20DEL%20OTORGAMIENTO%20DE%20SUBVENCIONES%20_0.pdf",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "949499",
-      "country_code": "ES",
-      "title_original": "BASES ESPECÍFICAS Y CONVOCATORIA PARA LA CAMPAÑA DE DINAMIZACIÓN DEL COMERCIO LOCAL NAVIDAD 2026/2027",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · MEDINA DEL CAMPO · AYUNTAMIENTO DE MEDINA DEL CAMPO",
-      "regions": [
-        "ES41 - CASTILLA Y LEON"
-      ],
-      "eligible_beneficiaries_original": [
-        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Comercio, Turismo y Pymes",
+      "purpose_original": "Cultura",
       "start_date": "2026-12-16",
-      "deadline": "2027-01-06",
+      "deadline": "2026-12-31",
       "indefinite_open": false,
-      "total_call_budget": 12003.71,
-      "total_call_budget_original": 12003.71,
+      "total_call_budget": 225,
+      "total_call_budget_original": 225,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "all"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950002",
+      "application_url": null,
+      "legal_bases_url": "https://concelloxermade.sedelectronica.es/info.0",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "949949",
+      "country_code": "ES",
+      "title_original": "Bases reguladoras y Convocatoria del sorteo de bonos de consumo local con motivo de la campaña de Navidad «VILLANAVIDAD 2026»",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · VILLAFRANCA DE LOS BARROS · AYUNTAMIENTO VILLAFRANCA DE LOS BARROS",
+      "regions": [
+        "ES431 - Badajoz"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-12-04",
+      "deadline": "2027-01-02",
+      "indefinite_open": false,
+      "total_call_budget": 12351.85,
+      "total_call_budget_original": 12351.85,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
         "business"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949499",
-      "application_url": "https://sede.medinadelcampo.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_HOME",
-      "legal_bases_url": "https://www.ayto-medinadelcampo.es/",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949949",
+      "application_url": null,
+      "legal_bases_url": "https://sede.villafrancadelosbarros.es/portal/noEstatica.do?opc_id=268&ent_id=49&idioma=1",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "949887",
+      "country_code": "ES",
+      "title_original": "Resolución publica acuerdo 18 diciembre 2026 Consejo Administración Consorcio de Santiago que modifica acuerdo que aprueban las bases y convocatoria de subvención directa en especie para reconstrucción muro oeste cementerio San Domingos de Bonaval 2026",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "ESTADO · MINISTERIO DE HACIENDA · CONSORCIO DE LA CIUDAD DE SANTIAGO DE COMPOSTELA",
+      "regions": [
+        "ES111 - A Coruña"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Cultura",
+      "start_date": "2026-12-18",
+      "deadline": "2026-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 969500,
+      "total_call_budget_original": 969500,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "all"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949887",
+      "application_url": "https://www.consorciodesantiago.gob.es/",
+      "legal_bases_url": "https://www.consorciodesantiago.org/sites/default/files/downloads/attached/%5Bcurrent-date%3Acustom%3AY%5D/%5Bcurrent-date%3Acustom%3Am%5D/Resol%20gerencia%20modif%20ACUERDO%20MURO%20BONAVAL%20-%20SEFYCU%207529942_0.pdf",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

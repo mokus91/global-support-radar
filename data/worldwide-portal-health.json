@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-18T14:00:14+00:00",
+  "checked_at": "2026-12-18T22:53:39+00:00",
   "records_count": 313,
   "summary": {
     "connection_error": 32,
     "http_error": 9,
     "not_found": 4,
-    "reachable": 240,
-    "restricted": 28
+    "reachable": 239,
+    "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -42,9 +42,8 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.moet.gov.ae/en/national-programme"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -283,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
+      "final_url": "https://validate.perfdrive.com/?ssa=8030aa91-a3e7-4878-86ca-18045c3cda80&ssb=55664244132&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=e121aa67-dxzy-4015-afe8-a8bf66ae803b&ssk=botmanager_support@radware.com&ssm=74761785236815879107455631373265&ssn=4d9849b03475f2f6e9dc710581bcb66e4c3f4d934b31-1e00-4e6d-b0ee61&sso=3a4fd996-f98dbb796a48328138044663bec1284b194e4dfeaee3952b&ssp=89658598631797683978179764848431109&ssq=42858183432792026800334327192430042157165&ssr=MjAuMTEyLjIzOS4yMzQ=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwNGQ5MzRiMzEtMWUwMC00ZTZkLWI5OTYtZjk4ZGJiNzk2YTQ4MS0xNzk3NjM0MzI3NDc0MC0wMDI2MDdmNzliZjcxODhkMTJjMTAiLCJ1em14IjoiN2ZjMDAwNjcxZmQ4MzktZDllZC00NjY3LTgyMGItOWIxNTA2MjY5YTUxMS0xNzk3NjM0MzI3NDc0MC0wMTIzMmQwNjdkYTEzZWI2ZThiMTAifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -357,8 +356,9 @@
     },
     {
       "id": "eu-access-finance",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "http_error",
+      "http_status": 500,
+      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
     },
     {
       "id": "eu-funding-guide",
@@ -374,8 +374,8 @@
     },
     {
       "id": "eu-national-single-portals",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "restricted",
+      "http_status": 429,
       "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
@@ -516,14 +516,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr/"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "hk-bud-fund",
@@ -886,7 +886,7 @@
     {
       "id": "ng-smedan-adep-agribusiness-support",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://smedan.gov.ng/our-programs/adep/"
     },
     {
@@ -933,7 +933,7 @@
     {
       "id": "np-social-security-allowance",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
     },
     {
@@ -1158,14 +1158,14 @@
     },
     {
       "id": "eu-national-funds-se",
-      "status": "http_error",
-      "http_status": 307,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://eufonder.se/"
     },
     {
       "id": "se-eu-funds-single-portal",
-      "status": "http_error",
-      "http_status": 307,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://eufonder.se/"
     },
     {
@@ -1336,8 +1336,8 @@
     },
     {
       "id": "ug-sage-senior-citizens-grant",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "http_error",
+      "http_status": 500,
       "final_url": "https://socialprotection.go.ug/"
     },
     {
