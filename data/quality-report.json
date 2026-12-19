@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T22:58:18.854099+00:00",
+  "generated_at": "2026-12-19T05:42:48.227049+00:00",
   "feeds_checked": 18,
   "records_checked": 2213,
-  "expired_deadlines": 0,
+  "expired_deadlines": 2,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -17,9 +17,9 @@
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 192,
-    "needs_verification": 2021,
-    "expired_or_closed": 0
+    "likely_available": 191,
+    "needs_verification": 2019,
+    "expired_or_closed": 3
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -413,26 +413,6 @@
   ],
   "review_queue_count": 50,
   "review_queue": [
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000004BTqnUAG",
-      "title": "令和８年度在宅医療現場における防犯機器等導入支援事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004BTqnUAG",
-      "deadline": "2026-12-19T00:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
     {
       "source_file": "jgrants-discovery.json",
       "id": "a0WJ200000CDa1bMAD",
@@ -1408,6 +1388,25 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000004BTqnUAG",
+      "title": "令和８年度在宅医療現場における防犯機器等導入支援事業",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004BTqnUAG",
+      "deadline": "2026-12-19T00:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
