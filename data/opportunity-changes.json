@@ -1,233 +1,38 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T22:58:18+00:00",
-  "events_count": 30,
+  "generated_at": "2026-12-19T06:29:06+00:00",
+  "events_count": 4,
   "events": [
     {
       "type": "removed_from_feed",
       "feed": "jgrants-discovery.json",
-      "key": "id:a0wfq000003wlybuam",
-      "title": "令和８年度　宿泊事業者向け省力化推進事業補助金",
-      "detected_at": "2026-12-18T22:58:18+00:00",
+      "key": "id:a0wfq000004btqnuag",
+      "title": "令和８年度在宅医療現場における防犯機器等導入支援事業",
+      "detected_at": "2026-12-19T06:29:06+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:950002",
-      "title": "ANUNCIO",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:949949",
-      "title": "Bases reguladoras y Convocatoria del sorteo de bonos de consumo local con motivo de la campaña de Navidad «VILLANAVIDAD 2026»",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
+      "type": "removed_from_feed",
       "feed": "spain-discovery.json",
       "key": "id:949887",
       "title": "Resolución publica acuerdo 18 diciembre 2026 Consejo Administración Consorcio de Santiago que modifica acuerdo que aprueban las bases y convocatoria de subvención directa en especie para reconstrucción muro oeste cementerio San Domingos de Bonaval 2026",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:949698",
-      "title": "CONVOCATORIA Y BASES DEL “CONCURSO DEL CARTEL ANUNCIADOR DE LA FERIA DE GANADO DE DOLORES 2027 (FEGADO)”",
-      "detected_at": "2026-12-18T22:58:18+00:00",
+      "detected_at": "2026-12-19T06:29:06+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:949696",
-      "title": "CONVOCATORIA Y BASES DEL CONCURSO DE DECORACIÓN NAVIDEÑA DE BALCONES, FACHADAS Y ESCAPARATES, DOLORES 2026.",
-      "detected_at": "2026-12-18T22:58:18+00:00",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364288",
+      "title": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
+      "detected_at": "2026-12-19T06:29:06+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:949613",
-      "title": "Convocatoria de una beca de colaboración en el área de Derecho Constitucional. Facultad de Derecho de la Universidad de Castilla la Mancha. Año 2027",
-      "detected_at": "2026-12-18T22:58:18+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:949562",
-      "title": "CONVOCATORIA VAL JOGUET 2026",
-      "detected_at": "2026-12-18T22:58:18+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:949499",
-      "title": "BASES ESPECÍFICAS Y CONVOCATORIA PARA LA CAMPAÑA DE DINAMIZACIÓN DEL COMERCIO LOCAL NAVIDAD 2026/2027",
-      "detected_at": "2026-12-18T22:58:18+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:17884competitive_callen",
-      "title": "ProEuropeanValuesAT ReGranting 2027",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:188333prospectsen",
-      "title": "Supporting Peacebuilding, Transitional Justice, Gender Equality and Inclusive Political Leadership initiatives in Ethiopia",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
       "feed": "us-grants-discovery.json",
-      "key": "id:364449",
-      "title": "Medication-Assisted Treatment - Prescription Drug and Opioid Addiction",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364435",
-      "title": "Institute of Education Sciences (IES): National Center for Special Education Research (NCSER): Special Education Evidence Hubs, Assistance Listing Number (ALN) 84.324E",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364434",
-      "title": "Institute of Education Sciences (IES): National Center for Education Research (NCER): Education Evidence Hubs, Assistance Listing Number (ALN) 84.305E",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364451",
-      "title": "Strategic Prevention Framework - Partnerships for Success for Communities/Tribes",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364459",
-      "title": "F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:358036",
-      "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)",
-      "before": {
-        "status": "posted",
-        "deadline": "2027-04-14",
-        "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)"
-      },
-      "after": {
-        "status": "posted",
-        "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)"
-      },
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364458",
-      "title": "BJA FY 2026 Veterans Treatment Court Training and Technical Assistance Program",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364454",
-      "title": "Grants to Expand Substance Use Disorder Treatment Capacity in Adult and Family Treatment Drug Courts",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364453",
-      "title": "Targeted Capacity Expansion &ndash; Treatment and Recovery",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364456",
-      "title": "Preventing Drug Overdoses: Community Prevention and Response",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364452",
-      "title": "Strategic Prevention Framework - Partnerships for Success for States",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364448",
-      "title": "Comprehensive Opioid Recovery Centers",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364450",
-      "title": "Sober Truth on Preventing Underage Drinking Act Grants",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364455",
-      "title": "EARLY STAGE INNOVATIONS SMALLSAT TECHNOLOGY PARTNERSHIPS (ESI26-STP)",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364431",
-      "title": "2028 Summer Olympics and Paralympics (2028 Olympic Games) Games Grant Program",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "ukri-discovery.json",
-      "key": "fallback:95f8dee1efa9f41ea24451ac1ed9e112add0889b61f63b8a4ef50dea8893cc5b",
-      "title": "Tackle group-based child sexual exploitation and abuse",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "ukri-discovery.json",
-      "key": "fallback:087e7b93c1449c5173416cabdd63f1e4587dbf1987a9802bb25ec0130f6e8870",
-      "title": "Expression of interest: Gambling data observatory pathfinder sandpit",
-      "detected_at": "2026-12-18T22:58:18+00:00"
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "ukri-discovery.json",
-      "key": "fallback:2af03669ef4c6a8073a1b01763b44ed91b824cb6a1ef451d2cbc56ddf421fa02",
-      "title": "Astronomy solar and planetary small awards 2027",
-      "detected_at": "2026-12-18T22:58:18+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "ukri-discovery.json",
-      "key": "fallback:442a6b347c02692d68e2795c2ccca9c511e956333be443d9bec4d96e9a8d90a9",
-      "title": "Astronomy observation and theory small awards 2027",
-      "detected_at": "2026-12-18T22:58:18+00:00",
+      "key": "id:364440",
+      "title": "Fire Science Innovations through Research and Education (FIRE)",
+      "detected_at": "2026-12-19T06:29:06+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],

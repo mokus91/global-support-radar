@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-19T05:42:48.227049+00:00",
+  "generated_at": "2026-12-19T06:29:06.765454+00:00",
   "feeds_checked": 18,
-  "records_checked": 2213,
-  "expired_deadlines": 2,
+  "records_checked": 2209,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2018,
+  "unverified_status": 2016,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 192,
-    "official_listing_candidate": 1933,
+    "api_window_candidate": 191,
+    "official_listing_candidate": 1931,
     "unverified": 85,
-    "other": 3
+    "other": 2
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 191,
-    "needs_verification": 2019,
-    "expired_or_closed": 3
+    "needs_verification": 2017,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 192,
+      "records": 191,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 192,
+      "api_window_candidates": 191,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 3,
+      "records": 2,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -119,11 +119,11 @@
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1345,
+      "records": 1343,
       "procurement_candidates": 0,
-      "unverified": 1345,
+      "unverified": 1343,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1345,
+      "official_listing_candidates": 1343,
       "historical_archive_records": 0
     },
     {
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 192,
+      "records_count": 191,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 3,
+      "records_count": 2,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1345,
+      "records_count": 1343,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "temporarily-unavailable",
+      "status": "checked",
       "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
-      "note": "<urlopen error timed out>"
+      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
     },
     {
       "name": "Worldwide — portal reachability",
@@ -393,12 +393,12 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 192
+      "records": 191
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 3
+      "records": 2
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -408,7 +408,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 796
+      "records": 794
     }
   ],
   "review_queue_count": 50,
@@ -854,6 +854,46 @@
       ]
     },
     {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDK7OMAX",
+      "title": "中小企業の外国人従業員に対する研修等支援助成金（ウクライナ避難民採用企業コース）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDK7OMAX",
+      "deadline": "2027-01-14T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDe4iMAD",
+      "title": "令和8年度 中小企業の外国人従業員に対する研修等支援助成金（一般コース）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDe4iMAD",
+      "deadline": "2027-01-14T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "16821COMPETITIVE_CALLen",
       "title": "European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
@@ -948,26 +988,6 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "949887",
-      "title": "Resolución publica acuerdo 18 diciembre 2026 Consejo Administración Consorcio de Santiago que modifica acuerdo que aprueban las bases y convocatoria de subvención directa en especie para reconstrucción muro oeste cementerio San Domingos de ",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949887",
-      "deadline": "2026-12-31",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1388,25 +1408,6 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000004BTqnUAG",
-      "title": "令和８年度在宅医療現場における防犯機器等導入支援事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004BTqnUAG",
-      "deadline": "2026-12-19T00:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T22:55:44.218077+00:00",
+  "generated_at": "2026-12-19T06:27:27.104724+00:00",
   "source_id": "us-grants-gov",
   "source_url": "https://www.grants.gov/",
   "api_url": "https://api.grants.gov/v1/api/search2",
   "purpose": "Posted and forecasted federal funding opportunities returned by the official public Grants.gov API. Forecasted items are not presented as currently open application windows. Posted status, deadlines, funding amounts and eligibility must be checked on each official detail page; the API search result alone does not verify applicant eligibility.",
-  "total_available": 1345,
-  "records_count": 1345,
+  "total_available": 1343,
+  "records_count": 1343,
   "records": [
     {
       "id": "355824",
@@ -22748,26 +22748,6 @@
       "verification_status": "unverified"
     },
     {
-      "id": "364288",
-      "title": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
-      "identifier": "G27AS00063",
-      "agency": "DOI-USGS1",
-      "open_date": "2026-11-18",
-      "start_date": "2026-11-18",
-      "deadline": "2026-12-18",
-      "country_code": "US",
-      "source_language": "en",
-      "status": "posted",
-      "application_window_status": "posted_status_requires_detail_page_check",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "category_codes": [],
-      "official_url": "https://www.grants.gov/search-results-detail/364288",
-      "source_id": "us-grants-gov",
-      "record_type": "official-api-discovery-candidate",
-      "verification_status": "unverified"
-    },
-    {
       "id": "364280",
       "title": "ROSES 2025: D.11 U.S. Contributions to Ariel Preparatory Science",
       "identifier": "NNH25ZDA001N-USCAPS",
@@ -26323,26 +26303,6 @@
       "amount_verified": false,
       "category_codes": [],
       "official_url": "https://www.grants.gov/search-results-detail/364432",
-      "source_id": "us-grants-gov",
-      "record_type": "official-api-discovery-candidate",
-      "verification_status": "unverified"
-    },
-    {
-      "id": "364440",
-      "title": "Fire Science Innovations through Research and Education (FIRE)",
-      "identifier": "PD-25-345Y",
-      "agency": "NSF",
-      "open_date": "2026-12-17",
-      "start_date": "2026-12-17",
-      "deadline": null,
-      "country_code": "US",
-      "source_language": "en",
-      "status": "posted",
-      "application_window_status": "posted_status_requires_detail_page_check",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "category_codes": [],
-      "official_url": "https://www.grants.gov/search-results-detail/364440",
       "source_id": "us-grants-gov",
       "record_type": "official-api-discovery-candidate",
       "verification_status": "unverified"

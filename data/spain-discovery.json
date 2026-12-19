@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T22:54:26.418004+00:00",
+  "generated_at": "2026-12-19T06:26:07.365935+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 3,
+  "records_count": 2,
   "query_errors": [],
   "records": [
     {
@@ -71,42 +71,6 @@
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949949",
       "application_url": null,
       "legal_bases_url": "https://sede.villafrancadelosbarros.es/portal/noEstatica.do?opc_id=268&ent_id=49&idioma=1",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "949887",
-      "country_code": "ES",
-      "title_original": "Resolución publica acuerdo 18 diciembre 2026 Consejo Administración Consorcio de Santiago que modifica acuerdo que aprueban las bases y convocatoria de subvención directa en especie para reconstrucción muro oeste cementerio San Domingos de Bonaval 2026",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "ESTADO · MINISTERIO DE HACIENDA · CONSORCIO DE LA CIUDAD DE SANTIAGO DE COMPOSTELA",
-      "regions": [
-        "ES111 - A Coruña"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Cultura",
-      "start_date": "2026-12-18",
-      "deadline": "2026-12-31",
-      "indefinite_open": false,
-      "total_call_budget": 969500,
-      "total_call_budget_original": 969500,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "all"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949887",
-      "application_url": "https://www.consorciodesantiago.gob.es/",
-      "legal_bases_url": "https://www.consorciodesantiago.org/sites/default/files/downloads/attached/%5Bcurrent-date%3Acustom%3AY%5D/%5Bcurrent-date%3Acustom%3Am%5D/Resol%20gerencia%20modif%20ACUERDO%20MURO%20BONAVAL%20-%20SEFYCU%207529942_0.pdf",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
