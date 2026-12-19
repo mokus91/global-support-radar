@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:25:35.220776+00:00",
+  "generated_at": "2026-12-19T13:23:31.776076+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
   "discovered_datasets_count": 188,
@@ -112,6 +112,14 @@
       "title": "A GÖRÖGORSZÁGI TEIS TELJESÍTMÉNYI ISKOLÁK ELOSZTÁSA (2011–2012)",
       "url": "https://data.gov.gr/dataset/katanomh-8esewn-ypotrofiwn-epidoshs-sta-tei-ths-elladas-2011-12",
       "query": "scholarships",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "A MEZŐGAZDASÁGI GYÓGYSZERÉSZETI ÁRUOSZTÁLYOK NYILVÁNTARTÁSBA VÉTELE FTIÓTIÁBAN",
+      "url": "https://data.gov.gr/dataset/eggrafh-sto-mhtrwo-katasthmatwn-gewrgikwn-farmakwn-pe-f8iwtidas",
+      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -541,14 +549,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Government Consolidated Fund (Annual)",
-      "url": "https://irisapi.nso.gov.mt/nsi_ws/rest/v2/structure/dataflow/MT1/DF_GOV_CONS_FUND_ANNUAL",
-      "query": "government grants",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "GPS Grants 2021",
       "url": "https://data.grandparissud.fr/explore/dataset/subventions-gps-2021/",
       "query": "government grants",
@@ -917,6 +917,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Inventories of subsidies - Woluwe-Saint-Pierre",
+      "url": "https://datastore.brussels/web/data/dataset/501bb958-d10f-44da-a90f-8d0451d8713e",
+      "query": "subsidies",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Inventories of subventions - Koekelberg",
       "url": "https://datastore.brussels/web/data/dataset/ddfd820a-b31d-4970-a12f-68e52b35684c",
       "query": "subsidies",
@@ -1021,14 +1029,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "MIRRI_Subsidies 2022_2023-06-06",
-      "url": "https://data.gov.sk/dataset/mirri-dotacie-2022-2023-06-06",
-      "query": "subsidies",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "MIRRI_Subsidies 2022_2023_interreg hu_en_call list",
       "url": "https://data.gov.sk/dataset/mirri-dotacie-2022-2023-interreg-hu-sk-zoznam-vyziev",
       "query": "subsidies",
@@ -1110,7 +1110,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1118,7 +1118,7 @@
     },
     {
       "title": "Population covered by housing assistance — Gironde",
-      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
+      "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-2",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1229,6 +1229,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Sale of advertising media (€) of Companies",
+      "url": "https://www.ine.pt/xurl/indx/0006845",
+      "query": "public support programmes",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Scholarship Rules",
       "url": "https://dados.gov.pt/datasets/regulamento-de-atribuicao-de-bolsas-de-estudo",
       "query": "scholarships",
@@ -1239,14 +1247,6 @@
     {
       "title": "Scholarship students in health and social training (Feb. 2009)",
       "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_fev_2009/",
-      "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Scholarship students in health and social training (Feb. 2012)",
-      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_fev_2012/",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1373,14 +1373,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Subsidies (calls) - Department of State Support and Technical Assistance for EU Programmes as of 16. 12. 2022",
-      "url": "https://data.gov.sk/dataset/dotacie-vyzvy-odbor-statnych-podpor-a-technickej-pomoci-programov-eu",
-      "query": "public support programmes",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Subsidies (limits) - Department of State Support and Technical Assistance of EU Programmes at 30. 11. 2023",
       "url": "https://data.gov.sk/dataset/dotacie-limity-odbor-statnych-podpor-a-technickej-pomoci-programov-eu-k-30-11-2023",
       "query": "public support programmes",
@@ -1472,6 +1464,14 @@
       "title": "TÁMOGATÁSOK",
       "url": "https://data.gov.gr/dataset/epixorhghseis",
       "query": "government grants",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Undergraduate Scholarship Statistics",
+      "url": "https://data.gov.gr/dataset/statistika-proptychiakon-ypotrofion",
+      "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
