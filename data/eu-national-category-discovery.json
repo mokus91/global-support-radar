@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T17:47:34Z",
+  "generated_at": "2026-12-19T22:19:02Z",
   "source_id": "eu-national-funding-portals",
   "source_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en",
   "scope": "Category-related links discovered on 27 official EU national shared-management funding portals. Results are unverified leads, not confirmed open calls.",
   "portals_total": 27,
   "portals_checked": 18,
-  "records_count": 49,
+  "records_count": 59,
   "records": [
     {
       "id": "eu-dk-business-1",
@@ -258,6 +258,62 @@
       "verification_status": "unverified",
       "status": "unverified-directory-lead",
       "description": "Energy-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
+    },
+    {
+      "id": "eu-ie-housing-1",
+      "country_code": "IE",
+      "country_en": "Ireland",
+      "country_hu": "Írország",
+      "category": "housing",
+      "title": "https://www.eufunds.ie/sligo-students-help-create-new-pollinator-habitat-at-cleveragh-regional-park/",
+      "official_url": "https://www.eufunds.ie/sligo-students-help-create-new-pollinator-habitat-at-cleveragh-regional-park/",
+      "portal_url": "https://www.eufunds.ie/",
+      "publisher": "Official national EU funding portal",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Housing-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
+    },
+    {
+      "id": "eu-ie-employment-1",
+      "country_code": "IE",
+      "country_en": "Ireland",
+      "country_hu": "Írország",
+      "category": "employment",
+      "title": "https://www.eufunds.ie/bitci-employment-fair/",
+      "official_url": "https://www.eufunds.ie/bitci-employment-fair/",
+      "portal_url": "https://www.eufunds.ie/",
+      "publisher": "Official national EU funding portal",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Employment-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
+    },
+    {
+      "id": "eu-ie-housing-2",
+      "country_code": "IE",
+      "country_en": "Ireland",
+      "country_hu": "Írország",
+      "category": "housing",
+      "title": "https://www.eufunds.ie/e34-million-erdf-social-housing-scheme-launched-for-the-northern-and-western-region/",
+      "official_url": "https://www.eufunds.ie/e34-million-erdf-social-housing-scheme-launched-for-the-northern-and-western-region/",
+      "portal_url": "https://www.eufunds.ie/",
+      "publisher": "Official national EU funding portal",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Housing-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
+    },
+    {
+      "id": "eu-ie-education-1",
+      "country_code": "IE",
+      "country_en": "Ireland",
+      "country_hu": "Írország",
+      "category": "education",
+      "title": "EU in our Schools",
+      "official_url": "https://www.eufunds.ie/eu-in-schools/",
+      "portal_url": "https://www.eufunds.ie/",
+      "publisher": "Official national EU funding portal",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Education-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
       "id": "eu-lu-business-1",
@@ -568,6 +624,90 @@
       "description": "Business-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
     },
     {
+      "id": "eu-se-employment-1",
+      "country_code": "SE",
+      "country_en": "Sweden",
+      "country_hu": "Svédország",
+      "category": "employment",
+      "title": "Samarbete mellan länder",
+      "official_url": "https://eufonder.se/eufonder/hittaeufinansiering/omraden/samarbetemellanlander.6417.html",
+      "portal_url": "https://eufonder.se/",
+      "publisher": "Official national EU funding portal",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Employment-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
+    },
+    {
+      "id": "eu-se-transport-1",
+      "country_code": "SE",
+      "country_en": "Sweden",
+      "country_hu": "Svédország",
+      "category": "transport",
+      "title": "Transport och resande",
+      "official_url": "https://eufonder.se/eufonder/hittaeufinansiering/omraden/transportresande.6425.html",
+      "portal_url": "https://eufonder.se/",
+      "publisher": "Official national EU funding portal",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Transport-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
+    },
+    {
+      "id": "eu-se-employment-2",
+      "country_code": "SE",
+      "country_en": "Sweden",
+      "country_hu": "Svédország",
+      "category": "employment",
+      "title": "Samarbetet mellan AMIF och ESF+ tar nästa steg",
+      "official_url": "https://eufonder.se/eufonder/omeufonder/nyheter/nyheter/samarbetetmellanamifochesftarnastasteg.13452.html",
+      "portal_url": "https://eufonder.se/",
+      "publisher": "Official national EU funding portal",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Employment-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
+    },
+    {
+      "id": "eu-se-employment-3",
+      "country_code": "SE",
+      "country_en": "Sweden",
+      "country_hu": "Svédország",
+      "category": "employment",
+      "title": "Nu har arbetet men att förbereda starten inför nästa programperiod 2028-2034 kommit igång och så även för Interreg South Baltic",
+      "official_url": "https://eufonder.se/eufonder/omeufonder/nyheter/nyheter/nuhararbetetmenattforberedastarteninfornastaprogramperiod20282034kommitigangochsaavenforinterregsouthbaltic.13480.html",
+      "portal_url": "https://eufonder.se/",
+      "publisher": "Official national EU funding portal",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Employment-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
+    },
+    {
+      "id": "eu-se-business-1",
+      "country_code": "SE",
+      "country_en": "Sweden",
+      "country_hu": "Svédország",
+      "category": "business",
+      "title": "S:t Olavsleden stärker turismen och samarbetet över gränsen",
+      "official_url": "https://eufonder.se/eufonder/finansieradeprojekt/projekt/projekt/stolavsledenstarkerturismenochsamarbetetovergransen.12816.html",
+      "portal_url": "https://eufonder.se/",
+      "publisher": "Official national EU funding portal",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Business-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
+    },
+    {
+      "id": "eu-se-employment-4",
+      "country_code": "SE",
+      "country_en": "Sweden",
+      "country_hu": "Svédország",
+      "category": "employment",
+      "title": "S:t Olavsleden stärker turismen och samarbetet över gränsen",
+      "official_url": "https://eufonder.se/eufonder/finansieradeprojekt/projekt/projekt/stolavsledenstarkerturismenochsamarbetetovergransen.12816.html",
+      "portal_url": "https://eufonder.se/",
+      "publisher": "Official national EU funding portal",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Employment-related link discovered on the official national EU funding portal. Confirm the programme, opening status, deadline and eligibility on the linked page."
+    },
+    {
       "id": "eu-sk-business-1",
       "country_code": "SK",
       "country_en": "Slovakia",
@@ -704,6 +844,10 @@
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
+      "country_code": "CY",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "country_code": "FR",
       "error": "Remote end closed connection without response"
     },
@@ -726,10 +870,6 @@
     {
       "country_code": "RO",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "country_code": "SE",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
     }
   ]
 }
