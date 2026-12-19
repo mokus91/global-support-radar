@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T12:50:43.280326+00:00",
+  "generated_at": "2026-12-19T12:13:14.687648+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 17,
-  "pending_review": 351,
+  "new_candidates": 26,
+  "pending_review": 377,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 2,
+      "fetched": 3,
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 38,
+      "fetched": 50,
       "status": "ok"
     },
     {
@@ -67,6 +67,433 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "c344d5a53c086b30142f",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Transparency data: Small boat activity in the English Channel",
+      "url": "https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats",
+      "published_at": "2026-12-19T07:16:14+00:00",
+      "summary": "Data on the number of migrants arriving in the UK in small boats and those who were prevented by French authorities from crossing the English Channel.",
+      "matched_keywords": [
+        "grant",
+        "grants"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "fab33a4df91fd9ec2b4e",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Assault at Collins Bay Institution",
+      "url": "https://www.canada.ca/en/correctional-service/news/2026/12/assault-at-collins-bay-institution.html",
+      "published_at": "2026-12-18T21:06:01+00:00",
+      "summary": "On December 17, 2026, a peer support worker on parole was the victim of an assault by an inmate at Collins Bay Institution, a multi-level security federal institution. The peer support worker was attending the institution in a volunteer capacity. They were evaluated by staff members and transported to an outside hospital to receive treatment and have since been discharged.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "9fc32631bcd21676c1d3",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister Metlege Diab to announce federal support for Law Enforcement Hate Crime Training Initiative",
+      "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/minister-metlege-diab-to-announce-federal-support-for-law-enforcement-hate-crime-training-initiative.html",
+      "published_at": "2026-12-18T19:24:57+00:00",
+      "summary": "Members of the media are invited to join the Honourable Lena Metlege Diab, Minister of Immigration, Refugees and Citizenship, on behalf of Gary Anandasangaree, Minister of Public Safety, for an announcement about federal funding to support the Government of Canada’s efforts to keep Canadian communities safe from hate-motivated crimes.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "87044d6a7cbd1dab4279",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada supports search and rescue coordination in Northern Saskatchewan through regional partnership initiative",
+      "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-supports-search-and-rescue-coordination-in-northern-saskatchewan-through-regional-partnership-initiative.html",
+      "published_at": "2026-12-18T18:12:59+00:00",
+      "summary": "Strong partnerships, local leadership and effective coordination are essential to ensuring timely and effective search and rescue (SAR) response in northern and remote communities.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ff4656915ef25bb754f0",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "The Department of National Defence launches request for proposal for major infrastructure upgrades in Inuvik to support NORAD modernization",
+      "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/the-department-of-national-defence-launches-request-for-proposal-for-major-infrastructure-upgrades-in-inuvik-to-support-norad-modernization.html",
+      "published_at": "2026-12-18T18:09:22+00:00",
+      "summary": "Defence Construction Canada, on behalf of the Department of National Defence (DND), is issuing a Request for Proposal (RFP) for major infrastructure improvements at the Canadian Armed Forces' (CAF) Forward Operating Location in Inuvik, Northwest Territories (NT). This is the first major procurement under the North American Aerospace Defense Command (NORAD) Northern Basing Infrastructure (NNBI) project.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1c7d46294c03baaff959",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Backgrounder: Federal government invests in community infrastructure across Ontario",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-federal-government-invests-in-community-infrastructure-across-ontario.html",
+      "published_at": "2026-12-18T18:00:51+00:00",
+      "summary": "The federal government is investing a total of over $6.9 million in five infrastructure projects across Ontario through the Green and Inclusive Community Buildings (GICB) program, the Natural Infrastructure Fund (NIF), and the Rural Transit Solutions Fund (RTSF).",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "83b1e8fe6b4137f2258a",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Federal government invests in community infrastructure across Ontario",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-community-infrastructure-across-ontario.html",
+      "published_at": "2026-12-18T18:00:21+00:00",
+      "summary": "The federal government is investing $6.9 million to support 5 projects to build and strengthen core infrastructure across Ontario. These strategic investments, ranging from recreational spaces to stormwater ponds to critical public transportation, will help build infrastructure that supports trade, economic growth, and growing communities.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "db281aae8c2f7ad65d26",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Backgrounder: Canada and New Brunswick invest in housing-enabling infrastructure in three municipalities across the province",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-new-brunswick-invest-in-housing-enabling-infrastructure-in-three-municipalities-across-the-province.html",
+      "published_at": "2026-12-18T17:45:41+00:00",
+      "summary": "The federal government is investing $3,418,449 through the Canada Housing Infrastructure Fund – Provincial-Territorial Stream to support three housing enabling water and wastewater infrastructure projects across New Brunswick.",
+      "matched_keywords": [
+        "support",
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "2ac0fa96eb8c68393776",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada and New Brunswick invest in housing-enabling infrastructure in three municipalities across the province",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-new-brunswick-invest-in-housing-enabling-infrastructure-in-three-municipalities-across-the-province0.html",
+      "published_at": "2026-12-18T17:45:21+00:00",
+      "summary": "The Government of Canada is using every tool at its disposal, leveraging technology, innovation and partnerships, to build homes at scale.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "e84c6f73db320bb20324",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada and Yukon announce funding to address unsheltered homelessness and encampments",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-yukon-announce-funding-to-address-unsheltered-homelessness-and-encampments.html",
+      "published_at": "2026-12-18T17:43:11+00:00",
+      "summary": "Today, the Governments of Canada and Yukon announced that an agreement to support people experiencing unsheltered homelessness has been signed through the Unsheltered Homelessness and Encampments Initiative (UHEI).",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "447f75abd86b456c4cbb",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Research: Shingles immunisation programme: evaluation reports",
+      "url": "https://www.gov.uk/government/publications/shingles-immunisation-programme-evaluation-reports",
+      "published_at": "2026-12-18T17:15:02+00:00",
+      "summary": "Evaluation of the herpes zoster (shingles) vaccination programme in England: programme years 2023/24, 2024/25 and 2025/26.",
+      "matched_keywords": [
+        "programme",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ddaac1aea1c3528a0fe3",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada invests in new support for Canadian communities during emergencies and natural disasters",
+      "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-invests-in-new-support-for-canadian-communities-during-emergencies-and-natural-disasters.html",
+      "published_at": "2026-12-18T17:02:22+00:00",
+      "summary": "Today, the Honourable Stephen Fuhr, Member of Parliament for Kelowna and Secretary of State (Defence Procurement), on behalf of the Honourable Eleanor Olszewski, Minister of Emergency Management and Community Resilience and Minister responsible for Prairies Economic Development Canada, announced over $3 million in capacity-building funding to The Salvation Army through the Humanitarian Workforce Program.",
+      "matched_keywords": [
+        "support",
+        "funding",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "9d83e309e6133c367ea3",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Promotional material: Make Things Right: campaign toolkit",
+      "url": "https://www.gov.uk/government/publications/make-things-right-creative-assets",
+      "published_at": "2026-12-18T16:54:45+00:00",
+      "summary": "Campaign materials to download and use to support the campaign.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "b7f61105f35933127191",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada invests close to $2.9 million to pave the way for Nipissing University to expand and create new programing",
+      "url": "https://www.canada.ca/en/fednor/news/2026/12/government-of-canada-invests-close-to-29-million-to-pave-the-way-for-nipissing-university-to-expand-and-create-new-programing.html",
+      "published_at": "2026-12-18T16:41:57+00:00",
+      "summary": "Pauline Rochefort, Parliamentary Secretary to the Secretary of State (Rural Development), and Member of Parliament for Nipissing-Timiskaming, announced a Government of Canada investment of $2,880,000 to support Nipissing University in its efforts to establish a new Bachelor of Community Planning program. The announcement was made on behalf of the Honourable Patty Hajdu, Minister of Jobs and Families and Minister responsible for FedNor.",
+      "matched_keywords": [
+        "support",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "6005315058f0386b3e76",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada announces DNA testing pilot to combat poultry import fraud and support Canadian producers",
+      "url": "https://www.canada.ca/en/food-inspection-agency/news/2026/12/government-of-canada-announces-dna-testing-pilot-to-combat-poultry-import-fraud-and-support-canadian-producers.html",
+      "published_at": "2026-12-18T16:36:43+00:00",
+      "summary": "The Government of Canada is taking action to combat misdeclared poultry at the border, protect Canadian producers from inequitable competition, and strengthen the integrity of Canada’s import control system.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "751873815d92314f07ae",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada strengthening supports for Alberta entrepreneurs and businesses to advance innovation and enter new markets",
+      "url": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-strengthening-supports-for-alberta-entrepreneurs-and-businesses-to-advance-innovation-and-enter-new-markets.html",
+      "published_at": "2026-12-18T16:18:52+00:00",
+      "summary": "PrairiesCan investments will help Alberta entrepreneurs and businesses access quality programming and information they need to grow.",
+      "matched_keywords": [
+        "support",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "c2ecb3e0aca1e910b44a",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Backgrounder: Government of Canada strengthening supports for Alberta entrepreneurs and businesses to advance innovation and enter new markets",
+      "url": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/backgrounder-government-of-canada-strengthening-supports-for-alberta-entrepreneurs-and-businesses-to-advance-innovation-and-enter-new-markets.html",
+      "published_at": "2026-12-18T16:18:43+00:00",
+      "summary": "Today, Corey Hogan, Parliamentary Secretary to the Minister of Energy and Natural Resources and Member of Parliament for Calgary Confederation, announced $4,211,076 in federal investment for five projects in Alberta",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "f5d697d1b7427c8a2e5f",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Building Canada strong by investing in the Courtright Wastewater Treatment Plant expansion",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-courtright-wastewater-treatment-plant-expansion.html",
+      "published_at": "2026-12-18T16:17:12+00:00",
+      "summary": "Building a strong Canada starts with investing in the modern and reliable infrastructure that makes it possible to increase housing supply and create resilient communities.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "f0cea4ef9fb0e0cb32ca",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Statement on International Migrants Day",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/12/statement-on-international-migrants-day.html",
+      "published_at": "2026-12-18T16:04:00+00:00",
+      "summary": "“Here in Canada and around the world, migration shapes lives, families and communities in countless ways. For many people, leaving home isn’t a choice they make freely, but an imperative arising from conflict, persecution or crisis. For others, immigrating to another country offers a chance to reunite with loved ones, pursue new opportunities or build a better future. Whatever the motivation for their journey, migrants bring valuable skills, experience and perspectives to the countries where they settle and make valuable contributions to our economies and society.\"",
+      "matched_keywords": [
+        "grant",
+        "grants"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ba258525d341dc62b197",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada recognizes six new designations of national historic significance",
+      "url": "https://www.canada.ca/en/parks-canada/news/2026/12/government-of-canada-recognizes-six-new-designations-of-national-historic-significance.html",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "summary": "Today, the Honourable Julie Dabrusin, Minister of the Environment, Climate Change and Nature, announced six designations of national historic significance under Parks Canada’s National Program of Historical Commemoration.",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "7e3090a3fef3b3f1f508",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Crust Craft rises to new heights in Alberta",
+      "url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/crust-craft-rises-to-new-heights-in-alberta.html",
+      "published_at": "2026-12-18T14:57:19+00:00",
+      "summary": "Federal and provincial funding will help Crust Craft expand in Edmonton, create jobs and increase demand for Alberta wheat and canola.",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "cf05e9dbfe5e33e52ee8",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada and Newfoundland and Labrador invest in water and wastewater infrastructure to support more housing in Conception Bay South",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-newfoundland-and-labrador-invest-in-water-and-wastewater-infrastructure-to-support-more-housing-in-conception-bay-south.html",
+      "published_at": "2026-12-18T14:45:00+00:00",
+      "summary": "The Government of Canada is using every tool at its disposal, leveraging technology, innovation and partnerships, to build homes at scale.",
+      "matched_keywords": [
+        "support",
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "1455dfa6e26466be0c17",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "G7 Finance Ministers final meeting of the year takes aim at global imbalances, economic impacts of Middle East conflict, and reaffirms unwavering support of Ukraine",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/g7-finance-ministers-final-meeting-of-the-year-takes-aim-at-global-imbalances-economic-impacts-of-middle-east-conflict-and-reaffirms-unwavering-sup.html",
+      "published_at": "2026-12-18T14:30:48+00:00",
+      "summary": "On December 17, 2026, the Honourable François-Philippe Champagne, Minister of Finance and National Revenue, participated in a virtual meeting of G7 Finance Ministers.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "ad73d4623cb181746b98",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "More homes, lower costs and stronger communities: Canada’s government delivers on housing in 2026",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/more-homes-lower-costs-and-stronger-communities-canadas-government-delivers-on-housing-in-2026.html",
+      "published_at": "2026-12-18T14:30:38+00:00",
+      "summary": "Canada's government continues to ramp up action to make housing more affordable - from building, financing and protecting affordable homes, to cutting the cost of construction, to investing in the infrastructure that unlocks more housing. And after decades of housing costs escalating, there are significant signs of progress. This December rents in Canada came down for the 26th month in a row and independent housing market indicators point to improving affordability across Canada.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "64dea3680ffc04ea1713",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "The Government of Canada invests $74.5 million to support trade diversification and unlock private sector investments",
+      "url": "https://www.canada.ca/en/transport-canada/news/2026/12/the-government-of-canada-invests-745-million-to-support-trade-diversification-and-unlock-private-sector-investments.html",
+      "published_at": "2026-12-18T14:08:40+00:00",
+      "summary": "Today, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons announced an investment of up to $74.5 million through the Trade Diversification Corridors Fund to support the CorridorLink project, in partnership with CentrePort Canada Inc. This investment will help build an inland logistics hub that connects road and rail networks, making it easier to move goods and make better use of existing transportation infrastructure.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "47d14148ca71e44cebeb",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada invests in the future of green steel and strengthens its leadership in critical minerals processing",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-invests-in-the-future-of-green-steel-and-strengthens-its-leadership-in-critical-minerals-processing.html",
+      "published_at": "2026-12-18T13:40:58+00:00",
+      "summary": "Today, the Honourable Mélanie Joly, Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions, announced a $125 million investment in ArcelorMittal Mining Canada to support its expansion through a new pellet grinding, screening and filtration system at the company’s facility in Port-Cartier.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "f87a042cc69c34f7fab7",
       "country_code": "GB",
