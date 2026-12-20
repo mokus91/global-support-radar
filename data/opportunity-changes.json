@@ -1,15 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T13:37:08+00:00",
-  "events_count": 1,
-  "events": [
-    {
-      "type": "new",
-      "feed": "jgrants-discovery.json",
-      "key": "id:a0wfq000004btqnuag",
-      "title": "令和８年度在宅医療現場における防犯機器等導入支援事業",
-      "detected_at": "2026-12-20T13:37:08+00:00"
-    }
-  ],
+  "generated_at": "2026-12-20T22:38:16+00:00",
+  "events_count": 0,
+  "events": [],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."
 }
