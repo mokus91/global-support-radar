@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-20T05:38:28.464125+00:00",
+  "generated_at": "2026-12-20T06:39:51.980182+00:00",
   "feeds_checked": 18,
-  "records_checked": 2208,
+  "records_checked": 2207,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2015,
+  "unverified_status": 2014,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 191,
-    "official_listing_candidate": 1931,
+    "official_listing_candidate": 1930,
     "unverified": 84,
     "other": 2
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 191,
-    "needs_verification": 2016,
+    "needs_verification": 2015,
     "expired_or_closed": 1
   },
   "verification_dimensions": {
@@ -119,11 +119,11 @@
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1343,
+      "records": 1342,
       "procurement_candidates": 0,
-      "unverified": 1343,
+      "unverified": 1342,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1343,
+      "official_listing_candidates": 1342,
       "historical_archive_records": 0
     },
     {
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1343,
+      "records_count": 1342,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -408,7 +408,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 794
+      "records": 793
     }
   ],
   "review_queue_count": 50,
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 32,
+  "diagnostic_missing_urls": 42,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-19T22:17:02+00:00",
+  "checked_at": "2026-12-20T06:33:57+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 32,
+    "connection_error": 42,
     "http_error": 9,
     "not_found": 4,
-    "reachable": 239,
-    "restricted": 29
+    "reachable": 230,
+    "restricted": 28
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -168,9 +168,8 @@
     },
     {
       "id": "ca-business-support",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://ised-isde.canada.ca/site/ised/en/supports-for-business"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "ca-grants",
@@ -198,8 +197,8 @@
     },
     {
       "id": "cl-fondos-gob",
-      "status": "restricted",
-      "http_status": 403,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://fondos.gob.cl/"
     },
     {
@@ -252,13 +251,13 @@
     {
       "id": "cy-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 202,
       "final_url": "https://eufunds.com.cy/"
     },
     {
       "id": "eu-national-funds-cy",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 202,
       "final_url": "https://eufunds.com.cy/"
     },
     {
@@ -283,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=74566c97-d0cb-4f90-9e4c-374c74a61e1a&ssb=95413269587&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=1e0b48a8-dxzy-412e-ac83-3a8867566794&ssk=botmanager_support@radware.com&ssm=61482713017379405101940318272946&ssn=ab3725c08b86c308114e44f24ad887bb8b01bcda9697-d1a8-48a8-9e0906&sso=a4c3dfda-b40a278a32d5e547e7c573495e6bd4331b76c594fea9ca67&ssp=96211182651797701057179776928838655&ssq=84794641853029122360818530579802119331307&ssr=MjAuMjkuMjkuMjg=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiY2RhOTY5Ny1kMWE4LTQ4YTgtOWZkYS1iNDBhMjc4YTMyZDUxLTE3OTc3MTg1MzAxMTgwLTAwMmI1YjI0YWRmMmZjOTBmZmExMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUiLCJ1em14IjoiN2ZjMDAwZWM2YmFhN2QtODI1MC00NmNiLWFiZWMtYWUzYTY2ZjZkNjEyMS0xNzk3NzE4NTMwMTE4MC0wMTJlZjY1ZTE0ODhhMjY4YWI2MTAifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=b656651c-3d8e-4ba0-9fab-26ea5e2a395b&ssb=49987292246&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=4889dca6-dxzy-4f09-9a35-14a2f7220047&ssk=botmanager_support@radware.com&ssm=43543260212521672103642036083858&ssn=211e933d3b8ef513c04265c55b38a91203743ed07f05-9c9f-409f-9198ab&sso=090f3fef-75d039b31dba62346295d482a7de3790caec273fc0f8ecbb&ssp=21230846561797701393179776612239900&ssq=81270294830662368650348306526107578406406&ssr=MzQuMjIzLjE1OC44OQ==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZDI1MGFkNDgtODEwNS00NTRmLWJmNzMtYzY4YjExZTVhYTc3MS0xNzk3NzQ4MzA2ODA5MC0wMTIzMmNlY2RjOGZlN2MzMjkzMTAiLCJfX3V6bWYiOiI3ZjkwMDAzZWQwN2YwNS05YzlmLTQwOWYtOWZlZi03NWQwMzliMzFkYmExLTE3OTc3NDgzMDY4MDkwLTAwMjlkY2Y4MWVhMWNjOTdiMWIxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -528,7 +527,7 @@
     {
       "id": "hk-bud-fund",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.bud.hkpc.org/"
     },
     {
@@ -695,21 +694,18 @@
     },
     {
       "id": "kr-bizinfo-sme-support-database",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?null"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "kr-global-startup-commercialization-2026",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://mss.go.kr/site/eng/ex/bbs/View.do?bcIdx=1066324&cbIdx=244"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "kr-gov24-benefits",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://plus.gov.kr/portal/benefitV2/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "kw-national-fund-sme",
@@ -933,7 +929,7 @@
     {
       "id": "np-social-security-allowance",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
     },
     {
@@ -1277,15 +1273,13 @@
     },
     {
       "id": "national-tr-all-2",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://yatirimadestek.gov.tr/searchsupport"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "national-tr-business-1",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.kosgeb.gov.tr/site/tr/ulusaldestekler/destekkategorileri"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "tw-siir-grant",
@@ -1401,15 +1395,13 @@
     },
     {
       "id": "za-sassa",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://services.sassa.gov.za/portal/r/sassa/sassa/home"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "za-sassa-services",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://services.sassa.gov.za/portal/r/sassa/sassa/home"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "za-sedfa",
@@ -1464,9 +1456,8 @@
     },
     {
       "id": "bw-lemang-dijo-crop-input-grant-2026",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.ndb.bw/lemang-dijo/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "na-sme-fund-prosme-upcoming-calls-2026",
@@ -1547,9 +1538,8 @@
     },
     {
       "id": "it-family-department",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://famiglia.governo.it/it/politiche-e-attivita/finanziamenti-avvisi-e-bandi/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "it-cliclavoro",
@@ -1560,7 +1550,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1608,19 +1598,19 @@
     {
       "id": "pl-gov-family-benefits",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-benefits"
     },
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
       "id": "pl-social-assistance",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/gov/skorzystaj-z-pomocy-spolecznej"
     },
     {

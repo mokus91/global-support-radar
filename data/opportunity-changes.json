@@ -1,7 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T22:21:40+00:00",
-  "events_count": 0,
-  "events": [],
+  "generated_at": "2026-12-20T06:39:51+00:00",
+  "events_count": 1,
+  "events": [
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:358036",
+      "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)",
+      "detected_at": "2026-12-20T06:39:51+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    }
+  ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."
 }
