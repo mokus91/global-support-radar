@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T12:21:56.460366+00:00",
+  "generated_at": "2026-12-21T15:27:40.814936+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 1,
-  "pending_review": 378,
+  "new_candidates": 3,
+  "pending_review": 381,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 3,
+      "fetched": 1,
       "status": "ok"
     },
     {
@@ -67,6 +67,57 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "46e7800b6e15d6753d7d",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Thurso Hosts Graduation of New Recruits to CNC",
+      "url": "https://www.gov.uk/government/news/thurso-hosts-graduation-of-new-recruits-to-cnc",
+      "published_at": "2026-12-21T15:16:28+00:00",
+      "summary": "Six new Civil Nuclear Constabulary (CNC) officers graduated as Authorised Firearms Officers (AFOs) from the Initial Foundation Programme on Friday 18 December.",
+      "matched_keywords": [
+        "programme",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "b58314770c408774767f",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government of Canada invests in hate-crime training for Atlantic region police services",
+      "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-invests-in-hate-crime-training-for-atlantic-region-police-services.html",
+      "published_at": "2026-12-21T15:07:36+00:00",
+      "summary": "Today, the Honourable Lena Metlege Diab, Minister of Immigration, Refugees and Citizenship of Canada, announced $708,000 in funding for the Halifax Regional Police (HRP) to support police services in Atlantic Canada to identify, investigate, and respond to hate-motivated crimes.",
+      "matched_keywords": [
+        "support",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "e2b0cb57307819d9562e",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Now accepting project funding applications under the Zero Emission Transit Fund",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/now-accepting-project-funding-applications-under-the-zero-emission-transit-fund.html",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "summary": "Today, the Honourable Gregor Robertson, Minister of Housing and Infrastructure and Minister responsible for Pacific Economic Development Canada, announced the launch of up to $1 billion in funding for transit operators under the Canada Public Transit Fund’s (CPTF) Zero Emission Transit Fund (ZETF). The application period for project submissions is now open and funding is currently available under ZETF’s two streams for both Planning and Capital Projects.",
+      "matched_keywords": [
+        "funding",
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "91626627323175b35a8e",
       "country_code": "GB",
