@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-20T22:33:01+00:00",
+  "checked_at": "2026-12-21T07:22:25+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 39,
-    "http_error": 8,
-    "not_found": 4,
-    "reachable": 233,
+    "connection_error": 32,
+    "http_error": 9,
+    "not_found": 5,
+    "reachable": 238,
     "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -42,9 +42,8 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.moet.gov.ae/en/national-programme"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -133,23 +132,27 @@
     },
     {
       "id": "br-bolsa-familia-2026",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/pt-br/servicos/receber-o-bolsa-familia"
     },
     {
       "id": "br-cadastro-unico-programmes",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/cadastro-unico"
     },
     {
       "id": "br-fomento-rural",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/acesso-a-alimentos-e-a-agua/programa-fomento-rural"
     },
     {
       "id": "br-social-programmes",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas"
     },
     {
       "id": "bw-poverty-eradication-enterprise-support",
@@ -279,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=8f4631ae-6d03-4ad5-8503-52bd56996423&ssb=30075294814&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=d0bcd601-dxzy-40aa-8097-8e616adff9e1&ssk=botmanager_support@radware.com&ssm=10752591686829008107740312038315&ssn=9502fcecec22f3f60ab511672a5beae713ba58518d45-adfb-4fb9-9a9839&sso=8aa79220-98dd669620be8031a9fbed44047fcbbd169531f31bde348e&ssp=16143994191797884086179787481522574&ssq=65027090588208802181905882312929336172920&ssr=MjAuOTkuMjM4LjEwMw==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1ODUxOGQ0NS1hZGZiLTRmYjktOTIyMC05OGRkNjY5NjIwYmUxLTE3OTc4MDU4ODI3ODEwLTAwMjlkNjlkYjZmMmM4NjcxNTIxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUiLCJ1em14IjoiN2ZjMDAwZjcwZTJkNDgtNDczOC00OWUxLTkyZDgtMjQwN2U5ODg2NDAzMS0xNzk3ODA1ODgyNzgxMC0wMTI3NGJjNGNhOWRjYTc5MTdkMTAifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=11819c52-a86a-492e-8dc1-5b7633212003&ssb=60628231725&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=e0b6b4fe-dxzy-467c-be3f-2d89671e41e2&ssk=botmanager_support@radware.com&ssm=83620600852214824101105960052267&ssn=bbf4d1f5b8cbc9662ea8327906aa3e615d7bb4bb13d9-687e-433e-adffa9&sso=d5dfe8eb-219481cf2f614e6facee54c74342f7d7abdef43fae693fdc&ssp=66377112451797845321179781853267983&ssq=83534433765135321702837651444287201450579&ssr=MjAuNTkuMjE5LjQx&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiNGJiMTNkOS02ODdlLTQzM2UtYThlYi0yMTk0ODFjZjJmNjExLTE3OTc4Mzc2NTE0NzYwLTAwMjk1ZDVlODZhYWMxN2E1MTkxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUiLCJ1em14IjoiN2ZjMDAwMjk0YjU1OGMtZmY0NS00MGQ2LWI1ZjctMjkxOWQxODg4MzBjMS0xNzk3ODM3NjUxNDc2MC0wMTM4ZWNlN2RhNzkzMTZiODlkMTAifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -353,8 +356,9 @@
     },
     {
       "id": "eu-access-finance",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "http_error",
+      "http_status": 500,
+      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
     },
     {
       "id": "eu-funding-guide",
@@ -370,8 +374,8 @@
     },
     {
       "id": "eu-national-single-portals",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "restricted",
+      "http_status": 429,
       "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
@@ -518,9 +522,8 @@
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr/"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "hk-bud-fund",
@@ -692,18 +695,21 @@
     },
     {
       "id": "kr-bizinfo-sme-support-database",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?null"
     },
     {
       "id": "kr-global-startup-commercialization-2026",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://mss.go.kr/site/eng/ex/bbs/View.do?bcIdx=1066324&cbIdx=244"
     },
     {
       "id": "kr-gov24-benefits",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://plus.gov.kr/portal/benefitV2/"
     },
     {
       "id": "kw-national-fund-sme",
@@ -1458,8 +1464,9 @@
     },
     {
       "id": "bw-lemang-dijo-crop-input-grant-2026",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.ndb.bw/lemang-dijo/"
     },
     {
       "id": "na-sme-fund-prosme-upcoming-calls-2026",
@@ -1607,7 +1614,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
@@ -1774,8 +1781,8 @@
     },
     {
       "id": "dk-energy",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "not_found",
+      "http_status": 404,
       "final_url": "https://ens.dk/en"
     },
     {

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T22:33:55.096352+00:00",
+  "generated_at": "2026-12-21T07:23:17.509892+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 2,
+  "records_count": 3,
   "query_errors": [],
   "records": [
     {
@@ -71,6 +71,43 @@
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949949",
       "application_url": null,
       "legal_bases_url": "https://sede.villafrancadelosbarros.es/portal/noEstatica.do?opc_id=268&ent_id=49&idioma=1",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "949909",
+      "country_code": "ES",
+      "title_original": "RESOLUCIÓN de la Vicepresidencia Primera y Conselleria de Vivienda, Empleo, Juventud e Igualdad, por la que se aprueban las bases reguladoras de las ayudas para la movilización de viviendas vacías y fomento del alquiler de vivienda habitual",
+      "coofficial_title": "RESOLUCIÓ de la Vicepresidència Primera i Conselleria de Vivenda, Ocupació, Joventut i Igualtat, per la qual s'aproven les bases reguladores de les ajudes per a la mobilització de vivendes buides i foment del lloguer de vivenda habitual",
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "AUTONOMICA · COMUNITAT VALENCIANA · SECRETARÍA AUTONÓMICA DE VIVIENDA",
+      "regions": [
+        "ES52 - COMUNIDAD VALENCIANA"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Acceso a la vivienda y fomento de la edificación",
+      "start_date": "2026-12-21",
+      "deadline": "2027-03-01",
+      "indefinite_open": false,
+      "total_call_budget": 1000000,
+      "total_call_budget_original": 1000000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "housing",
+        "employment"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949909",
+      "application_url": "https://sede.gva.es/es/",
+      "legal_bases_url": "https://sede.gva.es/proc116072",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

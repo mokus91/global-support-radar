@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T06:18:04.577510+00:00",
+  "generated_at": "2026-12-21T07:27:16.356225+00:00",
   "feeds_checked": 18,
-  "records_checked": 2209,
+  "records_checked": 2212,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
@@ -10,15 +10,15 @@
   "unverified_status": 2015,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 192,
+    "api_window_candidate": 194,
     "official_listing_candidate": 1930,
     "unverified": 85,
-    "other": 2
+    "other": 3
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 192,
-    "needs_verification": 2016,
+    "likely_available": 194,
+    "needs_verification": 2017,
     "expired_or_closed": 1
   },
   "verification_dimensions": {
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 192,
+      "records": 194,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 192,
+      "api_window_candidates": 194,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 2,
+      "records": 3,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 192,
+      "records_count": 194,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 2,
+      "records_count": 3,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -393,12 +393,12 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 192
+      "records": 194
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 2
+      "records": 3
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -775,6 +775,26 @@
     },
     {
       "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDWZ9MAP",
+      "title": "令和７年度補正予算　商用車等の電動化促進事業",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDWZ9MAP",
+      "deadline": "2026-12-31T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
       "id": "a0WJ200000CDaTCMA1",
       "title": "令和８年_設備投資_事業化状況報告",
       "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDaTCMA1",
@@ -858,26 +878,6 @@
       "id": "a0WJ200000CDK7NMAX",
       "title": "中小企業の外国人従業員に対する研修等支援助成金（一般コース）",
       "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDK7NMAX",
-      "deadline": "2027-01-14T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDK7OMAX",
-      "title": "中小企業の外国人従業員に対する研修等支援助成金（ウクライナ避難民採用企業コース）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDK7OMAX",
       "deadline": "2027-01-14T14:59:00.000Z",
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
@@ -1420,7 +1420,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 39,
+  "diagnostic_missing_urls": 32,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
