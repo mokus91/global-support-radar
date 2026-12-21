@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:38:16.591920+00:00",
+  "generated_at": "2026-12-21T06:18:04.577510+00:00",
   "feeds_checked": 18,
   "records_checked": 2209,
   "expired_deadlines": 1,
@@ -662,10 +662,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -682,10 +682,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -702,10 +702,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -722,10 +722,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -742,10 +742,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -942,10 +942,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -962,10 +962,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
