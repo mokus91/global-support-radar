@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-21T16:11:54.110668+00:00",
+  "generated_at": "2026-12-21T17:04:58.770793+00:00",
   "feeds_checked": 18,
-  "records_checked": 2212,
+  "records_checked": 2186,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2015,
+  "unverified_status": 1986,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 194,
-    "official_listing_candidate": 1930,
-    "unverified": 85,
-    "other": 3
+    "official_listing_candidate": 1941,
+    "unverified": 45,
+    "other": 6
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 194,
-    "needs_verification": 2017,
-    "expired_or_closed": 1
+    "needs_verification": 1990,
+    "expired_or_closed": 2
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 3,
+      "records": 6,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 558,
+      "records": 563,
       "procurement_candidates": 0,
-      "unverified": 558,
+      "unverified": 563,
       "api_window_candidates": 0,
-      "official_listing_candidates": 558,
+      "official_listing_candidates": 563,
       "historical_archive_records": 0
     },
     {
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 7,
+      "records": 2,
       "procurement_candidates": 0,
-      "unverified": 7,
+      "unverified": 2,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 60,
+      "records": 25,
       "procurement_candidates": 0,
-      "unverified": 60,
+      "unverified": 25,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1342,
+      "records": 1348,
       "procurement_candidates": 0,
-      "unverified": 1342,
+      "unverified": 1348,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1342,
+      "official_listing_candidates": 1348,
       "historical_archive_records": 0
     },
     {
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 3,
+      "records_count": 6,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 558,
+      "records_count": 563,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 7,
+      "records_count": 2,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 60,
+      "records_count": 25,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1342,
+      "records_count": 1348,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "temporarily-unavailable",
+      "status": "checked",
       "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
-      "note": "<urlopen error timed out>"
+      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
     },
     {
       "name": "Worldwide — portal reachability",
@@ -368,12 +368,12 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 7
+      "records": 2
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 60
+      "records": 25
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 324
+      "records": 329
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -398,17 +398,17 @@
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 3
+      "records": 6
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 549
+      "records": 550
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 793
+      "records": 798
     }
   ],
   "review_queue_count": 50,
@@ -895,26 +895,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16821COMPETITIVE_CALLen",
-      "title": "European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48256791",
-      "deadline": "2026-12-21T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "187897PROSPECTSEN",
       "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
       "official_url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187897",
@@ -995,9 +975,9 @@
     },
     {
       "source_file": "spain-discovery.json",
-      "id": "950002",
-      "title": "ANUNCIO",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950002",
+      "id": "950390",
+      "title": "CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ARGENTONA I LA ESCUELA  SANT MIQUEL DEL CROS PARA EL AÑO 2026.",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950390",
       "deadline": "2026-12-31",
       "deadline_state": "upcoming",
       "source_status": "official-api-window-current",
@@ -1088,26 +1068,6 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "949949",
-      "title": "Bases reguladoras y Convocatoria del sorteo de bonos de consumo local con motivo de la campaña de Navidad «VILLANAVIDAD 2026»",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949949",
-      "deadline": "2027-01-02",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1315,6 +1275,26 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
+      "id": "16202COMPETITIVE_CALLen",
+      "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027 – Universidad Rey Juan Carlos (URJC)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
+      "deadline": "2027-01-11T23:59:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
       "id": "16641COMPETITIVE_CALLen",
       "title": "Innovation Validation Call 2027",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939726",
@@ -1412,6 +1392,25 @@
       "missing_details": [
         "eligibility"
       ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16821COMPETITIVE_CALLen",
+      "title": "European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48256791",
+      "deadline": "2026-12-21T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
     }
   ],
   "non_opportunity_records": 5,
@@ -1420,7 +1419,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 4000,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 32,
+  "diagnostic_missing_urls": 50,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
