@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T15:27:40.814936+00:00",
+  "generated_at": "2026-12-22T14:07:33.646641+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 3,
-  "pending_review": 381,
+  "new_candidates": 4,
+  "pending_review": 385,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 50,
+      "fetched": 45,
       "status": "ok"
     },
     {
@@ -67,6 +67,72 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "f7740ebe7c3ddffdaf09",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Choose agents for Making Tax Digital for Income Tax",
+      "url": "https://www.gov.uk/guidance/choose-agents-for-making-tax-digital-for-income-tax",
+      "published_at": "2026-12-22T13:30:29+00:00",
+      "summary": "How main and supporting agents can help sole traders and landlords manage Making Tax Digital for Income Tax.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "5588fc191ee0ffda35e4",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Backgrounder: Canada invests in community infrastructure",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-canada-invests-in-community-infrastructure.html",
+      "published_at": "2026-12-21T21:49:20+00:00",
+      "summary": "The federal government is investing $69,102,979 through the Disaster Mitigation and Adaption Fund (DMAF), the Natural Infrastructure Fund (NIF), the Rural Transit Solutions Fund (RTSF), the Active Transportation Fund (ATF) and the Green Infrastructure Stream (GIS) of the Investing in Canada Infrastructure Program (ICIP), to support 12 infrastructure projects across Saskatchewan.",
+      "matched_keywords": [
+        "support",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "abfe68b368f65ac0f518",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Improving active transportation and rural transit in Manitoba",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/improving-active-transportation-and-rural-transit-in-manitoba.html",
+      "published_at": "2026-12-21T19:00:50+00:00",
+      "summary": "Communities across Manitoba will benefit from expanded rural transit options and safer active transportation infrastructure through four projects supported by a combined federal investment of over $5 million through the Active Transportation Fund (ATF) and the Rural Transit Solutions Fund (RTSF).",
+      "matched_keywords": [
+        "benefit",
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "f6bec1ccd194db01e29c",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html",
+      "published_at": "2026-12-21T15:30:10+00:00",
+      "summary": "Proposed $200 million investment would help Canadian quantum companies scale breakthrough technologies and strengthen Canada’s position as a global quantum leader",
+      "matched_keywords": [
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "46e7800b6e15d6753d7d",
       "country_code": "GB",
