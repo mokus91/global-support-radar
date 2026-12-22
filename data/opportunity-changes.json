@@ -1,214 +1,161 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T17:04:58+00:00",
-  "events_count": 26,
+  "generated_at": "2026-12-22T01:37:47+00:00",
+  "events_count": 12,
   "events": [
     {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:950488",
-      "title": "Sostenible (PACES) de la Comunidad Autónoma de Canarias en su MODALIDAD 1.SUBV. elaboración, modificación y desarrollo de los Planes Municipales de Acció",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:950481",
-      "title": "BASES CONVOCATORIA CONCURSO GASTRONÓMICO TAUROTAPAS FITCORIA 2027",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:950477",
-      "title": "BASES CONVOCATORIA CONCURSO ELECCIÓN REINA Y DAMAS DE HONOR FIESTAS DE SAN JUAN DE CORIA 2027",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:950468",
-      "title": "BASES CONVOCATORIA CONCURSO DE CARTELES FIESTAS DE SAN JUAN 2027",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:950465",
-      "title": "SUBVENCIÓNS PREVISTAS NOMINATIVAMENTE NO ORZAMENTO DO CONCELLO DE BAIONA A FAVOR DAS ANPAS",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:950390",
-      "title": "CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ARGENTONA I LA ESCUELA  SANT MIQUEL DEL CROS PARA EL AÑO 2026.",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:950002",
-      "title": "ANUNCIO",
-      "detected_at": "2026-12-21T17:04:58+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:949949",
-      "title": "Bases reguladoras y Convocatoria del sorteo de bonos de consumo local con motivo de la campaña de Navidad «VILLANAVIDAD 2026»",
-      "detected_at": "2026-12-21T17:04:58+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:949909",
-      "title": "RESOLUCIÓN de la Vicepresidencia Primera y Conselleria de Vivienda, Empleo, Juventud e Igualdad, por la que se aprueban las bases reguladoras de las ayudas para la movilización de viviendas vacías y fomento del alquiler de vivienda habitual",
-      "detected_at": "2026-12-21T17:04:58+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "new",
+      "type": "changed",
       "feed": "eu-open-calls-discovery.json",
-      "key": "id:16202competitive_callen",
-      "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027 – Universidad Rey Juan Carlos (URJC)",
-      "detected_at": "2026-12-21T17:04:58+00:00"
+      "key": "id:53044258topicsen",
+      "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
+      "before": {
+        "status": "31094501",
+        "deadline": "2027-05-20T00:00:00.000+0000",
+        "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+      },
+      "after": {
+        "status": "31094502",
+        "deadline": "2027-05-20T00:00:00.000+0000",
+        "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+      },
+      "detected_at": "2026-12-22T01:37:47+00:00"
     },
     {
       "type": "changed",
       "feed": "eu-open-calls-discovery.json",
-      "key": "id:187670prospectsen",
-      "title": "Cross-border Programme North Macedonia - Albania under the Instrument of Pre-accession Assistance (IPA III) allocations for 2024",
+      "key": "id:53044265topicsen",
+      "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
       "before": {
-        "status": "31094502",
-        "deadline": "2027-01-15T11:00:11.000+0000",
-        "title": "Cross-border Programme North Macedonia - Albania under the Instrument of Pre-accession Assistance (IPA III) allocations for 2024"
+        "status": "31094501",
+        "deadline": "2027-05-20T00:00:00.000+0000",
+        "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
       },
       "after": {
         "status": "31094502",
-        "deadline": "2027-01-15T11:00:16.000+0000",
-        "title": "Cross-border Programme North Macedonia - Albania under the Instrument of Pre-accession Assistance (IPA III) allocations for 2024"
+        "deadline": "2027-05-20T00:00:00.000+0000",
+        "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
       },
-      "detected_at": "2026-12-21T17:04:58+00:00"
+      "detected_at": "2026-12-22T01:37:47+00:00"
     },
     {
-      "type": "new",
+      "type": "changed",
       "feed": "eu-open-calls-discovery.json",
-      "key": "id:17606competitive_callen",
-      "title": "NCC-RO Open Call 1 – Financial Support for Initial Cyber Resilience Act Compliance Assessments",
-      "detected_at": "2026-12-21T17:04:58+00:00"
+      "key": "id:53044272topicsen",
+      "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
+      "before": {
+        "status": "31094501",
+        "deadline": "2027-05-20T00:00:00.000+0000",
+        "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+      },
+      "after": {
+        "status": "31094502",
+        "deadline": "2027-05-20T00:00:00.000+0000",
+        "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+      },
+      "detected_at": "2026-12-22T01:37:47+00:00"
     },
     {
-      "type": "new",
+      "type": "changed",
       "feed": "eu-open-calls-discovery.json",
-      "key": "id:17824competitive_callen",
-      "title": "Advanced Materials 2nd Innovation Open Call",
-      "detected_at": "2026-12-21T17:04:58+00:00"
+      "key": "id:53044278topicsen",
+      "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
+      "before": {
+        "status": "31094501",
+        "deadline": "2027-05-20T00:00:00.000+0000",
+        "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+      },
+      "after": {
+        "status": "31094502",
+        "deadline": "2027-05-20T00:00:00.000+0000",
+        "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+      },
+      "detected_at": "2026-12-22T01:37:47+00:00"
     },
     {
-      "type": "new",
+      "type": "changed",
       "feed": "eu-open-calls-discovery.json",
-      "key": "id:187386prospectsen",
-      "title": "Convocatoria de Propuestas México - 2026",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:188325prospectsen",
-      "title": "MK 24 IPA TR 02 26  Alignment of rail policies and their alignment with the EU requirements together with capacity building of national authorities",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:17949competitive_callen",
-      "title": "MANUFACTergy FACTORY TRANSITION - Open Call ",
-      "detected_at": "2026-12-21T17:04:58+00:00"
+      "key": "id:53044304topicsen",
+      "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
+      "before": {
+        "status": "31094501",
+        "deadline": "2027-05-20T00:00:00.000+0000",
+        "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+      },
+      "after": {
+        "status": "31094502",
+        "deadline": "2027-05-20T00:00:00.000+0000",
+        "title": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
+      },
+      "detected_at": "2026-12-22T01:37:47+00:00"
     },
     {
       "type": "removed_from_feed",
       "feed": "eu-open-calls-discovery.json",
-      "key": "id:50139644topicsen",
-      "title": "Supporting the implementation of the Climate-Neutral and Smart Cities Mission",
-      "detected_at": "2026-12-21T17:04:58+00:00",
+      "key": "id:16821competitive_callen",
+      "title": "European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
+      "detected_at": "2026-12-22T01:37:47+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "changed",
       "feed": "us-grants-discovery.json",
-      "key": "id:364459",
-      "title": "F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance",
+      "key": "id:352741",
+      "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
       "before": {
         "status": "posted",
-        "deadline": "2027-02-16",
-        "title": "F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance"
+        "deadline": "2026-12-30",
+        "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research"
       },
       "after": {
         "status": "posted",
-        "deadline": "2027-03-18",
-        "title": "F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance"
+        "deadline": "2027-09-30",
+        "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research"
       },
-      "detected_at": "2026-12-21T17:04:58+00:00"
+      "detected_at": "2026-12-22T01:37:47+00:00"
     },
     {
       "type": "new",
       "feed": "us-grants-discovery.json",
-      "key": "id:364463",
-      "title": "BJA FY 2026 Invited to Apply - Second Chance Act Training and Technical Assistance Program",
-      "detected_at": "2026-12-21T17:04:58+00:00"
+      "key": "id:364394",
+      "title": "U.S. Ambassadors Fund for Cultural Preservation 2027",
+      "detected_at": "2026-12-22T01:37:47+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:363242",
+      "title": "FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program",
+      "before": {
+        "status": "forecasted",
+        "title": "FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-02-19",
+        "title": "FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program"
+      },
+      "detected_at": "2026-12-22T01:37:47+00:00"
     },
     {
       "type": "new",
       "feed": "us-grants-discovery.json",
-      "key": "id:364464",
-      "title": "BJA FY 2026 Invited to Apply- Crime Gun Intelligence Center Training and Technical Assistance Initiative",
-      "detected_at": "2026-12-21T17:04:58+00:00"
+      "key": "id:364469",
+      "title": "Organic Certification Cost Share Program",
+      "detected_at": "2026-12-22T01:37:47+00:00"
     },
     {
       "type": "new",
       "feed": "us-grants-discovery.json",
-      "key": "id:364462",
-      "title": "Information and Planning: Understanding the Capacity of the Aging Network",
-      "detected_at": "2026-12-21T17:04:58+00:00"
+      "key": "id:364468",
+      "title": "Re-thinking Evidence-Based Practice Publications",
+      "detected_at": "2026-12-22T01:37:47+00:00"
     },
     {
       "type": "new",
       "feed": "us-grants-discovery.json",
-      "key": "id:364056",
-      "title": "OJJDP FY 2026 Strategies to Support Children Exposed to Violence",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:363961",
-      "title": "OJJDP FY 2026 Second Chance Act Youth Reentry Program",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364465",
-      "title": "Strategic Inmate Management (SIM): The Administrator&rsquo;s Role Curriculum Revision",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "ukri-discovery.json",
-      "key": "fallback:5f7bdc6dd4c7d2d540d655156cfab6fda5fa4ff4a13e213dfb947029f05033da",
-      "title": "Commercialising Knowledge Assets Fund (CKAF) spring 2027",
-      "detected_at": "2026-12-21T17:04:58+00:00"
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "ukri-discovery.json",
-      "key": "fallback:33660d2067ec6f89274b90523dd4735146182a7f2ba5100e238f2e94ea586352",
-      "title": "AI hardware: Increasing Energy Efficiency strand 2",
-      "detected_at": "2026-12-21T17:04:58+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "key": "id:364470",
+      "title": "Organic Certification Cost Share Program",
+      "detected_at": "2026-12-22T01:37:47+00:00"
     }
   ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T17:01:49Z",
+  "generated_at": "2026-12-22T01:35:42Z",
   "source_id": "eu-national-funding-portals",
   "source_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en",
   "scope": "Agriculture-related links discovered on the 27 official EU national shared-management funding portals. Results are unverified leads, not confirmed open calls.",
   "portals_total": 27,
-  "portals_checked": 15,
-  "records_count": 2,
+  "portals_checked": 18,
+  "records_count": 6,
   "records": [
     {
       "id": "national-agri-dk-1",
@@ -15,6 +15,36 @@
       "title": "EU's Garantifond for Landbruget og Landdistriktsfonden I perioden 2023-2027 udgør tildelingen til den danske CAP-plan 6,425 mia. kr. årligt fra Den Europæiske Garantifond for Landbruget og 566 mio. kr. årligt fra Den Europæiske Landbrugsfond for Udvikling af Landdistrikterne. Dertil kommer særskilte midler til frugt- og grøntsektoren på 57 mio. kr. årligt og til ordningen for biavlsprodukter på 2,2 mio. kr. årligt.",
       "official_url": "https://eufonde.dk/eu-garantifond-for-landbruget-og-landdistriktsfonden",
       "portal_url": "https://eufonde.dk/",
+      "publisher": "Official national EU funding portal",
+      "category": "agriculture",
+      "record_type": "national-agriculture-link-discovery",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Agriculture-related link discovered on the country official EU funding portal. Confirm the current call, eligibility and deadline on the linked page."
+    },
+    {
+      "id": "national-agri-lu-1",
+      "country_code": "LU",
+      "country_en": "Luxembourg",
+      "country_hu": "Luxemburg",
+      "title": "Interreg NWE 2e appel à capitalisation Le 2e appel à projets de capitalisation du programme Interreg North-West Europe (NWE) est désormais ouvert et se clôturera le 20 mai 2027. Cet appel vise les partenariats de projets existants disposant d’une base solide pour mener des activités complément",
+      "official_url": "https://fonds-europeens.public.lu/fr/actualites/interreg/interregnwe/appelproj/20261207interregnwe2eappelacapitalisation.html",
+      "portal_url": "https://fonds-europeens.public.lu/fr.html",
+      "publisher": "Official national EU funding portal",
+      "category": "agriculture",
+      "record_type": "national-agriculture-link-discovery",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Agriculture-related link discovered on the country official EU funding portal. Confirm the current call, eligibility and deadline on the linked page."
+    },
+    {
+      "id": "national-agri-lu-2",
+      "country_code": "LU",
+      "country_en": "Luxembourg",
+      "country_hu": "Luxemburg",
+      "title": "FEADER",
+      "official_url": "https://fonds-europeens.public.lu/fr/fonds-europeens/feader.html",
+      "portal_url": "https://fonds-europeens.public.lu/fr.html",
       "publisher": "Official national EU funding portal",
       "category": "agriculture",
       "record_type": "national-agriculture-link-discovery",
@@ -36,6 +66,36 @@
       "verification_status": "unverified",
       "status": "unverified-directory-lead",
       "description": "Agriculture-related link discovered on the country official EU funding portal. Confirm the current call, eligibility and deadline on the linked page."
+    },
+    {
+      "id": "national-agri-pl-1",
+      "country_code": "PL",
+      "country_en": "Poland",
+      "country_hu": "Lengyelország",
+      "title": "https://funduszeeuropejskie.gov.pl/aktualnosci/razem-jestesmy-bardziej-odporni-podpisalismy-pierwsze-umowy-z-funduszu-bezpieczenstwa-i-obronnosci",
+      "official_url": "https://funduszeeuropejskie.gov.pl/aktualnosci/razem-jestesmy-bardziej-odporni-podpisalismy-pierwsze-umowy-z-funduszu-bezpieczenstwa-i-obronnosci",
+      "portal_url": "https://funduszeeuropejskie.gov.pl/",
+      "publisher": "Official national EU funding portal",
+      "category": "agriculture",
+      "record_type": "national-agriculture-link-discovery",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Agriculture-related link discovered on the country official EU funding portal. Confirm the current call, eligibility and deadline on the linked page."
+    },
+    {
+      "id": "national-agri-sk-1",
+      "country_code": "SK",
+      "country_en": "Slovakia",
+      "country_hu": "Szlovákia",
+      "title": "Integrovaný územný rozvoj",
+      "official_url": "https://eurofondy.gov.sk/program-slovensko/integrovany-uzemny-rozvoj/",
+      "portal_url": "https://www.eurofondy.gov.sk/",
+      "publisher": "Official national EU funding portal",
+      "category": "agriculture",
+      "record_type": "national-agriculture-link-discovery",
+      "verification_status": "unverified",
+      "status": "unverified-directory-lead",
+      "description": "Agriculture-related link discovered on the country official EU funding portal. Confirm the current call, eligibility and deadline on the linked page."
     }
   ],
   "fetch_failures": [
@@ -46,6 +106,10 @@
     {
       "country_code": "BE",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "country_code": "CY",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "country_code": "FR",
@@ -68,24 +132,8 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "country_code": "LU",
-      "error": "HTTP Error 400: Bad Request"
-    },
-    {
-      "country_code": "PL",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "country_code": "RO",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "country_code": "SE",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "country_code": "SK",
-      "error": "<urlopen error timed out>"
     }
   ]
 }
