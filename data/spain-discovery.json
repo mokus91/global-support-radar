@@ -1,40 +1,117 @@
 {
-  "generated_at": "2026-12-22T15:06:09.988641+00:00",
+  "generated_at": "2026-12-22T23:54:54.124074+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 6,
+  "records_count": 5,
   "query_errors": [],
   "records": [
     {
-      "id": "950488",
+      "id": "950969",
       "country_code": "ES",
-      "title_original": "Sostenible (PACES) de la Comunidad Autónoma de Canarias en su MODALIDAD 1.SUBV. elaboración, modificación y desarrollo de los Planes Municipales de Acció",
-      "coofficial_title": null,
+      "title_original": "Convenio entre antiguos alumnos de La Salle y el Ayuntamiento de Zumarraga para la creación de una nueva compañía juvenil de la tamborrada para las fiestas de Zumarraga 2027 y para la producción de vestuario y demás elementos",
+      "coofficial_title": "La salleko ikasle ohien eta Zumarragako Udaleko arteko hitzarmena, 2027ko Zumarragako jaietarako danborradako gazte konpainia berri bat sortzeko eta jantziak eta gainerako elementuak ekoizteko",
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "AUTONOMICA · CANARIAS · CONSEJERÍA DE TRANSICIÓN ECOLÓGICA Y ENERGÍA",
+      "granting_authority": "LOCAL · ZUMARRAGA · AYUNTAMIENTO DE ZUMARRAGA",
       "regions": [
-        "ES70 - CANARIAS"
+        "ES212 - Gipuzkoa"
       ],
       "eligible_beneficiaries_original": [
         "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Otras Prestaciones económicas",
-      "start_date": null,
-      "deadline": null,
-      "indefinite_open": true,
-      "total_call_budget": 65764.58,
-      "total_call_budget_original": 65764.58,
+      "purpose_original": "Cultura",
+      "start_date": "2026-12-21",
+      "deadline": "2027-06-30",
+      "indefinite_open": false,
+      "total_call_budget": 10000,
+      "total_call_budget_original": 10000,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
+        "all"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950969",
+      "application_url": null,
+      "legal_bases_url": "https://www.zumarraga.eus",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "950954",
+      "country_code": "ES",
+      "title_original": "Convocatoria prestaciones de urgencia social, dentro del cada ejercicio economico",
+      "coofficial_title": "Convocatòria prestacions d'urgència social, dins de cada exercici econòmic",
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · SANT JAUME DELS DOMENYS · AYUNTAMIENTO DE SANT JAUME DELS DOMENYS",
+      "regions": [
+        "ES514 - Tarragona"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": "2026-12-01",
+      "deadline": "2027-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 5000,
+      "total_call_budget_original": 5000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "education",
+        "social_support"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950954",
+      "application_url": "https://santjaumedelsdomenys.eadministracio.cat/info.8",
+      "legal_bases_url": "https://santjaumedelsdomenys.eadministracio.cat/transparency/3ed01aa9-c9cb-463f-888c-18f7d4b4b02d/",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "950946",
+      "country_code": "ES",
+      "title_original": "RESOLUCIÓN RECTORAL POR LA QUE SE HACE PUBLICA LA CONVOCATORIA 2027 DE\nAYUDAS PARA LA PARTICIPACIÓN EN CONGRESOS, CURSOS Y JORNADAS Y PARA\nESTANCIAS BREVES DE ESTUDIANTES DE DOCTORADO",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "OTROS · UNIVERSIDAD DE VALLADOLID",
+      "regions": [
+        "ES414 - Palencia",
+        "ES416 - Segovia",
+        "ES417 - Soria",
+        "ES418 - Valladolid"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Investigación, desarrollo e innovación",
+      "start_date": "2026-12-16",
+      "deadline": "2027-01-15",
+      "indefinite_open": false,
+      "total_call_budget": 130000,
+      "total_call_budget_original": 130000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "education",
         "business"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950488",
-      "application_url": null,
-      "legal_bases_url": "https://GOBIERNODECANARIAS.ORG",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950946",
+      "application_url": "https://sede.uva.es,",
+      "legal_bases_url": "https://bocyl.jcyl.es/boletines/2025/03/03/pdf/BOCYL-D-03032025-8.pdf",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
@@ -43,34 +120,38 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
-      "id": "950481",
+      "id": "950922",
       "country_code": "ES",
-      "title_original": "BASES CONVOCATORIA CONCURSO GASTRONÓMICO TAUROTAPAS FITCORIA 2027",
+      "title_original": "RESOLUCIÓN RECTORAL POR LA QUE SE HACE PUBLICA LA CONVOCATORIA 2027 DE\nAYUDAS AL PERSONAL INVESTIGADOR PARA LA PARTICIPACIÓN EN CONGRESOS\nCIENTÍFICOS Y PARA ESTANCIAS EN CENTROS DE INVESTIGACIÓN",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · CORIA · AYUNTAMIENTO DE CORIA",
+      "granting_authority": "OTROS · UNIVERSIDAD DE VALLADOLID",
       "regions": [
-        "ES432 - Cáceres"
+        "ES414 - Palencia",
+        "ES416 - Segovia",
+        "ES417 - Soria",
+        "ES418 - Valladolid"
       ],
       "eligible_beneficiaries_original": [
-        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Cultura",
+      "purpose_original": "Investigación, desarrollo e innovación",
       "start_date": "2026-12-16",
-      "deadline": "2027-01-30",
+      "deadline": "2027-01-15",
       "indefinite_open": false,
-      "total_call_budget": 1500,
-      "total_call_budget_original": 1500,
+      "total_call_budget": 180000,
+      "total_call_budget_original": 180000,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
-        "all"
+        "education",
+        "business"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950481",
-      "application_url": null,
-      "legal_bases_url": "https://sede.coria.org/PortalCiudadano/menus/wfrBienvenida.aspx?param=MTAmMDY3&doctram=MjAxOTqx",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950922",
+      "application_url": "https://sede.uva.es",
+      "legal_bases_url": "https://bocyl.jcyl.es/boletines/2023/04/05/pdf/BOCYL-D-05042023-9.pdf",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
@@ -79,142 +160,34 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
-      "id": "950477",
+      "id": "950747",
       "country_code": "ES",
-      "title_original": "BASES CONVOCATORIA CONCURSO ELECCIÓN REINA Y DAMAS DE HONOR FIESTAS DE SAN JUAN DE CORIA 2027",
+      "title_original": "VI CONCURSO DE OLLAS FERROVIARIAS",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · CORIA · AYUNTAMIENTO DE CORIA",
+      "granting_authority": "LOCAL · CERVERA DE PISUERGA · AYUNTAMIENTO DE CERVERA DE PISUERGA",
       "regions": [
-        "ES432 - Cáceres"
+        "ES414 - Palencia"
       ],
       "eligible_beneficiaries_original": [
         "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
       "purpose_original": "Cultura",
-      "start_date": "2026-12-16",
-      "deadline": "2027-03-12",
+      "start_date": "2026-12-22",
+      "deadline": "2027-01-07",
       "indefinite_open": false,
-      "total_call_budget": 900,
-      "total_call_budget_original": 900,
+      "total_call_budget": 77,
+      "total_call_budget_original": 77,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
         "all"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950477",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950747",
       "application_url": null,
-      "legal_bases_url": "https://sede.coria.org/PortalCiudadano/menus/wfrBienvenida.aspx?param=MTAmMDY3&doctram=MjAxOTc1",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "950468",
-      "country_code": "ES",
-      "title_original": "BASES CONVOCATORIA CONCURSO DE CARTELES FIESTAS DE SAN JUAN 2027",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · CORIA · AYUNTAMIENTO DE CORIA",
-      "regions": [
-        "ES432 - Cáceres"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Cultura",
-      "start_date": "2026-12-16",
-      "deadline": "2027-03-05",
-      "indefinite_open": false,
-      "total_call_budget": 1200,
-      "total_call_budget_original": 1200,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "all"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950468",
-      "application_url": null,
-      "legal_bases_url": "https://sede.coria.org/PortalCiudadano/menus/wfrBienvenida.aspx?param=MTAmMDY3&doctram=MjAxOTcw",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "950465",
-      "country_code": "ES",
-      "title_original": "SUBVENCIÓNS PREVISTAS NOMINATIVAMENTE NO ORZAMENTO DO CONCELLO DE BAIONA A FAVOR DAS ANPAS",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · BAIONA · AYUNTAMIENTO DE BAIONA",
-      "regions": [
-        "ES114 - Pontevedra"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Educación",
-      "start_date": null,
-      "deadline": null,
-      "indefinite_open": true,
-      "total_call_budget": 16200,
-      "total_call_budget_original": 16200,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "education"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950465",
-      "application_url": null,
-      "legal_bases_url": "https://baiona.sedelectronica.gal/transparency/dad9204c-21e2-4e7f-bda3-35cbfc27b7d6/",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "950390",
-      "country_code": "ES",
-      "title_original": "CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ARGENTONA I LA ESCUELA  SANT MIQUEL DEL CROS PARA EL AÑO 2026.",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · ARGENTONA · AYUNTAMIENTO DE ARGENTONA",
-      "regions": [
-        "ES511 - Barcelona"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Educación",
-      "start_date": "2026-01-01",
-      "deadline": "2026-12-31",
-      "indefinite_open": false,
-      "total_call_budget": 14000,
-      "total_call_budget_original": 14000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "education"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950390",
-      "application_url": null,
-      "legal_bases_url": "https://bop.diba.cat/anunci/3799478/aprovacio-definitiva-de-l-ordenanca-de-subvencions-de-l-ajuntament-d-argentona-ajuntament-d-argentona",
+      "legal_bases_url": "https://cerveradepisuerga.sedelectronica.es/preview-document/842e25c9-9d24-4264-8243-0c28bf824673/",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

@@ -1,112 +1,177 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T15:10:27+00:00",
-  "events_count": 11,
+  "generated_at": "2026-12-22T23:58:22+00:00",
+  "events_count": 19,
   "events": [
     {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:950969",
+      "title": "Convenio entre antiguos alumnos de La Salle y el Ayuntamiento de Zumarraga para la creación de una nueva compañía juvenil de la tamborrada para las fiestas de Zumarraga 2027 y para la producción de vestuario y demás elementos",
+      "detected_at": "2026-12-22T23:58:22+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:950954",
+      "title": "Convocatoria prestaciones de urgencia social, dentro del cada ejercicio economico",
+      "detected_at": "2026-12-22T23:58:22+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:950946",
+      "title": "RESOLUCIÓN RECTORAL POR LA QUE SE HACE PUBLICA LA CONVOCATORIA 2027 DE\nAYUDAS PARA LA PARTICIPACIÓN EN CONGRESOS, CURSOS Y JORNADAS Y PARA\nESTANCIAS BREVES DE ESTUDIANTES DE DOCTORADO",
+      "detected_at": "2026-12-22T23:58:22+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:950922",
+      "title": "RESOLUCIÓN RECTORAL POR LA QUE SE HACE PUBLICA LA CONVOCATORIA 2027 DE\nAYUDAS AL PERSONAL INVESTIGADOR PARA LA PARTICIPACIÓN EN CONGRESOS\nCIENTÍFICOS Y PARA ESTANCIAS EN CENTROS DE INVESTIGACIÓN",
+      "detected_at": "2026-12-22T23:58:22+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:950747",
+      "title": "VI CONCURSO DE OLLAS FERROVIARIAS",
+      "detected_at": "2026-12-22T23:58:22+00:00"
+    },
+    {
       "type": "removed_from_feed",
-      "feed": "jgrants-discovery.json",
-      "key": "id:a0wfq0000043od4uae",
-      "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の追加公募",
-      "detected_at": "2026-12-22T15:10:27+00:00",
+      "feed": "spain-discovery.json",
+      "key": "id:950488",
+      "title": "Sostenible (PACES) de la Comunidad Autónoma de Canarias en su MODALIDAD 1.SUBV. elaboración, modificación y desarrollo de los Planes Municipales de Acció",
+      "detected_at": "2026-12-22T23:58:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "spain-discovery.json",
+      "key": "id:950481",
+      "title": "BASES CONVOCATORIA CONCURSO GASTRONÓMICO TAUROTAPAS FITCORIA 2027",
+      "detected_at": "2026-12-22T23:58:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "spain-discovery.json",
+      "key": "id:950477",
+      "title": "BASES CONVOCATORIA CONCURSO ELECCIÓN REINA Y DAMAS DE HONOR FIESTAS DE SAN JUAN DE CORIA 2027",
+      "detected_at": "2026-12-22T23:58:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "spain-discovery.json",
+      "key": "id:950468",
+      "title": "BASES CONVOCATORIA CONCURSO DE CARTELES FIESTAS DE SAN JUAN 2027",
+      "detected_at": "2026-12-22T23:58:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "spain-discovery.json",
+      "key": "id:950465",
+      "title": "SUBVENCIÓNS PREVISTAS NOMINATIVAMENTE NO ORZAMENTO DO CONCELLO DE BAIONA A FAVOR DAS ANPAS",
+      "detected_at": "2026-12-22T23:58:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "spain-discovery.json",
+      "key": "id:950390",
+      "title": "CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ARGENTONA I LA ESCUELA  SANT MIQUEL DEL CROS PARA EL AÑO 2026.",
+      "detected_at": "2026-12-22T23:58:22+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:52641807topicsen",
+      "title": "Database on alternatives to pesticides (emergency authorisations)",
+      "detected_at": "2026-12-22T23:58:22+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "changed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:187909prospectsen",
-      "title": "Une société civile engagée pour des villes résilientes et inclusives, des droits fondamentaux protégés et une faune préservée.",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364097",
+      "title": "OJP FY 2026 Integrity in American Elections Grant Program",
       "before": {
-        "status": "31094502",
-        "deadline": "2027-01-11T11:00:25.000+0000",
-        "title": "Une société civile engagée pour des villes résilientes et inclusives, des droits fondamentaux protégés et une faune préservée."
+        "status": "posted",
+        "deadline": "2026-12-22",
+        "title": "OJP FY 2026 Integrity in American Elections Grant Program"
       },
       "after": {
-        "status": "31094502",
-        "deadline": "2027-01-11T11:00:52.000+0000",
-        "title": "Une société civile engagée pour des villes résilientes et inclusives, des droits fondamentaux protégés et une faune préservée."
+        "status": "posted",
+        "deadline": "2027-01-05",
+        "title": "OJP FY 2026 Integrity in American Elections Grant Program"
       },
-      "detected_at": "2026-12-22T15:10:27+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:188289prospectsen",
-      "title": "Enhancing Climate Resilience, Youth Economic Empowerment Skills and Gender Equality in Pakistan",
-      "detected_at": "2026-12-22T15:10:27+00:00"
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:187897prospectsen",
-      "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
-      "detected_at": "2026-12-22T15:10:27+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "detected_at": "2026-12-22T23:58:22+00:00"
     },
     {
       "type": "changed",
       "feed": "us-grants-discovery.json",
-      "key": "id:359868",
-      "title": "Dementia Care and/or Caregiver Support Intervention Research - Stages II - V (R61/R33 - Clinical Trial Required)",
+      "key": "id:356800",
+      "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
       "before": {
-        "status": "forecasted",
-        "title": "Dementia Care and Caregiver Support Intervention Research - Stages II - V"
+        "status": "posted",
+        "deadline": "2027-10-20",
+        "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)"
       },
       "after": {
-        "status": "forecasted",
-        "title": "Dementia Care and/or Caregiver Support Intervention Research - Stages II - V (R61/R33 - Clinical Trial Required)"
+        "status": "posted",
+        "deadline": "2027-02-19",
+        "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)"
       },
-      "detected_at": "2026-12-22T15:10:27+00:00"
+      "detected_at": "2026-12-22T23:58:22+00:00"
     },
     {
       "type": "new",
       "feed": "us-grants-discovery.json",
-      "key": "id:363737",
-      "title": "Great Lakes Restoration Initiative: Forest Restoration Grant Program",
-      "detected_at": "2026-12-22T15:10:27+00:00"
+      "key": "id:364224",
+      "title": "BJA FY26 State Criminal Alien Assistance Program (SCAAP)",
+      "detected_at": "2026-12-22T23:58:22+00:00"
     },
     {
       "type": "new",
       "feed": "us-grants-discovery.json",
-      "key": "id:364471",
-      "title": "Early Career Research Program (ECRP)",
-      "detected_at": "2026-12-22T15:10:27+00:00"
+      "key": "id:364473",
+      "title": "Community Supervision of Violent and Extremist Groups",
+      "detected_at": "2026-12-22T23:58:22+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364474",
+      "title": "FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program",
+      "detected_at": "2026-12-22T23:58:22+00:00"
     },
     {
       "type": "changed",
       "feed": "us-grants-discovery.json",
-      "key": "id:359867",
-      "title": "Dementia Care and/or Caregiver Support Intervention Research - Stage I Only (R34 - Clinical Trial Optional)",
+      "key": "id:364340",
+      "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0",
       "before": {
-        "status": "forecasted",
-        "title": "Dementia Care and Caregiver Support Intervention Research - Stage I Only"
+        "status": "posted",
+        "deadline": "2027-01-07",
+        "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0"
       },
       "after": {
-        "status": "forecasted",
-        "title": "Dementia Care and/or Caregiver Support Intervention Research - Stage I Only (R34 - Clinical Trial Optional)"
+        "status": "posted",
+        "deadline": "2027-02-05",
+        "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0"
       },
-      "detected_at": "2026-12-22T15:10:27+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:363753",
-      "title": "Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program",
-      "detected_at": "2026-12-22T15:10:27+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364472",
-      "title": "Advancing Aging Network Capacity to Recognize and Support Family, Kinship and Tribal Caregivers",
-      "detected_at": "2026-12-22T15:10:27+00:00"
+      "detected_at": "2026-12-22T23:58:22+00:00"
     },
     {
       "type": "removed_from_feed",
       "feed": "us-grants-discovery.json",
-      "key": "id:364293",
-      "title": "Facilitator Training for Victim Offender Dialogue",
-      "detected_at": "2026-12-22T15:10:27+00:00",
+      "key": "id:356953",
+      "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
+      "detected_at": "2026-12-22T23:58:22+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],
