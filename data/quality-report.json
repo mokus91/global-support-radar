@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:37:47.559272+00:00",
+  "generated_at": "2026-12-22T14:36:55.572108+00:00",
   "feeds_checked": 18,
   "records_checked": 2227,
   "expired_deadlines": 2,
@@ -17,9 +17,9 @@
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 194,
-    "needs_verification": 2030,
-    "expired_or_closed": 3
+    "likely_available": 193,
+    "needs_verification": 2029,
+    "expired_or_closed": 5
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -915,26 +915,6 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "187897PROSPECTSEN",
-      "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
-      "official_url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187897",
-      "deadline": "2026-12-22T11:00:20.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
       "id": "16801COMPETITIVE_CALLen",
       "title": "Call for proposals for large grants No. 4/SPLOT/GD/2026",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639",
@@ -1406,6 +1386,25 @@
       "priority_reasons": [
         "needs_verification",
         "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "187897PROSPECTSEN",
+      "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
+      "official_url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187897",
+      "deadline": "2026-12-22T11:00:20.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
