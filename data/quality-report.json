@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T17:04:58.770793+00:00",
+  "generated_at": "2026-12-22T00:59:16.098096+00:00",
   "feeds_checked": 18,
   "records_checked": 2186,
-  "expired_deadlines": 1,
+  "expired_deadlines": 3,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 194,
-    "needs_verification": 1990,
-    "expired_or_closed": 2
+    "needs_verification": 1988,
+    "expired_or_closed": 4
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -894,6 +894,26 @@
       ]
     },
     {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDK7OMAX",
+      "title": "中小企業の外国人従業員に対する研修等支援助成金（ウクライナ避難民採用企業コース）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDK7OMAX",
+      "deadline": "2027-01-14T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "187897PROSPECTSEN",
       "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
@@ -962,10 +982,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1386,25 +1406,6 @@
       "priority_reasons": [
         "needs_verification",
         "deadline_within_30_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16821COMPETITIVE_CALLen",
-      "title": "European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48256791",
-      "deadline": "2026-12-21T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
