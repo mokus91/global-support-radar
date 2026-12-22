@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-22T01:34:39+00:00",
+  "checked_at": "2026-12-22T15:05:29+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 32,
+    "connection_error": 34,
     "http_error": 9,
     "not_found": 4,
-    "reachable": 239,
+    "reachable": 237,
     "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -42,9 +42,8 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.moet.gov.ae/en/national-programme"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -283,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=d0281c77-de97-486d-9d69-b96740f2455b&ssb=91862271621&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=3a201055-dxzy-47e6-95f3-15e217c90ce9&ssk=botmanager_support@radware.com&ssm=78585845016176216104179171957069&ssn=17414ffe40ee9e44b7434f844fba7f8baff1afbc7200-2256-4049-8dc5d7&sso=bc1e8053-ba9efd30bba2c75d34695cf38f42dc3bb8467904a9ea63f3&ssp=65990085891797984622179793147535534&ssq=08946340319368277311103193874857338752689&ssr=MTcyLjIwMC4yMjEuMjUx&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBhZmJjNzIwMC0yMjU2LTQwNDktODA1My1iYTllZmQzMGJiYTIxLTE3OTc5MDMxOTM1NjMwLTAwMjM0N2ZjYmEyYzI4ZTdhNTcxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUiLCJ1em14IjoiN2ZjMDAwZGRlYmMxNjQtNjg5Yy00NTZkLWE3MTUtNWZhYzczZTE0MzU4MS0xNzk3OTAzMTkzNTYzMC0wMTMyNjc1NDFiMzI3YzRjMTZiMTAifQ=="
+      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -732,9 +731,8 @@
     },
     {
       "id": "lk-sarp-youth-agribusiness-grant",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://web.sarp.lk/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "eu-national-funds-lt",
@@ -933,8 +931,9 @@
     },
     {
       "id": "np-social-security-allowance",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
     },
     {
       "id": "nz-benefits",
@@ -1021,9 +1020,8 @@
     },
     {
       "id": "ph-startup-venture-fund",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.ndc.gov.ph/svf/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "pk-benazir-kafaalat",
@@ -1560,7 +1558,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1614,7 +1612,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
