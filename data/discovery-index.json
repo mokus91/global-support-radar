@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:54:22.033949+00:00",
+  "generated_at": "2026-12-23T07:21:47.715725+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
   "discovered_datasets_count": 191,
@@ -253,6 +253,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "business R&D; sources of funding for own R&D activities; Every two years in 2007",
+      "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FtgForskFinansSUM",
+      "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "C11667 - UNIPOL FINANCIAL GROUP-INTER MUTUELLES ASSISTANCE/IMA ITALIA ASSISTANCE",
       "url": "https://dati.agcm.it/dataset/p24994#",
       "query": "housing assistance",
@@ -317,14 +325,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Comparison of cities - Business 2022",
-      "url": "https://open-data.dortmund.de/explore/dataset/stadtevergleich-gewerbe-2022/",
-      "query": "business funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Conservatories – CD92 Grants",
       "url": "https://data.seineouest.fr/explore/dataset/conservatoires-subventions-du-conseil-departemental-des-hauts-de-seine/",
       "query": "government grants",
@@ -360,6 +360,14 @@
       "title": "Curriculum Swimming Support Programme",
       "url": "http://www.cm-lisboa.pt/viver/educacao/dentro-da-escola/projetos-promovidos-pelo-municipio",
       "query": "public support programmes",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Data from European-funded projects retrieved from Funding and Tenders",
+      "url": "https://www.data.gouv.fr/datasets/donnees-des-projets-finances-par-leurope-recuperees-du-site-funding-and-tenders",
+      "query": "business funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -645,14 +653,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "HEBEU40 - Energy efficiency installations in place in the home",
-      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HEBEU40/JSON-stat/2.0/en",
-      "query": "energy efficiency support",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "HEBEU42 - Energy efficiency installations in place in the home",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HEBEU42/JSON-stat/2.0/en",
       "query": "energy efficiency support",
@@ -911,14 +911,6 @@
     {
       "title": "Inventories of subsidies - Watermael-Boitsfort",
       "url": "https://datastore.brussels/web/data/dataset/2b433797-3d51-43c6-9d5b-de425c8aa5e2",
-      "query": "subsidies",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Inventories of subsidies - Woluwe-Saint-Lambert",
-      "url": "https://datastore.brussels/web/data/dataset/c1cfeaae-a3cc-4b23-9c3f-cce450263986",
       "query": "subsidies",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1455,6 +1447,14 @@
     {
       "title": "Support to Renewable Energy Directive",
       "url": "https://esdac.jrc.ec.europa.eu/content/support-renewable-energy-directive",
+      "query": "energy efficiency support",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Supporting Information: Electronically Driven Magnetoelectric Coupling in Co/La:Hf0.5Zr0.5O2 Heterostructures for Energy Efficient Neuromorphic Computing",
+      "url": "http://hdl.handle.net/10261/434879",
       "query": "energy efficiency support",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",

@@ -1,178 +1,121 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T23:58:22+00:00",
-  "events_count": 19,
+  "generated_at": "2026-12-23T07:25:59+00:00",
+  "events_count": 11,
   "events": [
     {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:950969",
-      "title": "Convenio entre antiguos alumnos de La Salle y el Ayuntamiento de Zumarraga para la creación de una nueva compañía juvenil de la tamborrada para las fiestas de Zumarraga 2027 y para la producción de vestuario y demás elementos",
-      "detected_at": "2026-12-22T23:58:22+00:00"
+      "type": "removed_from_feed",
+      "feed": "jgrants-discovery.json",
+      "key": "id:a0wfq000003cafxuam",
+      "title": "交通システムの省CO2 化に向けた設備整備事業（鉄道事業等におけるネットワーク型低炭素化促進事業）（三次公募）",
+      "detected_at": "2026-12-23T07:25:59+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:950954",
-      "title": "Convocatoria prestaciones de urgencia social, dentro del cada ejercicio economico",
-      "detected_at": "2026-12-22T23:58:22+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:950946",
-      "title": "RESOLUCIÓN RECTORAL POR LA QUE SE HACE PUBLICA LA CONVOCATORIA 2027 DE\nAYUDAS PARA LA PARTICIPACIÓN EN CONGRESOS, CURSOS Y JORNADAS Y PARA\nESTANCIAS BREVES DE ESTUDIANTES DE DOCTORADO",
-      "detected_at": "2026-12-22T23:58:22+00:00"
+      "type": "removed_from_feed",
+      "feed": "jgrants-discovery.json",
+      "key": "id:a0wfq000003ryglua2",
+      "title": "令和８年度_グリーンスローモビリティ等導入促進事業（三次公募）",
+      "detected_at": "2026-12-23T07:25:59+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "new",
       "feed": "spain-discovery.json",
-      "key": "id:950922",
-      "title": "RESOLUCIÓN RECTORAL POR LA QUE SE HACE PUBLICA LA CONVOCATORIA 2027 DE\nAYUDAS AL PERSONAL INVESTIGADOR PARA LA PARTICIPACIÓN EN CONGRESOS\nCIENTÍFICOS Y PARA ESTANCIAS EN CENTROS DE INVESTIGACIÓN",
-      "detected_at": "2026-12-22T23:58:22+00:00"
+      "key": "id:951087",
+      "title": "SUBVENCION ENTIDADES SIN ANIMO DE LUCRO, ACTUACIONES EN MATERIA MEMORIA DEMOCRATICA",
+      "detected_at": "2026-12-23T07:25:59+00:00"
     },
     {
       "type": "new",
       "feed": "spain-discovery.json",
-      "key": "id:950747",
-      "title": "VI CONCURSO DE OLLAS FERROVIARIAS",
-      "detected_at": "2026-12-22T23:58:22+00:00"
+      "key": "id:950911",
+      "title": "Resolución Rectoral por la que se convoca la XV Edición del programa INCUVI-Emprende de la Universidad de Vigo",
+      "detected_at": "2026-12-23T07:25:59+00:00"
     },
     {
       "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:950488",
-      "title": "Sostenible (PACES) de la Comunidad Autónoma de Canarias en su MODALIDAD 1.SUBV. elaboración, modificación y desarrollo de los Planes Municipales de Acció",
-      "detected_at": "2026-12-22T23:58:22+00:00",
+      "feed": "us-grants-discovery.json",
+      "key": "id:359782",
+      "title": "TTO Office Wide (OW) BAA 2025",
+      "detected_at": "2026-12-23T07:25:59+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:950481",
-      "title": "BASES CONVOCATORIA CONCURSO GASTRONÓMICO TAUROTAPAS FITCORIA 2027",
-      "detected_at": "2026-12-22T23:58:22+00:00",
+      "feed": "us-grants-discovery.json",
+      "key": "id:363961",
+      "title": "OJJDP FY 2026 Second Chance Act Youth Reentry Program",
+      "detected_at": "2026-12-23T07:25:59+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:950477",
-      "title": "BASES CONVOCATORIA CONCURSO ELECCIÓN REINA Y DAMAS DE HONOR FIESTAS DE SAN JUAN DE CORIA 2027",
-      "detected_at": "2026-12-22T23:58:22+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:950468",
-      "title": "BASES CONVOCATORIA CONCURSO DE CARTELES FIESTAS DE SAN JUAN 2027",
-      "detected_at": "2026-12-22T23:58:22+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:950465",
-      "title": "SUBVENCIÓNS PREVISTAS NOMINATIVAMENTE NO ORZAMENTO DO CONCELLO DE BAIONA A FAVOR DAS ANPAS",
-      "detected_at": "2026-12-22T23:58:22+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:950390",
-      "title": "CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ARGENTONA I LA ESCUELA  SANT MIQUEL DEL CROS PARA EL AÑO 2026.",
-      "detected_at": "2026-12-22T23:58:22+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:52641807topicsen",
-      "title": "Database on alternatives to pesticides (emergency authorisations)",
-      "detected_at": "2026-12-22T23:58:22+00:00",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364056",
+      "title": "OJJDP FY 2026 Strategies to Support Children Exposed to Violence",
+      "detected_at": "2026-12-23T07:25:59+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364097",
-      "title": "OJP FY 2026 Integrity in American Elections Grant Program",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:im250100225",
+      "title": "Mid-Career Industry Fellowships",
       "before": {
-        "status": "posted",
-        "deadline": "2026-12-22",
-        "title": "OJP FY 2026 Integrity in American Elections Grant Program"
+        "status": "Active",
+        "title": "Mid-Career Industry Fellowships"
       },
       "after": {
-        "status": "posted",
-        "deadline": "2027-01-05",
-        "title": "OJP FY 2026 Integrity in American Elections Grant Program"
+        "status": "Closed",
+        "title": "Mid-Career Industry Fellowships"
       },
-      "detected_at": "2026-12-22T23:58:22+00:00"
+      "detected_at": "2026-12-23T07:25:59+00:00"
     },
     {
       "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:356800",
-      "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:le250100032",
+      "title": "Linkage Infrastructure, Equipment and Facilities",
       "before": {
-        "status": "posted",
-        "deadline": "2027-10-20",
-        "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)"
+        "status": "Active",
+        "title": "Linkage Infrastructure, Equipment and Facilities"
       },
       "after": {
-        "status": "posted",
-        "deadline": "2027-02-19",
-        "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)"
+        "status": "Closed",
+        "title": "Linkage Infrastructure, Equipment and Facilities"
       },
-      "detected_at": "2026-12-22T23:58:22+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364224",
-      "title": "BJA FY26 State Criminal Alien Assistance Program (SCAAP)",
-      "detected_at": "2026-12-22T23:58:22+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364473",
-      "title": "Community Supervision of Violent and Extremist Groups",
-      "detected_at": "2026-12-22T23:58:22+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364474",
-      "title": "FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program",
-      "detected_at": "2026-12-22T23:58:22+00:00"
+      "detected_at": "2026-12-23T07:25:59+00:00"
     },
     {
       "type": "changed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364340",
-      "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:le250100055",
+      "title": "Linkage Infrastructure, Equipment and Facilities",
       "before": {
-        "status": "posted",
-        "deadline": "2027-01-07",
-        "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0"
+        "status": "Active",
+        "title": "Linkage Infrastructure, Equipment and Facilities"
       },
       "after": {
-        "status": "posted",
-        "deadline": "2027-02-05",
-        "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0"
+        "status": "Closed",
+        "title": "Linkage Infrastructure, Equipment and Facilities"
       },
-      "detected_at": "2026-12-22T23:58:22+00:00"
+      "detected_at": "2026-12-23T07:25:59+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:356953",
-      "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
-      "detected_at": "2026-12-22T23:58:22+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "changed",
+      "feed": "au-arc-grants-discovery.json",
+      "key": "id:de250100122",
+      "title": "Discovery Early Career Researcher Award",
+      "before": {
+        "status": "Active",
+        "title": "Discovery Early Career Researcher Award"
+      },
+      "after": {
+        "status": "Closed",
+        "title": "Discovery Early Career Researcher Award"
+      },
+      "detected_at": "2026-12-23T07:25:59+00:00"
     }
   ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."

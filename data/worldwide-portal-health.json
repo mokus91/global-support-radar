@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-22T23:54:21+00:00",
+  "checked_at": "2026-12-23T07:21:44+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 32,
-    "http_error": 12,
+    "connection_error": 34,
+    "http_error": 9,
     "not_found": 4,
-    "reachable": 236,
+    "reachable": 237,
     "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -42,9 +42,8 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.moet.gov.ae/en/national-programme"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -283,7 +282,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=0376b8f5-dd4a-48bb-b281-55544cdf0d07&ssb=51786263468&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=7e654f83-dxzy-4c0b-89b3-9355ac498b83&ssk=botmanager_support@radware.com&ssm=45227191881092431100350887088419&ssn=701ec714ea16dbee56262e9ae43e970ddc3bba0dd389-e09b-4331-8b00ef&sso=92e82e47-c397db0d7f6326b0d2d3ed1a528a2672f53904e6916ff61e&ssp=36093160421797973175179791533150009&ssq=71257188357657647307783576141465577941426&ssr=NTIuMTg4Ljg3LjE1MQ==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiYTBkZDM4OS1lMDliLTQzMzEtOGU0Ny1jMzk3ZGIwZDdmNjMxLTE3OTc5ODM1NzYwNDcwLTAwMmYzMzI1YzE5NjI4ZWU0MjQxMCIsInV6bXgiOiI3ZmMwMDA3NjA1NDczMC0zM2QxLTRiYzAtOGVmYi01OTFiOWE0NDYzMDIxLTE3OTc5ODM1NzYwNDcwLTAxMzZhYjZkMTg3MjdiNmNhMDcxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
+      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -357,9 +356,8 @@
     },
     {
       "id": "eu-access-finance",
-      "status": "http_error",
-      "http_status": 500,
-      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
+      "status": "connection_error",
+      "error": "TimeoutError"
     },
     {
       "id": "eu-funding-guide",
@@ -792,8 +790,9 @@
     },
     {
       "id": "mw-ncst-ppp-innovation-research-call-2026",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.grants.ncst.mw/index.php?lang=en"
     },
     {
       "id": "mx-apoyos-gobierno",
@@ -808,7 +807,7 @@
     {
       "id": "national-mx-social-2",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.programasparaelbienestar.gob.mx/"
     },
     {
@@ -886,7 +885,7 @@
     {
       "id": "ng-smedan-adep-agribusiness-support",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://smedan.gov.ng/our-programs/adep/"
     },
     {
@@ -932,8 +931,8 @@
     },
     {
       "id": "np-social-security-allowance",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "http_error",
+      "http_status": 503,
       "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
     },
     {
@@ -991,9 +990,8 @@
     },
     {
       "id": "national-ph-agriculture-2",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.da.gov.ph/services/agricultural-credit-and-financing-programs/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "national-ph-business-3",
@@ -1158,14 +1156,14 @@
     },
     {
       "id": "eu-national-funds-se",
-      "status": "http_error",
-      "http_status": 307,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://eufonder.se/"
     },
     {
       "id": "se-eu-funds-single-portal",
-      "status": "http_error",
-      "http_status": 307,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://eufonder.se/"
     },
     {
@@ -1271,8 +1269,8 @@
     },
     {
       "id": "to-tupulaki-community-grants",
-      "status": "http_error",
-      "http_status": 520,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://tonga.highcommission.gov.au/nkfa/DirectAidProgram.html"
     },
     {
@@ -1608,7 +1606,7 @@
     {
       "id": "pl-gov-family-benefits",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-benefits"
     },
     {
@@ -1620,7 +1618,7 @@
     {
       "id": "pl-social-assistance",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/gov/skorzystaj-z-pomocy-spolecznej"
     },
     {
