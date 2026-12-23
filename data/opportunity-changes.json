@@ -1,121 +1,90 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T07:25:59+00:00",
-  "events_count": 11,
+  "generated_at": "2026-12-23T15:06:06+00:00",
+  "events_count": 6,
   "events": [
     {
-      "type": "removed_from_feed",
-      "feed": "jgrants-discovery.json",
-      "key": "id:a0wfq000003cafxuam",
-      "title": "交通システムの省CO2 化に向けた設備整備事業（鉄道事業等におけるネットワーク型低炭素化促進事業）（三次公募）",
-      "detected_at": "2026-12-23T07:25:59+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364198",
+      "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)",
+      "before": {
+        "status": "posted",
+        "deadline": "2027-01-21",
+        "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-01-28",
+        "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)"
+      },
+      "detected_at": "2026-12-23T15:06:06+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "jgrants-discovery.json",
-      "key": "id:a0wfq000003ryglua2",
-      "title": "令和８年度_グリーンスローモビリティ等導入促進事業（三次公募）",
-      "detected_at": "2026-12-23T07:25:59+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364199",
+      "title": "FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)",
+      "before": {
+        "status": "posted",
+        "deadline": "2027-01-21",
+        "title": "FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-01-28",
+        "title": "FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)"
+      },
+      "detected_at": "2026-12-23T15:06:06+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364200",
+      "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)",
+      "before": {
+        "status": "posted",
+        "deadline": "2027-01-21",
+        "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-01-28",
+        "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)"
+      },
+      "detected_at": "2026-12-23T15:06:06+00:00"
+    },
+    {
+      "type": "changed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364201",
+      "title": "FY27 Guidelines for Brownfield Revolving Loan Fund Grants",
+      "before": {
+        "status": "posted",
+        "deadline": "2027-01-21",
+        "title": "FY27 Guidelines for Brownfield Revolving Loan Fund Grants"
+      },
+      "after": {
+        "status": "posted",
+        "deadline": "2027-01-28",
+        "title": "FY27 Guidelines for Brownfield Revolving Loan Fund Grants"
+      },
+      "detected_at": "2026-12-23T15:06:06+00:00"
     },
     {
       "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:951087",
-      "title": "SUBVENCION ENTIDADES SIN ANIMO DE LUCRO, ACTUACIONES EN MATERIA MEMORIA DEMOCRATICA",
-      "detected_at": "2026-12-23T07:25:59+00:00"
-    },
-    {
-      "type": "new",
-      "feed": "spain-discovery.json",
-      "key": "id:950911",
-      "title": "Resolución Rectoral por la que se convoca la XV Edición del programa INCUVI-Emprende de la Universidad de Vigo",
-      "detected_at": "2026-12-23T07:25:59+00:00"
+      "feed": "ukri-discovery.json",
+      "key": "fallback:f354799f7cbc7dc77d948e3515367399d71ff3c47947be0b8521d35b9ca6c0a4",
+      "title": "UK International Ocean Drilling Programme moratorium awards",
+      "detected_at": "2026-12-23T15:06:06+00:00"
     },
     {
       "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:359782",
-      "title": "TTO Office Wide (OW) BAA 2025",
-      "detected_at": "2026-12-23T07:25:59+00:00",
+      "feed": "ukri-discovery.json",
+      "key": "fallback:611483e30ff6ea1e20cf6dee6ef8087085c8d68b3ea5925d9ebc504fdfc550a9",
+      "title": "Pre-announcement: UKRI Translation: Proof of Concept 2027",
+      "detected_at": "2026-12-23T15:06:06+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:363961",
-      "title": "OJJDP FY 2026 Second Chance Act Youth Reentry Program",
-      "detected_at": "2026-12-23T07:25:59+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "us-grants-discovery.json",
-      "key": "id:364056",
-      "title": "OJJDP FY 2026 Strategies to Support Children Exposed to Violence",
-      "detected_at": "2026-12-23T07:25:59+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "changed",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:im250100225",
-      "title": "Mid-Career Industry Fellowships",
-      "before": {
-        "status": "Active",
-        "title": "Mid-Career Industry Fellowships"
-      },
-      "after": {
-        "status": "Closed",
-        "title": "Mid-Career Industry Fellowships"
-      },
-      "detected_at": "2026-12-23T07:25:59+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le250100032",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "before": {
-        "status": "Active",
-        "title": "Linkage Infrastructure, Equipment and Facilities"
-      },
-      "after": {
-        "status": "Closed",
-        "title": "Linkage Infrastructure, Equipment and Facilities"
-      },
-      "detected_at": "2026-12-23T07:25:59+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:le250100055",
-      "title": "Linkage Infrastructure, Equipment and Facilities",
-      "before": {
-        "status": "Active",
-        "title": "Linkage Infrastructure, Equipment and Facilities"
-      },
-      "after": {
-        "status": "Closed",
-        "title": "Linkage Infrastructure, Equipment and Facilities"
-      },
-      "detected_at": "2026-12-23T07:25:59+00:00"
-    },
-    {
-      "type": "changed",
-      "feed": "au-arc-grants-discovery.json",
-      "key": "id:de250100122",
-      "title": "Discovery Early Career Researcher Award",
-      "before": {
-        "status": "Active",
-        "title": "Discovery Early Career Researcher Award"
-      },
-      "after": {
-        "status": "Closed",
-        "title": "Discovery Early Career Researcher Award"
-      },
-      "detected_at": "2026-12-23T07:25:59+00:00"
     }
   ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."
