@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T23:58:22.892083+00:00",
+  "generated_at": "2026-12-23T06:31:41.464006+00:00",
   "feeds_checked": 18,
   "records_checked": 2224,
-  "expired_deadlines": 1,
+  "expired_deadlines": 4,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -17,9 +17,9 @@
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 193,
-    "needs_verification": 2030,
-    "expired_or_closed": 1
+    "likely_available": 191,
+    "needs_verification": 2027,
+    "expired_or_closed": 6
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -762,10 +762,10 @@
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "likely_available",
-      "priority_score": 74,
+      "priority_score": 80,
       "priority_reasons": [
         "likely_available",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
