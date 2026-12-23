@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-22T14:07:33.646641+00:00",
+  "generated_at": "2026-12-23T13:53:44.333835+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 4,
-  "pending_review": 385,
+  "new_candidates": 6,
+  "pending_review": 391,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 1,
+      "fetched": 4,
       "status": "ok"
     },
     {
@@ -67,6 +67,102 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "5c7e353d239c7d68d53b",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Software developers providing entry summary declaration support",
+      "url": "https://www.gov.uk/guidance/software-developers-providing-entry-summary-declaration-support",
+      "published_at": "2026-12-23T13:15:10+00:00",
+      "summary": "Find software developers that can help with entry summary declarations including safety and security declarations for imports.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "acd87f9eca4b9b617534",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Guidance: Financial assistance for employers who cannot afford statutory redundancy payments",
+      "url": "https://www.gov.uk/government/publications/financial-assistance-for-employers-unable-to-pay-statutory-redundancy-payments",
+      "published_at": "2026-12-23T13:13:21+00:00",
+      "summary": "Guidance about the financial assistance available from the Redundancy Payments Service for employers who are unable to pay their employees redundancy pay.",
+      "matched_keywords": [
+        "payment"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "54d16b998694dcb17a24",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Guidance: OFSI General Licence INT/2026/11801274",
+      "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611801274",
+      "published_at": "2026-12-23T13:03:15+00:00",
+      "summary": "Details for OFSI General Licence INT/2026/11801274, Insolvency related payments and activities: Persia International Bank Plc",
+      "matched_keywords": [
+        "payment"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "73434c6f469569668fff",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Mrs N Booton v Department for Work and Pensions: 1311342/2024",
+      "url": "https://www.gov.uk/employment-tribunal-decisions/mrs-n-booton-v-department-for-work-and-pensions-1311342-slash-2024",
+      "published_at": "2026-12-23T12:49:11+00:00",
+      "summary": "Employment Tribunal decision.",
+      "matched_keywords": [
+        "pension"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "a1e6524f6cfd8af8c4c0",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Government Announces the 2027 Automobile Deduction Limits and Expense Benefit Rates for Businesses",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/government-announces-the-2027-automobile-deduction-limits-and-expense-benefit-rates-for-businesses.html",
+      "published_at": "2026-12-22T19:40:41+00:00",
+      "summary": "Today, the Department of Finance Canada announced the automobile income tax deduction limits and expense benefit rates that will apply in 2027.",
+      "matched_keywords": [
+        "benefit"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "6ac6d1b9d4e9654c7619",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Canadian Coast Guard Completes 2026 Arctic Operational Season",
+      "url": "https://www.canada.ca/en/canadian-coast-guard/news/2026/12/canadian-coast-guard-completes-2026-arctic-operational-season.html",
+      "published_at": "2026-12-22T15:45:41+00:00",
+      "summary": "The Canadian Coast Guard (CCG) has successfully completed the 2026 Arctic operational season. From mid-June to the end of November, the CCG provided essential services to Canada’s Northern communities and supported Government of Canada priorities in the Arctic, including Canadian security and sovereignty.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "f7740ebe7c3ddffdaf09",
       "country_code": "GB",
