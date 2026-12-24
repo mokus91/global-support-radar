@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:41:53.395699+00:00",
+  "generated_at": "2026-12-24T19:14:18.183497+00:00",
   "feeds_checked": 18,
   "records_checked": 2197,
   "expired_deadlines": 2,
@@ -17,9 +17,9 @@
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 191,
+    "likely_available": 190,
     "needs_verification": 2004,
-    "expired_or_closed": 2
+    "expired_or_closed": 3
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -413,26 +413,6 @@
   ],
   "review_queue_count": 50,
   "review_queue": [
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDa1bMAD",
-      "title": "令和８年度 脱炭素成長型経済構造移行推進対策費補助金 （業務用建築物の脱炭素改修加速化事業）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDa1bMAD",
-      "deadline": "2026-12-24T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
     {
       "source_file": "jgrants-discovery.json",
       "id": "a0WfQ0000041nyrUAA",
@@ -1408,6 +1388,25 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDa1bMAD",
+      "title": "令和８年度 脱炭素成長型経済構造移行推進対策費補助金 （業務用建築物の脱炭素改修加速化事業）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDa1bMAD",
+      "deadline": "2026-12-24T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
