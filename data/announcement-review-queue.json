@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T13:53:44.333835+00:00",
+  "generated_at": "2026-12-24T13:57:56.561614+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 6,
-  "pending_review": 391,
+  "new_candidates": 4,
+  "pending_review": 395,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 4,
+      "fetched": 3,
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 45,
+      "fetched": 41,
       "status": "ok"
     },
     {
@@ -67,6 +67,71 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "d30f0ec45d1d30968f30",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Transparency data: Small boat activity in the English Channel",
+      "url": "https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats",
+      "published_at": "2026-12-24T13:14:01+00:00",
+      "summary": "Data on the number of migrants arriving in the UK in small boats and those who were prevented by French authorities from crossing the English Channel.",
+      "matched_keywords": [
+        "grant",
+        "grants"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "e47554a4af81569d33fa",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Mental health support for British nationals in Mauritius",
+      "url": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-mauritius",
+      "published_at": "2026-12-24T11:12:09+00:00",
+      "summary": "Information about support for British nationals experiencing mental health difficulties in Mauritius.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "b6652c6a24fd086c662f",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "European standard for the detection of previously frozen poultry",
+      "url": "https://www.gov.uk/government/news/european-standard-for-the-detection-of-previously-frozen-poultry",
+      "published_at": "2026-12-24T10:58:35+00:00",
+      "summary": "A method for the detection of previously frozen poultry, developed and validated by LGC, with funding from the Food Standards Agency (FSA).",
+      "matched_keywords": [
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "e0296d73bd83d2762e03",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Federal government invests in transit services for the Town of Hinton",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-transit-services-for-the-town-of-hinton.html",
+      "published_at": "2026-12-23T21:45:47+00:00",
+      "summary": "New buses will support stronger transit in Hinton after an investment of $999,905 from the federal government.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "5c7e353d239c7d68d53b",
       "country_code": "GB",
