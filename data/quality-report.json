@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:56:38.816185+00:00",
+  "generated_at": "2026-12-25T18:59:12.432496+00:00",
   "feeds_checked": 18,
   "records_checked": 2197,
   "expired_deadlines": 3,
@@ -17,9 +17,9 @@
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 189,
+    "likely_available": 179,
     "needs_verification": 2004,
-    "expired_or_closed": 4
+    "expired_or_closed": 14
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -413,206 +413,6 @@
   ],
   "review_queue_count": 50,
   "review_queue": [
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ0000041nyrUAA",
-      "title": "令和8年度第3回 事業承継を契機とした成長支援事業(一般コース)",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ0000041nyrUAA",
-      "deadline": "2026-12-25T07:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ0000041oIDUAY",
-      "title": "令和8年度第3回 事業承継を契機とした成長支援事業(販路開拓コース)",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ0000041oIDUAY",
-      "deadline": "2026-12-25T07:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDY2TMAX",
-      "title": "既存住宅流通活性化緊急促進事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDY2TMAX",
-      "deadline": "2026-12-25T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDddWMAT",
-      "title": "【山形県】令和8年度山形県再生可能エネルギー(小水力発電)事業可能性調査事業費補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDddWMAT",
-      "deadline": "2026-12-25T08:15:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDddXMAT",
-      "title": "【山形県】令和8年度地域主導型再生可能エネルギー導入支援事業費補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDddXMAT",
-      "deadline": "2026-12-25T08:15:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDXjxMAH",
-      "title": "【福井県】令和８年度 Ｖ２Ｈ充放電設備設置支援事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXjxMAH",
-      "deadline": "2026-12-25T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDXjyMAH",
-      "title": "【福井県】電気自動車用充電インフラ整備促進事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXjyMAH",
-      "deadline": "2026-12-25T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYUlMAP",
-      "title": "令和８度誰もが楽しめる自然体験型観光推進事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYUlMAP",
-      "deadline": "2026-12-25T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDderMAD",
-      "title": "令和8年度SDS電子化補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDderMAD",
-      "deadline": "2026-12-25T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDdfpMAD",
-      "title": "令和８年度　観光産業の活性化促進事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDdfpMAD",
-      "deadline": "2026-12-25T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
     {
       "source_file": "jgrants-discovery.json",
       "id": "a0WfQ000004BTqnUAG",
@@ -1408,6 +1208,196 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ0000041nyrUAA",
+      "title": "令和8年度第3回 事業承継を契機とした成長支援事業(一般コース)",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ0000041nyrUAA",
+      "deadline": "2026-12-25T07:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ0000041oIDUAY",
+      "title": "令和8年度第3回 事業承継を契機とした成長支援事業(販路開拓コース)",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ0000041oIDUAY",
+      "deadline": "2026-12-25T07:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDY2TMAX",
+      "title": "既存住宅流通活性化緊急促進事業",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDY2TMAX",
+      "deadline": "2026-12-25T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDddWMAT",
+      "title": "【山形県】令和8年度山形県再生可能エネルギー(小水力発電)事業可能性調査事業費補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDddWMAT",
+      "deadline": "2026-12-25T08:15:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDddXMAT",
+      "title": "【山形県】令和8年度地域主導型再生可能エネルギー導入支援事業費補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDddXMAT",
+      "deadline": "2026-12-25T08:15:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDXjxMAH",
+      "title": "【福井県】令和８年度 Ｖ２Ｈ充放電設備設置支援事業補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXjxMAH",
+      "deadline": "2026-12-25T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDXjyMAH",
+      "title": "【福井県】電気自動車用充電インフラ整備促進事業補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXjyMAH",
+      "deadline": "2026-12-25T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDYUlMAP",
+      "title": "令和８度誰もが楽しめる自然体験型観光推進事業補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYUlMAP",
+      "deadline": "2026-12-25T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDderMAD",
+      "title": "令和8年度SDS電子化補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDderMAD",
+      "deadline": "2026-12-25T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDdfpMAD",
+      "title": "令和８年度　観光産業の活性化促進事業補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDdfpMAD",
+      "deadline": "2026-12-25T14:59:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
