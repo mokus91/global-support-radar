@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T13:57:56.561614+00:00",
+  "generated_at": "2026-12-25T13:52:11.531358+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 4,
-  "pending_review": 395,
+  "new_candidates": 3,
+  "pending_review": 398,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 3,
+      "fetched": 2,
       "status": "ok"
     },
     {
@@ -67,6 +67,55 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "27ba801daca8d19ee0dd",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Transparency data: Small boat activity in the English Channel",
+      "url": "https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats",
+      "published_at": "2026-12-25T09:00:23+00:00",
+      "summary": "Data on the number of migrants arriving in the UK in small boats and those who were prevented by French authorities from crossing the English Channel.",
+      "matched_keywords": [
+        "grant",
+        "grants"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "242fe5a7a1d34e0bbe6f",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "Minister of Transport makes a special delivery to the North Pole",
+      "url": "https://www.canada.ca/en/transport-canada/news/2026/12/minister-of-transport-makes-a-special-delivery-to-the-north-pole.html",
+      "published_at": "2026-12-24T15:01:25+00:00",
+      "summary": "Earlier this week, Transport Canada officials, with support from several partners, conducted their annual inspection of Santa’s sleigh and reindeer confirming they were airworthy and ready for their Christmas Eve journey. At the same time, NAV CANADA began preparing the airspace and coordinating flight plans from the North Pole to ensure Santa would have safe, and efficient passage on Christmas Eve.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "a918dcaa7f036851833f",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Mental health support for British nationals in Czechia",
+      "url": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-czechia",
+      "published_at": "2026-12-24T14:06:28+00:00",
+      "summary": "Information about support for British nationals experiencing mental health difficulties in Czechia.",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "d30f0ec45d1d30968f30",
       "country_code": "GB",
