@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T13:52:11.531358+00:00",
+  "generated_at": "2026-12-26T13:08:32.053854+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
   "new_candidates": 3,
-  "pending_review": 398,
+  "pending_review": 401,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 2,
+      "fetched": 4,
       "status": "ok"
     },
     {
@@ -67,6 +67,56 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "880d1b3e0841d35e1ee9",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Transparency data: Small boat activity in the English Channel",
+      "url": "https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats",
+      "published_at": "2026-12-26T07:28:48+00:00",
+      "summary": "Data on the number of migrants arriving in the UK in small boats and those who were prevented by French authorities from crossing the English Channel.",
+      "matched_keywords": [
+        "grant",
+        "grants"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "00981804e82962040810",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Millions of people set to benefit from new National River Walks",
+      "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
+      "published_at": "2026-12-26T00:01:04+00:00",
+      "summary": "Improved river walking routes in London, Yorkshire, the West Midlands and the North East thanks to £4.4 million government funding",
+      "matched_keywords": [
+        "benefit",
+        "funding"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "6c7c7004c34fbf84a49e",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "UK statement in support of Finland",
+      "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
+      "published_at": "2026-12-25T16:41:00+00:00",
+      "summary": "UK statement in support of Finland following the violation of its airspace on 23 December",
+      "matched_keywords": [
+        "support"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "27ba801daca8d19ee0dd",
       "country_code": "GB",
