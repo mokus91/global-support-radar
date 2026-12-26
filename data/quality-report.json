@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T18:59:12.432496+00:00",
+  "generated_at": "2026-12-26T06:37:42.594179+00:00",
   "feeds_checked": 18,
   "records_checked": 2197,
-  "expired_deadlines": 3,
+  "expired_deadlines": 14,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -17,9 +17,9 @@
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 179,
+    "likely_available": 178,
     "needs_verification": 2004,
-    "expired_or_closed": 14
+    "expired_or_closed": 15
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -413,26 +413,6 @@
   ],
   "review_queue_count": 50,
   "review_queue": [
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000004BTqnUAG",
-      "title": "令和８年度在宅医療現場における防犯機器等導入支援事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004BTqnUAG",
-      "deadline": "2026-12-26T00:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
     {
       "source_file": "jgrants-discovery.json",
       "id": "a0WJ200000CDbPLMA1",
@@ -1214,17 +1194,38 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ0000041nyrUAA",
-      "title": "令和8年度第3回 事業承継を契機とした成長支援事業(一般コース)",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ0000041nyrUAA",
-      "deadline": "2026-12-25T07:00:00.000Z",
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "15741COMPETITIVE_CALLen",
+      "title": "O-CEI 2nd OPEN CALL FOR UPTAKE PROJECTS",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45703720",
+      "deadline": "2027-01-14T17:00:00.000+0000",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "950922",
+      "title": "RESOLUCIÓN RECTORAL POR LA QUE SE HACE PUBLICA LA CONVOCATORIA 2027 DE\nAYUDAS AL PERSONAL INVESTIGADOR PARA LA PARTICIPACIÓN EN CONGRESOS\nCIENTÍFICOS Y PARA ESTANCIAS EN CENTROS DE INVESTIGACIÓN",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950922",
+      "deadline": "2027-01-15",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -1233,17 +1234,18 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ0000041oIDUAY",
-      "title": "令和8年度第3回 事業承継を契機とした成長支援事業(販路開拓コース)",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ0000041oIDUAY",
-      "deadline": "2026-12-25T07:00:00.000Z",
+      "source_file": "spain-discovery.json",
+      "id": "950946",
+      "title": "RESOLUCIÓN RECTORAL POR LA QUE SE HACE PUBLICA LA CONVOCATORIA 2027 DE\nAYUDAS PARA LA PARTICIPACIÓN EN CONGRESOS, CURSOS Y JORNADAS Y PARA\nESTANCIAS BREVES DE ESTUDIANTES DE DOCTORADO",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950946",
+      "deadline": "2027-01-15",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -1252,17 +1254,38 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDY2TMAX",
-      "title": "既存住宅流通活性化緊急促進事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDY2TMAX",
-      "deadline": "2026-12-25T08:00:00.000Z",
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "187670PROSPECTSEN",
+      "title": "Cross-border Programme North Macedonia - Albania under the Instrument of Pre-accession Assistance (IPA III) allocations for 2024",
+      "official_url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187670",
+      "deadline": "2027-01-15T11:00:16.000+0000",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "950911",
+      "title": "Resolución Rectoral por la que se convoca la XV Edición del programa INCUVI-Emprende de la Universidad de Vigo",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950911",
+      "deadline": "2027-01-18",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "unclassified",
       "score": 8,
@@ -1271,19 +1294,100 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDddWMAT",
-      "title": "【山形県】令和8年度山形県再生可能エネルギー(小水力発電)事業可能性調査事業費補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDddWMAT",
-      "deadline": "2026-12-25T08:15:00.000Z",
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17238COMPETITIVE_CALLen",
+      "title": "Proof of Concept & Technology Validation Call",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719",
+      "deadline": "2027-01-18T12:00:00.000+0000",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "unclassified",
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17563COMPETITIVE_CALLen",
+      "title": "FACTORYX",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939740",
+      "deadline": "2027-01-18T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17281COMPETITIVE_CALLen",
+      "title": "First Open Call",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222",
+      "deadline": "2027-01-18T23:59:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17101COMPETITIVE_CALLen",
+      "title": "Nano and advanced technologies for developing Diagnostic tools to improve the detection and the clinical management of non-communicable diseases - NanoDiagNCD",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43971674",
+      "deadline": "2027-01-19T12:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17261COMPETITIVE_CALLen",
+      "title": "PhotonQBoost Open Call 2-2026 for Solutions, Pilots, Missions, Trainings and Services",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45705096",
+      "deadline": "2027-01-19T16:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1291,105 +1395,10 @@
     },
     {
       "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDddXMAT",
-      "title": "【山形県】令和8年度地域主導型再生可能エネルギー導入支援事業費補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDddXMAT",
-      "deadline": "2026-12-25T08:15:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDXjxMAH",
-      "title": "【福井県】令和８年度 Ｖ２Ｈ充放電設備設置支援事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXjxMAH",
-      "deadline": "2026-12-25T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDXjyMAH",
-      "title": "【福井県】電気自動車用充電インフラ整備促進事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDXjyMAH",
-      "deadline": "2026-12-25T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYUlMAP",
-      "title": "令和８度誰もが楽しめる自然体験型観光推進事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYUlMAP",
-      "deadline": "2026-12-25T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDderMAD",
-      "title": "令和8年度SDS電子化補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDderMAD",
-      "deadline": "2026-12-25T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDdfpMAD",
-      "title": "令和８年度　観光産業の活性化促進事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDdfpMAD",
-      "deadline": "2026-12-25T14:59:00.000Z",
+      "id": "a0WfQ000004BTqnUAG",
+      "title": "令和８年度在宅医療現場における防犯機器等導入支援事業",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004BTqnUAG",
+      "deadline": "2026-12-26T00:00:00.000Z",
       "deadline_state": "upcoming",
       "source_status": "acceptance-open-api-filtered",
       "application_state": "expired_or_closed",
