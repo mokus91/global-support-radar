@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T13:08:32.053854+00:00",
+  "generated_at": "2026-12-27T13:23:04.192599+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 3,
-  "pending_review": 401,
+  "new_candidates": 1,
+  "pending_review": 402,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
@@ -67,6 +67,23 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "47cb2dd75c8e68e07b48",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Transparency data: Small boat activity in the English Channel",
+      "url": "https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats",
+      "published_at": "2026-12-27T08:26:18+00:00",
+      "summary": "Data on the number of migrants arriving in the UK in small boats and those who were prevented by French authorities from crossing the English Channel.",
+      "matched_keywords": [
+        "grant",
+        "grants"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "880d1b3e0841d35e1ee9",
       "country_code": "GB",

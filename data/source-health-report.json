@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T13:04:59.306023+00:00",
+  "generated_at": "2026-12-27T13:18:53.353826+00:00",
   "checked_records": 313,
-  "reachable": 223,
-  "http_errors": 53,
-  "check_failed": 37,
-  "page_changed": 97,
-  "pending_change_reviews": 3728,
-  "page_baseline_created": 5,
+  "reachable": 220,
+  "http_errors": 50,
+  "check_failed": 43,
+  "page_changed": 95,
+  "pending_change_reviews": 3818,
+  "page_baseline_created": 0,
   "content_review_due": 118,
   "important_note": "Daily checks test URL availability and compare a bounded 64 KB page sample with the previous run. A detected page change is only a review signal. It does not verify programme status, amounts, deadlines, eligibility or application rules. Benefit facts are never auto-edited.",
   "results": [
@@ -19,10 +19,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ae-dubai-sme-funding-startups",
@@ -33,7 +33,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -46,10 +46,10 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ae-sme-in-a-box",
@@ -60,17 +60,17 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ae-social-welfare",
       "country_code": "AE",
       "name_en": "United Arab Emirates — social welfare programmes",
       "url": "https://u.ae/en/information-and-services/social-affairs/social-welfare/social-welfare-programmes",
-      "content_sample_sha256": "300ec4aa2c8b10edb24a632bcec4e34044d0bb23b6a18d80e5bf0c794b2f2326",
+      "content_sample_sha256": "778c0c8f1ffd780f246db121e216981d7a590d099f600be5de8117fb39484c5d",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -78,7 +78,7 @@
       "final_url": "https://u.ae/en/information-and-services/social-affairs/social-welfare/social-welfare-programmes",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -87,7 +87,7 @@
       "country_code": "AE",
       "name_en": "UAE — National Programme for Small and Medium Enterprises",
       "url": "https://www.moet.gov.ae/en/national-programme",
-      "content_sample_sha256": "cd08754cc4419ce1a6bce7bb811d0030f236662f90d42e95a09a05fc682308a1",
+      "content_sample_sha256": "b6346e6b61418f9f1ee90714187cbcafb419a468970721a936bc8e24d4502bdd",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -95,7 +95,7 @@
       "final_url": "https://www.moet.gov.ae/en/national-programme",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -108,10 +108,10 @@
       "http_status": 307,
       "error": "HTTP Error 307: Temporary Redirect",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-at",
@@ -122,7 +122,7 @@
       "http_status": 307,
       "error": "HTTP Error 307: Temporary Redirect",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -135,7 +135,7 @@
       "http_status": null,
       "error": "The read operation timed out",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -144,7 +144,7 @@
       "country_code": "AU",
       "name_en": "Australia — business grants and programmes",
       "url": "https://business.gov.au/grants-and-programs",
-      "content_sample_sha256": "cbf471d1e5cd200bd5ca6ee55d0aa13417813ccb3d9c0e580d4e5ff688cae74c",
+      "content_sample_sha256": "01f47d6f1e64804b331910238a0ce15c8b4f10fdbf326e16ae5d6f00a9be26f3",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -152,7 +152,7 @@
       "final_url": "https://business.gov.au/grants-and-programs",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -165,10 +165,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "bd-idea-sme-entrepreneur-grant-portal",
@@ -183,7 +183,7 @@
       "final_url": "https://apply.idea.gov.bd/sme/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -196,10 +196,10 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "bd-sme-foundation-business-support",
@@ -210,7 +210,7 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -223,10 +223,10 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-be",
@@ -237,7 +237,7 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -246,7 +246,7 @@
       "country_code": "BG",
       "name_en": "Bulgaria — official EU and national funding portal",
       "url": "https://www.eufunds.bg/bg",
-      "content_sample_sha256": "1d4edca1b1c5d064867265170608b4bfaecb19b382589fd4eb6c5db12ea786a1",
+      "content_sample_sha256": "f80ec393350a2c5f459b2ca67a2b68f9cf89a2befacceffb7ecc30f5ebcf71a3",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -254,17 +254,17 @@
       "final_url": "https://www.eufunds.bg/bg",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-bg",
       "country_code": "BG",
       "name_en": "Bulgaria — EU funds national portal",
       "url": "https://www.eufunds.bg/bg",
-      "content_sample_sha256": "1d4edca1b1c5d064867265170608b4bfaecb19b382589fd4eb6c5db12ea786a1",
+      "content_sample_sha256": "f80ec393350a2c5f459b2ca67a2b68f9cf89a2befacceffb7ecc30f5ebcf71a3",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -272,7 +272,7 @@
       "final_url": "https://www.eufunds.bg/bg",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -289,10 +289,10 @@
       "final_url": "https://tamkeen.bh/en/programs/tamweel-2/",
       "etag": null,
       "last_modified": "Thu, 24 Dec 2026 10:11:50 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "bh-tamkeen-isteshara-advisory",
@@ -307,10 +307,10 @@
       "final_url": "https://tamkeen.bh/en/programs/advisory/",
       "etag": null,
       "last_modified": "Thu, 24 Dec 2026 10:10:36 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "bh-tamkeen-programmes",
@@ -324,11 +324,11 @@
       "http_status": 200,
       "final_url": "https://tamkeen.bh/en/programs/",
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 10:13:06 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Sun, 27 Dec 2026 10:14:03 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "br-bolsa-familia-2026",
@@ -343,10 +343,10 @@
       "final_url": "https://www.gov.br/pt-br/servicos/receber-o-bolsa-familia",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "br-cadastro-unico-programmes",
@@ -361,7 +361,7 @@
       "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/cadastro-unico",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -378,10 +378,10 @@
       "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/acesso-a-alimentos-e-a-agua/programa-fomento-rural",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "br-social-programmes",
@@ -396,7 +396,7 @@
       "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -407,27 +407,27 @@
       "url": "https://www.gov.bw/taxonomy/term/135?page=0",
       "status": "check_failed",
       "http_status": null,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ca-benefits",
       "country_code": "CA",
       "name_en": "Canada — Benefits Finder",
       "url": "https://www.canada.ca/en/services/benefits/finder.html",
-      "content_sample_sha256": "c9e15303b436ec8284cdf92c2d365e63d5b2e14b80de55777c8c4057aaf4b662",
+      "content_sample_sha256": "4199092f840cd96d547d8d707e69f3fd0065c724e59fb1fcd26a7b9dcf7d8673",
       "page_change": "changed",
-      "page_sample_bytes": 31272,
+      "page_sample_bytes": 31270,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.canada.ca/en/services/benefits/finder.html",
       "etag": null,
       "last_modified": "Fri, 25 Dec 2026 14:45:17 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -436,33 +436,33 @@
       "country_code": "CA",
       "name_en": "Canada — business supports and funding",
       "url": "https://ised-isde.canada.ca/site/ised/en/supports-for-business",
-      "content_sample_sha256": "38c0bd28e82b169133544f9d08fc4fa1c947603d2bbec3e934032be5381dfe38",
+      "content_sample_sha256": "13330ecad605fa518101fcb9ace40a1baf7741bf97341642259ddbb049a82b02",
       "page_change": "changed",
       "page_sample_bytes": 44560,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://ised-isde.canada.ca/site/ised/en/supports-for-business",
-      "etag": "\"1798290310\"",
-      "last_modified": "Sat, 26 Dec 2026 13:05:10 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "\"1798377543\"",
+      "last_modified": "Sun, 27 Dec 2026 13:19:03 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "ca-grants",
       "country_code": "CA",
       "name_en": "Canada — government grants and funding",
       "url": "https://www.canada.ca/en/government/grants-funding.html",
-      "content_sample_sha256": "5ef8aabf46b1672a1ce7d66b3d7a5da29026b1e9f42b88a2d57810ce7c5163da",
+      "content_sample_sha256": "01a4a14e37e7be7224e280442daff04a706b5a2165a6564ff45688d6f97f7fd2",
       "page_change": "changed",
-      "page_sample_bytes": 20097,
+      "page_sample_bytes": 20095,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.canada.ca/en/government/grants-funding.html",
       "etag": null,
       "last_modified": "Fri, 25 Dec 2026 14:59:06 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -471,25 +471,25 @@
       "country_code": "CA",
       "name_en": "Canada — Grants and Funding Finder",
       "url": "https://www.canada.ca/en/services/benefits/benefits-financial-support.html",
-      "content_sample_sha256": "e23e62949a9110a85aec44a36dab27a28cc763f90ce1ab861ce43b1b21b9e53e",
+      "content_sample_sha256": "ed5f0c4c8fa0d1c64fcf4632bc5a151cb8faeaa3d35ae7f891037d5f415953ef",
       "page_change": "changed",
-      "page_sample_bytes": 24468,
+      "page_sample_bytes": 24466,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.canada.ca/en/services/benefits/benefits-financial-support.html",
       "etag": null,
       "last_modified": "Fri, 25 Dec 2026 14:34:12 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "national-ch-business-1",
       "country_code": "CH",
       "name_en": "Switzerland — Innosuisse support offers",
       "url": "https://www.innosuisse.admin.ch/en/support-offers",
-      "content_sample_sha256": "8c3255839f7ca46206e000bda368cc75a6de8b6e7eed579b17e1f27465f891dd",
+      "content_sample_sha256": "5168008848d298b946cf249995de41f1156ac4bf212c471cd3f158e4650e1e39",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -497,7 +497,7 @@
       "final_url": "https://www.innosuisse.admin.ch/en/support-offers",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -514,10 +514,10 @@
       "final_url": "https://widu.africa/cote-divoire",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "cl-fondos-gob",
@@ -528,7 +528,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -541,7 +541,7 @@
       "http_status": null,
       "error": "<urlopen error [Errno -5] No address associated with hostname>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -558,7 +558,7 @@
       "final_url": "https://www.chileemprende.gob.cl/",
       "etag": "\"6b21af97-8e7\"",
       "last_modified": "Tue, 15 Dec 2026 21:22:31 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -575,10 +575,10 @@
       "final_url": "https://widu.africa/cameroon",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "cn-shanghai-suishendui-business-policy-hub",
@@ -593,7 +593,7 @@
       "final_url": "https://english.shanghai.gov.cn/en-Business-BusinessFinancing/20260818/e878714f83c340bb93654b03ae299246.html",
       "etag": "\"6b126149-60f5\"",
       "last_modified": "Fri, 04 Dec 2026 06:44:25 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -610,10 +610,10 @@
       "final_url": "https://prosperidadsocial.gov.co/programas/economia-popular-para-el-cambio/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "co-sena-fondo-emprender-seed-capital",
@@ -628,10 +628,10 @@
       "final_url": "https://www.sena.edu.co/empleabilidad/fondo-emprender",
       "etag": "\"6b2951fa-954\"",
       "last_modified": "Mon, 21 Dec 2026 16:21:14 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "national-co-business-1",
@@ -646,7 +646,7 @@
       "final_url": "https://www.innovamos.gov.co/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -663,7 +663,7 @@
       "final_url": "https://prosperidadsocial.gov.co/programas/economia-popular-para-el-cambio/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -680,10 +680,10 @@
       "final_url": "https://eufunds.com.cy/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-cy",
@@ -698,7 +698,7 @@
       "final_url": "https://eufunds.com.cy/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -707,7 +707,7 @@
       "country_code": "CZ",
       "name_en": "Czechia — official EU and national funding portal",
       "url": "https://www.dotaceeu.cz/cs/uvod",
-      "content_sample_sha256": "be9f890f5435f3eae1551ee5ea4e6a9f006e2160b0a49dcf9465fcce73e87b85",
+      "content_sample_sha256": "ed6ba0e690bed7a026f790d83dbccc0627caaccbd8374a9d0b6c525c4aa87922",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -715,17 +715,17 @@
       "final_url": "https://www.dotaceeu.cz/cs/uvod",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-cz",
       "country_code": "CZ",
       "name_en": "Czechia — EU funds national portal",
       "url": "https://www.dotaceeu.cz/cs/uvod",
-      "content_sample_sha256": "3e2dc89179e29abe3376b91b519aee1ba8136f0bc74417b3c4fc42fb2c3d62b6",
+      "content_sample_sha256": "2688f68115f3c44f020a4a97eff8625cffb9d438d5fb41e0215e26460a6d11b4",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -733,7 +733,7 @@
       "final_url": "https://www.dotaceeu.cz/cs/uvod",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -742,33 +742,33 @@
       "country_code": "DE",
       "name_en": "Germany — official EU and national funding portal",
       "url": "https://www.bmwk.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html",
-      "content_sample_sha256": "a9b8d7dae2d39b8e28c63b8fccd48c767eb89e7b352bf4da2865a2ec6e8949ff",
+      "content_sample_sha256": "fd2cdaede099ecf1b3a12be0077722536c2a28cff7585817da216c668517ae3a",
       "page_change": "changed",
-      "page_sample_bytes": 15099,
+      "page_sample_bytes": 15101,
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=279bd99e-b26b-4e71-b187-502e6b49c997&ssb=17116283700&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=8146e3b2-dxzy-4b9a-9fe3-b95395a88d43&ssk=botmanager_support@radware.com&ssm=99205928237323222101769209223133&ssn=19d5be989a2c0e1ce117d0e0eca0d6de89270123a153-32e5-465d-9ee2f2&sso=45742e4b-397b8aa8f00d4fb8ba8ba0c160b989158eefb3f3da904d90&ssp=24100929151798282439179828628477726&ssq=18370329031515233185990315990523081665405&ssr=NC4xNTQuMTU1LjQz&sst=GlobalSupportRadar/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwMTIzYTE1My0zMmU1LTQ2NWQtOWU0Yi0zOTdiOGFhOGYwMGQxLTE3OTgyOTAzMTU5NDAwLTAwMmZlM2UyY2RhODhkMjM0ZjMxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUiLCJ1em14IjoiN2ZjMDAwZGNlN2ZkOTAtMGM3Ni00ZTg1LWE4NGQtNGQ5NTg2NmQ1MmU0MS0xNzk4MjkwMzE1OTQwMC0wMTNjNjNmNGUwZTc1NzYwZDEzMTAifQ==",
+      "final_url": "https://validate.perfdrive.com/?ssa=d51e58f6-d6f6-41ac-ae83-9fd53a23d47e&ssb=66704270660&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=63677189-dxzy-493f-ac48-18b9d5e37f96&ssk=botmanager_support@radware.com&ssm=90895496453157179108241645886307&ssn=380ff4a5ce25dd8e16277b937fc73ff7f3d8ea41ce14-cfe7-4ed1-b25cbd&sso=6c0ae046-d3672b4789225726f9580abf3b096c533cf6bf5afaf8e065&ssp=31926112121798385442179838148963670&ssq=15822717755118679362077551563952807059817&ssr=MTMwLjEzMS41NS4yMjk=&sst=GlobalSupportRadar/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBlYTQxY2UxNC1jZmU3LTRlZDEtYjA0Ni1kMzY3MmI0Nzg5MjIxLTE3OTgzNzc1NTExMTcwLTAwMjZhYzcyODVmY2E1ZjU4NmMxMCIsInV6bXgiOiI3ZmMwMDBlZTNkMjg0Mi0zYjcyLTQ1MDYtYWVmNC1kOWM5OGNkZDExNzAxLTE3OTgzNzc1NTExMTcwLTAxM2U4NmQyZDM1NDVhYjNmZmExMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ==",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-de",
       "country_code": "DE",
       "name_en": "Germany — EU funds national portal",
       "url": "https://www.bmwk.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html",
-      "content_sample_sha256": "4b87e98b7d57ec52526a2a9e9bb591dd9c4df75ed342edd4e72af9a9c3425b19",
+      "content_sample_sha256": "4be407ca306e531408d8ce04b347f5cd8aa7ff46ae3def2401e177e02cbb2cab",
       "page_change": "changed",
-      "page_sample_bytes": 15099,
+      "page_sample_bytes": 15101,
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=5b0cd2d8-67a5-4c99-a54a-1220abe09b87&ssb=13234230170&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=3bfecce0-dxzy-4779-ab44-e264abec77af&ssk=botmanager_support@radware.com&ssm=27472235133307863104661686661947&ssn=d2ddc1d56f7a234d5d76ac372955a9a122b9122a56d4-9bcc-4a03-b2d735&sso=d708b700-65392d11b5c27f64e96201381cd2971fcfd4afac225d4dd3&ssp=53108688021798220235179823384860788&ssq=76672539031695383862290316230913237377034&ssr=NC4xNTQuMTU1LjQz&sst=GlobalSupportRadar/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwidXpteCI6IjdmYzAwMGJkNzNiMjU5LTVkMmUtNGZkZi1hZjgwLTM3Yjc0YThiNTRjODEtMTc5ODI5MDMxNjY4MjAtMDEzZjdhMTg1ZDNiYTM4ZTI2MjEwIiwiX191em1mIjoiN2Y5MDAwMTIyYTU2ZDQtOWJjYy00YTAzLWI3MDAtNjUzOTJkMTFiNWMyMS0xNzk4MjkwMzE2NjgyMC0wMDJlNDVkOWMwM2NhN2ZjMWExMTAifQ==",
+      "final_url": "https://validate.perfdrive.com/?ssa=2bb288c1-8060-4285-969e-6066970e2aec&ssb=66704270660&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=54702d1f-dxzy-4b18-8745-159abbabbfb3&ssk=botmanager_support@radware.com&ssm=90895496453157179108241645886307&ssn=380ff4a5003890e9be51555fd3ea3ff7f3d87c238dfa-873b-4226-b25cbd&sso=6c0aedea-0e5c1edab7245726f9586cc851f964d8ff2a0895faf8e065&ssp=31926112121798385442179838148963670&ssq=15822717755118679362077551563952807059817&ssr=MTMwLjEzMS41NS4yMjk=&sst=GlobalSupportRadar/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwY2E2ZGY2MWQtNzQ0My00OWE2LTg5OTYtYTM0YjJhZThmM2VjMS0xNzk4Mzc3NTUxNjMxMC0wMTNhODc1NGYwOTNlMWViY2Q3MTAiLCJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwN2MyMzhkZmEtODczYi00MjI2LWJkZWEtMGU1YzFlZGFiNzI0MS0xNzk4Mzc3NTUxNjMxMC0wMDJlMTQ5NjJmZDFkZGUyZTM3MTAifQ==",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -785,10 +785,10 @@
       "final_url": "https://eufonde.dk/",
       "etag": null,
       "last_modified": "Fri, 18 Dec 2026 09:01:53 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-dk",
@@ -803,7 +803,7 @@
       "final_url": "https://eufonde.dk/",
       "etag": null,
       "last_modified": "Fri, 18 Dec 2026 09:01:53 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -812,33 +812,33 @@
       "country_code": "EE",
       "name_en": "Estonia — official EU and national funding portal",
       "url": "https://www.rtk.ee/",
-      "content_sample_sha256": "9320d4e3b11b6468fd28d1a9a130e3eacf6325055f155494c74759604752c580",
+      "content_sample_sha256": "1c99402aa612e7b054a958bf90a9227895e7f9923529f0db7e17691a292ae20e",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.rtk.ee/",
       "etag": null,
-      "last_modified": "Sat, 26 Dec 2026 12:11:54 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Sun, 27 Dec 2026 12:52:22 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-ee",
       "country_code": "EE",
       "name_en": "Estonia — EU funds national portal",
       "url": "https://www.rtk.ee/",
-      "content_sample_sha256": "9320d4e3b11b6468fd28d1a9a130e3eacf6325055f155494c74759604752c580",
+      "content_sample_sha256": "1c99402aa612e7b054a958bf90a9227895e7f9923529f0db7e17691a292ae20e",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.rtk.ee/",
       "etag": null,
-      "last_modified": "Sat, 26 Dec 2026 12:11:54 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Sun, 27 Dec 2026 12:52:22 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -847,33 +847,33 @@
       "country_code": "ES",
       "name_en": "Spain — official EU and national funding portal",
       "url": "https://fondoseuropeos.gob.es/",
-      "content_sample_sha256": "7c8aeb6c42a55c292cc8f731115288c0e96ff67e48b924a6b63f7818f9005914",
+      "content_sample_sha256": "1ef6aaa07e1c02b0b3cd08957da634158c6545c928655f08d64dd62945d69569",
       "page_change": "changed",
       "page_sample_bytes": 52233,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://fondoseuropeos.gob.es/es-es/Paginas/Inicio.aspx",
       "etag": null,
-      "last_modified": "Sat, 26 Dec 2026 13:05:23 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Sun, 27 Dec 2026 13:19:17 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-es",
       "country_code": "ES",
       "name_en": "Spain — EU funds national portal",
       "url": "https://fondoseuropeos.gob.es",
-      "content_sample_sha256": "743639488a4eac460f420b07846b9749cecfe40e1281ac633e7095c2c76c4d2f",
+      "content_sample_sha256": "51fa7c3523f6382d45482b3b39d6484388ba958d3722b59d6d59850e3200d3f1",
       "page_change": "changed",
       "page_sample_bytes": 52233,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://fondoseuropeos.gob.es/es-es/Paginas/Inicio.aspx",
       "etag": null,
-      "last_modified": "Sat, 26 Dec 2026 13:05:24 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Sun, 27 Dec 2026 13:19:17 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -882,7 +882,7 @@
       "country_code": "ET",
       "name_en": "Ethiopia — Development Bank of Ethiopia MSME and women enterprise finance programmes",
       "url": "https://dbe.com.et/?stm_works=external-fund-credit-management",
-      "content_sample_sha256": "54294f08f9b4a873bec91f8d47cdcf73a16b1e1577ab5637bf24fcabc760336a",
+      "content_sample_sha256": "04adb1c9509646be140cc56aa2d3336813e21b6b7079a6a5b0d926a5b8bd796f",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -890,10 +890,10 @@
       "final_url": "https://dbe.com.et/?stm_works=external-fund-credit-management",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "et-gef-small-grants-op8-2026",
@@ -904,10 +904,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "et-inclusive-insurance-challenge-fund-2026-closed",
@@ -918,10 +918,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "et-pact-agriculture-climate-transformation-programme",
@@ -932,10 +932,10 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "et-rural-productive-safety-net-programme",
@@ -944,12 +944,12 @@
       "url": "https://www.moa.gov.et/program-and-projects/",
       "status": "check_failed",
       "http_status": null,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
+      "error": "<urlopen error timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "et-startup-proclamation-grants-credit-guarantee",
@@ -964,10 +964,10 @@
       "final_url": "https://www.startupethiopia.et/Designation",
       "etag": "\"16et77a9dta1bbv\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "eu-access-finance",
@@ -978,7 +978,7 @@
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -995,7 +995,7 @@
       "final_url": "https://europa.eu/youreurope/business/growing/getting-funding-and-support/index_en.htm",
       "etag": "\"22c6b-6633db067a000\"",
       "last_modified": "Tue, 22 Dec 2026 19:07:44 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1012,7 +1012,7 @@
       "final_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
       "etag": "\"ea39-6632474b11a00\"",
       "last_modified": "Mon, 21 Dec 2026 13:01:28 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1021,14 +1021,11 @@
       "country_code": "EU",
       "name_en": "EU — national portals for shared-management funds",
       "url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en",
+      "status": "http_error",
+      "http_status": 429,
+      "error": "HTTP Error 429: Too Many Requests",
       "page_change": "not_available",
-      "content_check_error": "HTTP Error 429: Too Many Requests",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en",
-      "etag": null,
-      "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1045,7 +1042,7 @@
       "final_url": "https://strategic-technologies.europa.eu/get-funding_en",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1062,7 +1059,7 @@
       "final_url": "https://www.businessfinland.fi:443/palvelut/tieto-ja-neuvonta/eurahoitusneuvonta/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1079,28 +1076,28 @@
       "final_url": "https://www.businessfinland.fi:443/palvelut/tieto-ja-neuvonta/eurahoitusneuvonta/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "fj-first-home-land-assistance",
       "country_code": "FJ",
       "name_en": "Fiji — first home and first land purchase assistance",
       "url": "https://www.housing.gov.fj/programmes",
-      "content_sample_sha256": "cc1338e983770a16a44416e27edc6878d67df8125edaab584d6ddb1bf2cdbf69",
+      "content_sample_sha256": "0f8e4de079566677239755a42a7c667da9afbd14c5daf8ccef6d32bff9cfb7f6",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.housing.gov.fj/programmes",
-      "etag": "W/\"75b07633d27593c91ec39c295818d482\"",
+      "etag": "W/\"8e1ae814a5a179aabb664aefca290588\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "fj-msme-programmes",
@@ -1111,10 +1108,10 @@
       "http_status": null,
       "error": "<urlopen error timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "fj-young-entrepreneurship-scheme",
@@ -1129,25 +1126,25 @@
       "final_url": "https://www.mcttt.gov.fj/wp-content/uploads/2026/01/YES-Policy-23-December-2025.pdf",
       "etag": null,
       "last_modified": "Thu, 22 Jan 2026 22:50:08 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "eu-national-funds-fr",
       "country_code": "FR",
       "name_en": "France — EU funds national portal",
       "url": "https://www.europe-en-france.gouv.fr/fr",
-      "content_sample_sha256": "7b69671cf61da1f56397c06a8362c5923e8d8ac0dcf84c944d55c87fc58558f3",
+      "content_sample_sha256": "564ec635dfd7e8cc8e364cce86c7d8c1ac5336ae40a30ba89a76ce62c5a57523",
       "page_change": "changed",
-      "page_sample_bytes": 5710,
+      "page_sample_bytes": 5712,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.europe-en-france.gouv.fr/fr",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1156,7 +1153,7 @@
       "country_code": "FR",
       "name_en": "France — Aides-territoires local public aid finder",
       "url": "https://aides-territoires.beta.gouv.fr/",
-      "content_sample_sha256": "38ef6d0b3dd79131058cf11f382ea4a792dedca3a11687dc8dbd3acc56a5bea3",
+      "content_sample_sha256": "d296f131e47372caf67f8e210497a2768fa952efaa48a37486851f37d69a66a6",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -1164,7 +1161,7 @@
       "final_url": "https://aides-territoires.beta.gouv.fr/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1173,18 +1170,18 @@
       "country_code": "FR",
       "name_en": "France — official EU and national funding portal",
       "url": "https://www.europe-en-france.gouv.fr/fr",
-      "content_sample_sha256": "e08298515f181ca1dde0a92471df24fefc453d2bc342d08e307b9a690ce2e98c",
+      "content_sample_sha256": "ab1a56f24c459d9509d616f3e46c9d053d8bd72a81e84f5ac2e807bd36545504",
       "page_change": "changed",
-      "page_sample_bytes": 5710,
+      "page_sample_bytes": 5712,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.europe-en-france.gouv.fr/fr",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "fr-mesdroits-sociaux",
@@ -1195,7 +1192,7 @@
       "http_status": 407,
       "error": "HTTP Error 407: Proxy Authentication Required",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1204,15 +1201,15 @@
       "country_code": "GB",
       "name_en": "United Kingdom — business finance and support",
       "url": "https://www.gov.uk/business-finance-support",
-      "content_sample_sha256": "b3e8e28d4bca021e2fb183697c94842c661be1f2ebe5dcf663c58b8e64004092",
+      "content_sample_sha256": "6edbc0206328b22cc6078cda53ef11227a1a690219756fa17bdf01a408e27c14",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.gov.uk/business-finance-support",
-      "etag": "W/\"dc12a31b422755620fd7793c05808a02\"",
+      "etag": "W/\"e3d559e7258a621fb3550675cccba9f2\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1229,7 +1226,7 @@
       "final_url": "https://find-government-grants.service.gov.uk/grants",
       "etag": "\"14ap28vt2sc1poc\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1246,7 +1243,7 @@
       "final_url": "https://find-government-grants.service.gov.uk/",
       "etag": "\"1kvojzoc5ed2n\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1263,7 +1260,7 @@
       "final_url": "https://find-government-grants.service.gov.uk/grants",
       "etag": "\"14ap28vt2sc1poc\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1272,15 +1269,15 @@
       "country_code": "GB",
       "name_en": "United Kingdom — International Development Funding Finder",
       "url": "https://www.gov.uk/international-development-funding",
-      "content_sample_sha256": "b860e58d826935d2aee359e0438346127f21b22c0b9c324b062eff763421b305",
+      "content_sample_sha256": "4b8270279ab631611d290d61882402a4b7e5934427a4f44e29a484dde36fa627",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.gov.uk/international-development-funding",
-      "etag": "W/\"2642798107cd5c89bb2460ac6c1cba93\"",
+      "etag": "W/\"0a0e03ab3b82479b749c367ac555efdc\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1293,10 +1290,10 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "gh-leap",
@@ -1311,7 +1308,7 @@
       "final_url": "https://leap.mogcsp.gov.gh/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1328,10 +1325,10 @@
       "final_url": "https://leap.mogcsp.gov.gh/statement-on-implementation-of-emergency-leap/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "gh-leap-cash-transfer-2026",
@@ -1346,10 +1343,10 @@
       "final_url": "https://leap.mogcsp.gov.gh/home/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "gh-sif-gwyesco-women-youth-2026",
@@ -1364,10 +1361,10 @@
       "final_url": "https://apply.sifinghana.gov.gh/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "global-eeas-grants",
@@ -1380,9 +1377,9 @@
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.eeas.europa.eu/eeas/grants_en",
-      "etag": "W/\"1798270314-gzip\"",
-      "last_modified": "Sat, 26 Dec 2026 07:31:54 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "W/\"1798363837-gzip\"",
+      "last_modified": "Sun, 27 Dec 2026 09:30:37 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1399,7 +1396,7 @@
       "final_url": "https://www.fao.org/small-grants-program/",
       "etag": null,
       "last_modified": "Thu, 24 Dec 2026 17:09:15 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1408,15 +1405,15 @@
       "country_code": "GLOBAL",
       "name_en": "Global — World Bank Social Protection Response programme",
       "url": "https://www.worldbank.org/en/programs/social-protection-response",
-      "content_sample_sha256": "dae20ad4800bd4b629c9681bb200eba785003490ade32f85db07bfd8b1f2b337",
+      "content_sample_sha256": "c3c92416500045c3c7a45390da728053e76adc1eec9adb25f97b3c115786a9f3",
       "page_change": "changed",
-      "page_sample_bytes": 14403,
+      "page_sample_bytes": 14405,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.worldbank.org/en/programs/social-protection-response",
       "etag": null,
-      "last_modified": "Wed, 23 Dec 2026 10:22:07 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Wed, 23 Dec 2026 11:22:03 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1429,7 +1426,7 @@
       "http_status": null,
       "error": "Remote end closed connection without response",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1442,10 +1439,10 @@
       "http_status": null,
       "error": "Remote end closed connection without response",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "hk-bud-fund",
@@ -1460,7 +1457,7 @@
       "final_url": "https://www.bud.hkpc.org/",
       "etag": "\"2f-654d4eac10fc5\"",
       "last_modified": "Mon, 22 Jun 2026 10:15:08 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1477,7 +1474,7 @@
       "final_url": "https://www.smelink.gov.hk/en/web/sme-portal/government-funding-schemes.html",
       "etag": null,
       "last_modified": "Mon, 20 Jul 2026 08:39:00 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1494,10 +1491,10 @@
       "final_url": "https://eufondovi.gov.hr/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "hu-eu-funds-single-portal",
@@ -1508,10 +1505,10 @@
       "http_status": null,
       "error": "<urlopen error [Errno 111] Connection refused>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "id-bizhub-self-employment-support",
@@ -1526,7 +1523,7 @@
       "final_url": "https://bizhub.kemnaker.go.id/",
       "etag": "\"tdmbn72ngm2gg7\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1535,15 +1532,11 @@
       "country_code": "ID",
       "name_en": "Indonesia — Government Investment Center ultra-micro financing",
       "url": "https://pip-baru.kemenkeu.go.id/",
-      "content_sample_sha256": "18712647fce28097981728468154f6e1b1f7e7af9ff42f69d065afa6bdff7f2e",
-      "page_change": "baseline_created",
-      "page_sample_bytes": 756,
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://pip-baru.kemenkeu.go.id/",
-      "etag": "\"6957a1ca-2f4\"",
-      "last_modified": "Fri, 02 Jan 2026 10:45:30 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "status": "check_failed",
+      "http_status": null,
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1148)>",
+      "page_change": "not_available",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1556,10 +1549,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "national-id-business-1",
@@ -1570,7 +1563,7 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1579,7 +1572,7 @@
       "country_code": "IE",
       "name_en": "Ireland — Enterprise Ireland supports",
       "url": "https://www.enterprise-ireland.com/en/supports",
-      "content_sample_sha256": "fea62faa3c166ec6721d3a91d5666e66aadd4e9a34a75eb4b030f34bae0986d3",
+      "content_sample_sha256": "55b5393d7a9b5036fd7003310b1173c3af55aecc66b6618fc48840522ef077e5",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -1587,7 +1580,7 @@
       "final_url": "https://www.enterprise-ireland.com/en/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1596,18 +1589,18 @@
       "country_code": "IE",
       "name_en": "Ireland — official EU and national funding portal",
       "url": "https://www.eufunds.ie/",
-      "content_sample_sha256": "362e8ce14dae1046299dc4da23807f9209f1f4efc1e91c78b9991535f2f7913e",
+      "content_sample_sha256": "5825efb34f8ed7102d97d299d46e796238eb68a345a5b20c8e6eb2a9bb05ce14",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.eufunds.ie/",
       "etag": null,
-      "last_modified": "Fri, 25 Dec 2026 15:33:34 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Sat, 26 Dec 2026 15:33:42 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "ie-social",
@@ -1618,7 +1611,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1635,7 +1628,7 @@
       "final_url": "https://www.myscheme.gov.in/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1648,7 +1641,7 @@
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1661,7 +1654,7 @@
       "http_status": null,
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1674,7 +1667,7 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1691,7 +1684,7 @@
       "final_url": "https://www.startupindia.gov.in/",
       "etag": null,
       "last_modified": "Wed, 23 Dec 2026 10:14:50 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1704,7 +1697,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1717,10 +1710,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "jp-cabinet-startup-support-portal",
@@ -1735,10 +1728,10 @@
       "final_url": "https://www.cas.go.jp/jp/seisaku/su-portal/support.html",
       "etag": "\"ef62409e78965decd302f823bdc0b5a5\"",
       "last_modified": "Sun, 27 Sep 2026 05:06:22 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "jp-egov-benefits",
@@ -1749,7 +1742,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1766,7 +1759,7 @@
       "final_url": "https://www.jgrants-portal.go.jp/",
       "etag": "W/\"15145-1a2887e0938\"",
       "last_modified": "Fri, 18 Dec 2026 09:31:31 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1775,7 +1768,7 @@
       "country_code": "JP",
       "name_en": "Japan — Mirasapo Plus current SME grants and subsidies",
       "url": "https://mirasapo-plus.go.jp/",
-      "content_sample_sha256": "5a7a49ae5d46461cc1ba7df9c81a6de9fdf89e3f74e874fe07cbcb67fd68851c",
+      "content_sample_sha256": "8ecfa1ee517b925ee1adcc2097d8c93bc325ce1b1a8c1cf802f6f75d47d1c687",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -1783,10 +1776,10 @@
       "final_url": "https://mirasapo-plus.go.jp/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ke-agpo-youth-women-pwd-procurement",
@@ -1797,10 +1790,10 @@
       "http_status": 502,
       "error": "HTTP Error 502: Bad Gateway",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ke-inua-jamii",
@@ -1811,7 +1804,7 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1828,17 +1821,17 @@
       "final_url": "https://www.msme.go.ke/official-rollout-free-nyota-agpo-digital-training-program",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ke-social-protection-ecitizen",
       "country_code": "KE",
       "name_en": "Kenya — State Department for Social Protection eCitizen services",
       "url": "https://socialprotection.ecitizen.go.ke/",
-      "content_sample_sha256": "ba227601467bfedc52cb06983fdff0761a0ebbb3950f6a5eaef08d327ae14215",
+      "content_sample_sha256": "f07a25a31cad3eef5a154bb4d3d177255090e0ddadb1266e7eba00b9a1d2d2f6",
       "page_change": "changed",
       "page_sample_bytes": 39814,
       "status": "reachable",
@@ -1846,7 +1839,7 @@
       "final_url": "https://socialprotection.ecitizen.go.ke/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1863,10 +1856,10 @@
       "final_url": "https://www.portal.youthfund.go.ke/",
       "etag": null,
       "last_modified": "Sat, 03 Oct 2026 17:09:24 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ke-youth-enterprise-development-fund",
@@ -1874,17 +1867,17 @@
       "name_en": "Kenya — Youth Enterprise Development Fund business finance for youth",
       "url": "https://www.portal.youthfund.go.ke/",
       "content_sample_sha256": "25c6a684c6c0714748d5a9f5b6aff2f5d7a3f906a931f1b4be988386cece93fa",
-      "page_change": "baseline_created",
+      "page_change": "unchanged",
       "page_sample_bytes": 41495,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.portal.youthfund.go.ke/",
       "etag": null,
       "last_modified": "Sat, 03 Oct 2026 17:09:24 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ke-youthfund",
@@ -1899,7 +1892,7 @@
       "final_url": "https://www.youthfund.go.ke/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1908,7 +1901,7 @@
       "country_code": "KR",
       "name_en": "South Korea — Bizinfo official SME support database",
       "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/list.do",
-      "content_sample_sha256": "bfcfbeb78e7cc9a2e9283b7854074489d9555ba0efea192aba2c62b8aef37ba7",
+      "content_sample_sha256": "934306dc99b0b53d5ba744538d06b98847ffaeffa492870379d911db1528b593",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -1916,17 +1909,17 @@
       "final_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?null",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "kr-global-startup-commercialization-2026",
       "country_code": "KR",
       "name_en": "South Korea — Global Startup Commercialization Program 2026",
       "url": "https://mss.go.kr/site/eng/ex/bbs/View.do?bcIdx=1066324&cbIdx=244",
-      "content_sample_sha256": "16bdf099cdf4cadff36637c5b2823c7df1fe1e003b7c2842956ba7c6cf6f8856",
+      "content_sample_sha256": "307ad92f2302e0b980322d4fde454d27d16af24133fbd0bf61231627aba1140e",
       "page_change": "changed",
       "page_sample_bytes": 44839,
       "status": "reachable",
@@ -1934,10 +1927,10 @@
       "final_url": "https://mss.go.kr/site/eng/ex/bbs/View.do?bcIdx=1066324&cbIdx=244",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "kr-gov24-benefits",
@@ -1952,7 +1945,7 @@
       "final_url": "https://plus.gov.kr/portal/benefitV2/",
       "etag": "\"6b2aaa7d-10d54\"",
       "last_modified": "Tue, 22 Dec 2026 16:51:09 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -1965,10 +1958,10 @@
       "http_status": 307,
       "error": "HTTP Error 307: Temporary Redirect",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "kw-national-fund-support-centre",
@@ -1979,17 +1972,17 @@
       "http_status": 307,
       "error": "HTTP Error 307: Temporary Redirect",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "lk-irdcrp-agribusiness-investment-grants",
       "country_code": "LK",
       "name_en": "Sri Lanka — IRDCRP agribusiness and rural enterprise development grants",
       "url": "https://www.irdcrp.lk/faq",
-      "content_sample_sha256": "5f209ac4874ff4e781cf0a436bcbd0916a47818872ca310e58de5201154a2fa8",
+      "content_sample_sha256": "c869751d9f73817812e65be201cc0bd32cfc6af3bebc14f6808269e9c0349ba2",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -1997,7 +1990,7 @@
       "final_url": "https://www.irdcrp.lk/faq",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2006,7 +1999,7 @@
       "country_code": "LK",
       "name_en": "Sri Lanka — SARP Youth Entrepreneurs Development Programme",
       "url": "https://web.sarp.lk/",
-      "content_sample_sha256": "e03c44a627016b17b65fb84dc857ccdae1b5887d65e3b27cb77e891f418d4229",
+      "content_sample_sha256": "dc003aa45017107ce962d8a76cab2f3aaf54a4b64b91aebce0a13093f41a96a1",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -2014,7 +2007,7 @@
       "final_url": "https://web.sarp.lk/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2027,7 +2020,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2040,10 +2033,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-lu",
@@ -2051,14 +2044,14 @@
       "name_en": "Luxembourg — EU funds national portal",
       "url": "https://fonds-europeens.public.lu/fr.html",
       "content_sample_sha256": "73eac2cf0e2b01479e98584dbc8cf9cbef9838c82baa3f2a275b22b95d0f66f6",
-      "page_change": "changed",
+      "page_change": "unchanged",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://fonds-europeens.public.lu/fr.html",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2068,17 +2061,17 @@
       "name_en": "Luxembourg — official EU and national funding portal",
       "url": "https://fonds-europeens.public.lu/fr.html",
       "content_sample_sha256": "3413eaac446d3d19aec159f6c904d0a4b40e9c0697fcfef815f24ac954f32bd4",
-      "page_change": "changed",
+      "page_change": "unchanged",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://fonds-europeens.public.lu/fr.html",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-lv",
@@ -2089,11 +2082,11 @@
       "page_change": "unchanged",
       "page_sample_bytes": 65536,
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/",
-      "etag": "\"4b77b-6638812a6f609\"",
-      "last_modified": "Sat, 26 Dec 2026 11:52:19 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": null,
+      "last_modified": null,
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2106,21 +2099,21 @@
       "page_change": "unchanged",
       "page_sample_bytes": 65536,
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.esfondi.lv/",
-      "etag": "\"4b77b-6638812a6f609\"",
-      "last_modified": "Sat, 26 Dec 2026 11:52:19 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": null,
+      "last_modified": null,
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-mt",
       "country_code": "MT",
       "name_en": "Malta — EU funds national portal",
       "url": "https://fondi.eu/",
-      "content_sample_sha256": "877a91f3c4f38169e78e4d55ff3e15b1636bc3f702e956edf317268738dc504e",
+      "content_sample_sha256": "17fcea656f638d6611e7c526844c9b12f8cc587ea228db3d1c6b2d322d36b76d",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -2128,7 +2121,7 @@
       "final_url": "https://fondi.eu/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2137,7 +2130,7 @@
       "country_code": "MT",
       "name_en": "Malta — official EU and national funding portal",
       "url": "https://fondi.eu/",
-      "content_sample_sha256": "877a91f3c4f38169e78e4d55ff3e15b1636bc3f702e956edf317268738dc504e",
+      "content_sample_sha256": "17fcea656f638d6611e7c526844c9b12f8cc587ea228db3d1c6b2d322d36b76d",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -2145,10 +2138,10 @@
       "final_url": "https://fondi.eu/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "mw-fao-afr100-restoration-grants-2026-closed",
@@ -2163,10 +2156,10 @@
       "final_url": "https://fao-grants.smapply.io/prog/malawi_-_the_supporting_afr100_programme_-_2nd_round/",
       "etag": "\"05ab69c44c9bf1ee65d3f5351f5bcdbe\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "mw-ncst-ppp-innovation-research-call-2026",
@@ -2181,10 +2174,10 @@
       "final_url": "https://www.grants.ncst.mw/index.php?lang=en",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "mx-apoyos-gobierno",
@@ -2195,7 +2188,7 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2208,7 +2201,7 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2217,7 +2210,7 @@
       "country_code": "MX",
       "name_en": "Mexico — Programas para el Bienestar social and family support",
       "url": "https://www.programasparaelbienestar.gob.mx/",
-      "content_sample_sha256": "6f73cffaea117f378d2927488cd11e334da553ca7a4ec15a3107fdcc02a60b9c",
+      "content_sample_sha256": "25f0b244c5c2bef3f45d0754fdc7a66b1a7e4c293c7940bcca692fc6323a49dd",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -2225,7 +2218,7 @@
       "final_url": "https://www.programasparaelbienestar.gob.mx/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2242,10 +2235,10 @@
       "final_url": "https://manfaat.mof.gov.my/",
       "etag": "\"119jp6y8o2mhs\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "my-mida-i-incentives-portal",
@@ -2260,7 +2253,7 @@
       "final_url": "https://www.mida.gov.my/forms-and-guidelines/grants/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2277,17 +2270,17 @@
       "final_url": "https://www.sara.gov.my/en/home.html",
       "etag": "\"27e2f75fc09f67f62fc6e11103ce2365\"",
       "last_modified": "Wed, 25 Nov 2026 06:35:48 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "national-my-business-1",
       "country_code": "MY",
       "name_en": "Malaysia — KUSKOP business grants and financing",
       "url": "https://www.malaysia.gov.my/en/topics/identifying-kuskop-grants-and-financing-opportunities",
-      "content_sample_sha256": "603e55976afdc558f27cb321786906852dcf3d02ce6d786820b8046718b5a996",
+      "content_sample_sha256": "16220cbe2f61a55190b20ec2dcf6fb2adefad28c0cef2b3eb0c65ef76d904df9",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -2295,7 +2288,7 @@
       "final_url": "https://www.malaysia.gov.my/en/topics/identifying-kuskop-grants-and-financing-opportunities",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2312,7 +2305,7 @@
       "final_url": "https://www.mida.gov.my/forms-and-guidelines/grants/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2325,7 +2318,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2334,7 +2327,7 @@
       "country_code": "NG",
       "name_en": "Nigeria — BOI Guaranteed Loans for Women",
       "url": "https://iprogrammes.boi.ng/",
-      "content_sample_sha256": "16eb68469489570f6c1a16d52cc2e1aed65af3a30ae4b036d0d48cb3906a24d1",
+      "content_sample_sha256": "37a4642e0e8a37eba918ca050131811e85a45b8c0f283bf8e3585f6cd55c0727",
       "page_change": "changed",
       "page_sample_bytes": 29574,
       "status": "reachable",
@@ -2342,17 +2335,17 @@
       "final_url": "https://iprogrammes.boi.ng/",
       "etag": null,
       "last_modified": "Thu, 04 Jun 2026 11:09:29 UTC",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ng-boi-rapid-rural-enterprise-support",
       "country_code": "NG",
       "name_en": "Nigeria — RAPID rural micro and small business finance",
       "url": "https://iprogrammes.boi.ng/",
-      "content_sample_sha256": "bbaddca3321d6384264dd5d22d9303db4df987b859d68edcf483448050146c04",
+      "content_sample_sha256": "64288e35b0bcf18a17efed905b638ddb2313f9992373cf23d359f77bea079107",
       "page_change": "changed",
       "page_sample_bytes": 29574,
       "status": "reachable",
@@ -2360,10 +2353,10 @@
       "final_url": "https://iprogrammes.boi.ng/",
       "etag": null,
       "last_modified": "Thu, 04 Jun 2026 11:09:29 UTC",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ng-government-services",
@@ -2378,7 +2371,7 @@
       "final_url": "https://services.gov.ng/",
       "etag": "\"76h2jqv7io5uz8\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2391,17 +2384,17 @@
       "http_status": null,
       "error": "<urlopen error timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ng-ngcares-livelihood-food-security-grants",
       "country_code": "NG",
       "name_en": "Nigeria — NG-CARES livelihood, food-security and firm support",
       "url": "https://ngcares.gov.ng/",
-      "content_sample_sha256": "3c5a21821acf1fe946b8f49b1ad95773bfdf1597823d9353e0616f7b16bf6e2d",
+      "content_sample_sha256": "4bd8474b9aa37a0637b51eed73d3dad05ecf1111616f129de6cc5d83363ebc38",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -2409,17 +2402,17 @@
       "final_url": "https://ngcares.gov.ng/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ng-nsipa-social-investment-programmes",
       "country_code": "NG",
       "name_en": "Nigeria — NSIPA national social investment programmes",
       "url": "https://nsipa.gov.ng/programmes",
-      "content_sample_sha256": "1a8c5f9d00a4c71529b7ee91e448bb978627cd96579656df9e060e429ef11f40",
+      "content_sample_sha256": "6cce541e442c8d2665e1c1bb2f181a7ec2dfc7652116ed11f7d3331040228a62",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -2427,10 +2420,10 @@
       "final_url": "https://nsipa.gov.ng/programmes",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ng-smedan-adep-agribusiness-support",
@@ -2443,12 +2436,12 @@
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://smedan.gov.ng/our-programs/adep/",
-      "etag": "\"2c714-66388168a1fc4\"",
-      "last_modified": "Sat, 26 Dec 2026 11:53:25 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "\"2c713-6639c19dfb468\"",
+      "last_modified": "Sun, 27 Dec 2026 11:46:00 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ng-smedan-awake-women-agriculture",
@@ -2461,12 +2454,12 @@
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://smedan.gov.ng/our-programs/advancement-for-women-in-agriculture-agro-allied-and-cottage-enterprises-program/",
-      "etag": "\"2d306-663881674af7d\"",
-      "last_modified": "Sat, 26 Dec 2026 11:53:23 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "\"2d306-6639c51d4c813\"",
+      "last_modified": "Sun, 27 Dec 2026 12:01:39 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ng-smedan-conditional-grant-scheme",
@@ -2479,19 +2472,19 @@
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://smedan.gov.ng/our-programs/cgs/",
-      "etag": "\"2cc31-66388d4f23e04\"",
-      "last_modified": "Sat, 26 Dec 2026 12:46:39 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "\"2cc32-6639c1cc338a9\"",
+      "last_modified": "Sun, 27 Dec 2026 11:46:48 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "eu-national-funds-nl",
       "country_code": "NL",
       "name_en": "Netherlands — EU funds national portal",
       "url": "https://www.europaomdehoek.nl/",
-      "content_sample_sha256": "2eb5cf66bf0c3f4e89bac63577d8c20d229ddeb2be8b2ba39d605885c059ac89",
+      "content_sample_sha256": "bceac1b3778139f641c3692d606bdff0d32a9fd756f0b0093d306c6ca220d8d3",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -2499,7 +2492,7 @@
       "final_url": "https://www.europaomdehoek.nl/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2508,7 +2501,7 @@
       "country_code": "NL",
       "name_en": "Netherlands — official EU and national funding portal",
       "url": "https://www.europaomdehoek.nl/",
-      "content_sample_sha256": "2eb5cf66bf0c3f4e89bac63577d8c20d229ddeb2be8b2ba39d605885c059ac89",
+      "content_sample_sha256": "b94413054308bc090bbc078ac5af19cfcd193658bac55a61070c67f9bad1428f",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -2516,10 +2509,10 @@
       "final_url": "https://www.europaomdehoek.nl/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "national-no-business-1",
@@ -2530,7 +2523,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2543,7 +2536,7 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.doanepal.gov.np'. (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2552,15 +2545,11 @@
       "country_code": "NP",
       "name_en": "Nepal — Karnali Province agricultural subsidy management system",
       "url": "https://subsidy.molmac.karnali.gov.np/",
-      "content_sample_sha256": "cf779b79ba8a92624cf1f5e2464b6deb354e6eaa22bc38498c9b19a13ffbd686",
-      "page_change": "unchanged",
-      "page_sample_bytes": 11717,
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://subsidy.molmac.karnali.gov.np/",
-      "etag": null,
-      "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "status": "http_error",
+      "http_status": 503,
+      "error": "HTTP Error 503: Service Temporarily Unavailable",
+      "page_change": "not_available",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2569,29 +2558,29 @@
       "country_code": "NP",
       "name_en": "Nepal — Social Security Allowance",
       "url": "https://donidcr.gov.np/pages/social-security-allowance-rate/",
-      "status": "http_error",
-      "http_status": 500,
-      "error": "HTTP Error 500: Internal Server Error",
+      "status": "check_failed",
+      "http_status": null,
+      "error": "<urlopen error timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "nz-benefits",
       "country_code": "NZ",
       "name_en": "New Zealand — Work and Income benefits",
       "url": "https://www.workandincome.govt.nz/products/a-z-benefits/index.html",
-      "content_sample_sha256": "32583578516f5523d1e80c500d0886d9d87c7d5954df80410dd49ce79bad9632",
+      "content_sample_sha256": "b7f9e0ee1edff4656394056d063977619bfedc17700c147a3d7d80b25a7e550f",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.workandincome.govt.nz/products/a-z-benefits/index.html",
-      "etag": "\"d56b49c39996751b6ff19c3c0109b4a6\"",
+      "etag": "\"d101f79ff0596fd8a51dc5877dcb598b\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2608,7 +2597,7 @@
       "final_url": "https://www.business.govt.nz/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2625,7 +2614,7 @@
       "final_url": "https://www.business.govt.nz/browse-our-resource-library/funding-explorer",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2642,10 +2631,10 @@
       "final_url": "https://www.business.govt.nz/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "nz-environment-funding",
@@ -2656,7 +2645,7 @@
       "http_status": 302,
       "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2669,10 +2658,10 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sme.gov.om'. (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "om-sme-financing-incentives",
@@ -2687,25 +2676,25 @@
       "final_url": "https://www.sme.gov.om/en/financing-related-programs-for-private-companies/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "national-pe-agriculture-1",
       "country_code": "PE",
       "name_en": "Peru — FONCODES rural and community development",
       "url": "https://www.gob.pe/foncodes",
-      "content_sample_sha256": "6f314561560ff676107b8a065d70151d289554b67ceeda9da4efd52afacbc801",
+      "content_sample_sha256": "42c308c50879b8da128ba361de0c9f20651b31903a58d894abbc3f935f098c22",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.gob.pe/foncodes",
-      "etag": "W/\"a735ca85a14a2e031fd0dc0bc85b6c08\"",
-      "last_modified": "Sat, 26 Dec 2026 08:07:06 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "W/\"1eb5f7dc5988a3ffdcd7557d5f891b6d\"",
+      "last_modified": "Sun, 27 Dec 2026 07:31:33 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2714,25 +2703,25 @@
       "country_code": "PE",
       "name_en": "Peru — EEMRI 2026 Rural and Indigenous Women Entrepreneurship Strategy",
       "url": "https://www.gob.pe/institucion/midagri/noticias/1360097-midagri-inicia-convocatoria-para-acceder-a-la-estrategia-de-emprendimiento-de-la-mujer-rural-e-indigena",
-      "content_sample_sha256": "57542306a5d5619b26ed6d39cae2aa9fdc63aabdcf2929cc5a7d8774047a3c47",
+      "content_sample_sha256": "92dcffba7d1aeeedc7762143de7dbac74c9dc8fc6ea15157e60df7aae0d726c9",
       "page_change": "changed",
-      "page_sample_bytes": 33915,
+      "page_sample_bytes": 34097,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.gob.pe/institucion/midagri/noticias/1360097-midagri-inicia-convocatoria-para-acceder-a-la-estrategia-de-emprendimiento-de-la-mujer-rural-e-indigena",
       "etag": "W/\"18762613736ef2d858251532c7bf0cd9\"",
       "last_modified": "Mon, 02 Mar 2026 14:34:30 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "national-ph-agriculture-2",
       "country_code": "PH",
       "name_en": "Philippines — agricultural credit and financing programmes",
       "url": "https://www.da.gov.ph/services/agricultural-credit-and-financing-programs/",
-      "content_sample_sha256": "3dfe4a4a0dc5db5136e6783f8182878f13f4e11b14a5165402bd260a541b63ad",
+      "content_sample_sha256": "4734e4034504346d8117bb27171433efee6a88c19d989a2c80a0340fc8a1d938",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -2740,7 +2729,7 @@
       "final_url": "https://www.da.gov.ph/services/agricultural-credit-and-financing-programs/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2749,15 +2738,15 @@
       "country_code": "PH",
       "name_en": "Philippines — Startup Philippines government support",
       "url": "https://startup.gov.ph/",
-      "content_sample_sha256": "41169ab3b32aa86fb58d5b01dc79ece856e0e3fe504c98f9842a29f93c757090",
-      "page_change": "unchanged",
+      "content_sample_sha256": "388bd5db73df4adde8910481778d2c90f8b32bb063c512a96d4f8e7c36ce7cc7",
+      "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://startup.gov.ph/",
-      "etag": "\"c00a4a2cf172d4a59d00215458bf193f\"",
-      "last_modified": "Tue, 15 Dec 2026 01:51:32 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "\"5aa6373e29444c83a2dfa9b17816dc9e\"",
+      "last_modified": "Sun, 27 Dec 2026 00:50:03 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2770,7 +2759,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2783,25 +2772,25 @@
       "http_status": null,
       "error": "<urlopen error timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ph-dost-cradle-rd-commercialization-grant",
       "country_code": "PH",
       "name_en": "Philippines — DOST-CRADLE R&D Commercialization Grant",
       "url": "https://startup.gov.ph/programs/view/?id=3",
-      "content_sample_sha256": "39b1c03009c4c00e6b9eaf578927da9ab00e0b4e5f38e70ae83fac8b18a31dd2",
-      "page_change": "unchanged",
-      "page_sample_bytes": 46811,
+      "content_sample_sha256": "2034194d1ff39ae4966f9b5ab3689ab395e758762a19dda69cdfe29df6f01ade",
+      "page_change": "changed",
+      "page_sample_bytes": 48221,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://startup.gov.ph/programs/view/?id=3",
-      "etag": "\"7caba30af5e897880df6f9999f9a9afc\"",
-      "last_modified": "Tue, 15 Dec 2026 01:51:32 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "\"f40348d7769785da56f66324126179b0\"",
+      "last_modified": "Sun, 27 Dec 2026 00:50:04 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2818,7 +2807,7 @@
       "final_url": "https://www.ndc.gov.ph/svf/",
       "etag": "\"1962-1798010010;;;\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2831,10 +2820,10 @@
       "http_status": 500,
       "error": "HTTP Error 500: Internal Server Error",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "pk-benazir-taleemi-wazaif",
@@ -2845,10 +2834,10 @@
       "http_status": 500,
       "error": "HTTP Error 500: Internal Server Error",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "pk-pakistan-startup-fund",
@@ -2863,7 +2852,7 @@
       "final_url": "https://ignite.org.pk/pakistan-startup-fund/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2880,7 +2869,7 @@
       "final_url": "https://funduszeeuropejskie.gov.pl/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2897,10 +2886,10 @@
       "final_url": "https://funduszeeuropejskie.gov.pl/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-pt",
@@ -2915,7 +2904,7 @@
       "final_url": "https://portugal2030.pt/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -2932,53 +2921,53 @@
       "final_url": "https://portugal2030.pt/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "qa-qdb-credit-guarantee",
       "country_code": "QA",
       "name_en": "Qatar — Qatar Development Bank Credit Guarantee Program",
       "url": "https://www.qdb.qa/financing-and-funding/credit-guarantees",
-      "content_sample_sha256": "2e2ad108bb0897293b62cf742adf3672ac278e80387057a35992898c0af50ac1",
+      "content_sample_sha256": "449d3294edafdf9fca435a7652559ce9d35e21085ac899efdc18199b448a2bcb",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.qdb.qa/financing-and-funding/credit-guarantees",
-      "etag": "\"13z2j0j13lj9e1d\"",
+      "etag": "\"37dquwzt4f9djf\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "qa-qdb-situation-room-2026",
       "country_code": "QA",
       "name_en": "Qatar — QDB Situation Room business stabilisation support",
       "url": "https://www.qdb.qa/en/national-initiatives/situationroom2026",
-      "content_sample_sha256": "4ea99843dfa95be596d34d5df6fa6687be7e877b6d0a500297fbdebf7da29e37",
+      "content_sample_sha256": "9828bc3e9a1a1252f52b28cf1ac90a5c21eef7ca1f95e68e417a0581c546fe4d",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.qdb.qa/en/national-initiatives/situationroom2026",
-      "etag": "\"ilqekkbioec5fz\"",
+      "etag": "\"173sail7cp7c5g2\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "qa-startup-qatar-grants",
       "country_code": "QA",
       "name_en": "Qatar — Startup Qatar innovation and R&D grants",
       "url": "https://www.startupqatar.qa/en",
-      "content_sample_sha256": "40057b6d3d95a20e3e8acffaf71b751bc4ae0bdf2746d50b9b43dda470b9f94d",
+      "content_sample_sha256": "d7711e5f69930fd52fe714a40faedcf37a09746a2cf3814767086a8778b9ebff",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -2986,28 +2975,28 @@
       "final_url": "https://www.startupqatar.qa/en",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "qa-startup-qatar-investment",
       "country_code": "QA",
       "name_en": "Qatar — Startup Qatar Investment Program",
       "url": "https://www.qdb.qa/en/Financing-And-Funding/Equity-And-Investment/Startup-Qatar-Investment-Program",
-      "content_sample_sha256": "880ed2ffb0d7e4bbfbc50ed542bfe04dfd4847e7bbfc0003343403e174e102ba",
+      "content_sample_sha256": "33c1dc5a011889d74e03da2910fc264b488b92ed0c0500fb667df01f8709ee52",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.qdb.qa/en/Financing-And-Funding/Equity-And-Investment/Startup-Qatar-Investment-Program",
-      "etag": "\"vvit4rzvup72z7\"",
+      "etag": "\"16mj5nd9k5n743f\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "eu-national-funds-ro",
@@ -3018,7 +3007,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3031,17 +3020,17 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "rw-sptp-social-protection-transformation",
       "country_code": "RW",
       "name_en": "Rwanda — Social Protection Transformation Project (SPTP)",
       "url": "https://www.loda.gov.rw/sptp",
-      "content_sample_sha256": "3c5076113b698c9fb8eb078b431ffc3a403650967149d8e43374d345cf6ebc39",
+      "content_sample_sha256": "b599aa26f026beb06adcca7904c7a48c742671a3d63028449852e084e91c5320",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -3049,10 +3038,10 @@
       "final_url": "https://www.loda.gov.rw/sptp",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "rw-vup-social-protection-support",
@@ -3067,10 +3056,10 @@
       "final_url": "https://sp.minaloc.gov.rw/",
       "etag": "\"6afab7a0-151d\"",
       "last_modified": "Mon, 16 Nov 2026 07:58:24 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sa-kafalah-guarantees",
@@ -3085,10 +3074,10 @@
       "final_url": "https://www.smebank.gov.sa/ar",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sa-monshaat-support-programmes",
@@ -3099,10 +3088,10 @@
       "http_status": null,
       "error": "<urlopen error timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sa-sme-bank-funding-gate",
@@ -3117,10 +3106,10 @@
       "final_url": "https://smebank.gov.sa/en/services/funding-gate",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sa-sme-bank-programmes",
@@ -3135,28 +3124,28 @@
       "final_url": "https://smebank.gov.sa/en/services/programs",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sa-social-development-bank-business",
       "country_code": "SA",
       "name_en": "Saudi Arabia — Social Development Bank enterprise financing",
       "url": "https://www.sdb.gov.sa/en/facilities-financing/",
-      "content_sample_sha256": "e0ac4d65ae514458108b3ad9bbb4e41a5b691174537f1152ca488d3cbec39c15",
-      "page_change": "unchanged",
+      "content_sample_sha256": "65607116023368d5a857aab21076dfc29886888993d5aa4f25f0a83fd61abb5a",
+      "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.sdb.gov.sa/en/facilities-financing/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sb-commercial-agriculture-development-support-fund",
@@ -3167,10 +3156,10 @@
       "http_status": 307,
       "error": "HTTP Error 307: Temporary Redirect",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sb-sme-subvention-grant-projects",
@@ -3181,17 +3170,17 @@
       "http_status": 307,
       "error": "HTTP Error 307: Temporary Redirect",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "eu-national-funds-se",
       "country_code": "SE",
       "name_en": "Sweden — EU funds national portal",
       "url": "https://eufonder.se/",
-      "content_sample_sha256": "d3fe63285640521d8b427e55f4982c38c74237d044cefca279e0f70fc0ab453c",
+      "content_sample_sha256": "5e5a1b323ba1212a77ab987f6c0ddf63c4b01a9362616b4dd8a089dd9a378a97",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -3199,7 +3188,7 @@
       "final_url": "https://eufonder.se/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3208,7 +3197,7 @@
       "country_code": "SE",
       "name_en": "Sweden — official EU and national funding portal",
       "url": "https://eufonder.se/",
-      "content_sample_sha256": "c60bd3b18bd4f83ccb126e0a2fd74e0caa19f831dbdeb7912361417c5d10a74f",
+      "content_sample_sha256": "dce0608897d4afe00f318869ac6319f4e44df39f178a93de0ebdf3733d4a384b",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -3216,17 +3205,17 @@
       "final_url": "https://eufonder.se/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "sg-bizsg",
       "country_code": "SG",
       "name_en": "Singapore — BizSG business support finder",
       "url": "https://www.bizsg.gov.sg/",
-      "content_sample_sha256": "4cc470a7eb170285362c02e80c30a709b0ab45d48136bdc2a99127267e08df7a",
+      "content_sample_sha256": "d24b5930094961e403e5deddd4e9ead410517b9d64aaacc8ebfa213ddc8d7c7f",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -3234,7 +3223,7 @@
       "final_url": "https://www.bizsg.gov.sg/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3243,7 +3232,7 @@
       "country_code": "SG",
       "name_en": "Singapore — EDGE Grant",
       "url": "https://www.enterprisesg.gov.sg/financial-support/edge-grant",
-      "content_sample_sha256": "f9614ed5a307d872f6b6cea14d723f35a615e9671c4495301501b6cbc7ce4f01",
+      "content_sample_sha256": "c7fbfe8a73c468fa8d08f3b7a370faecb3a9e74cb1b8cd47ccbd1b7373ad9767",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -3251,17 +3240,17 @@
       "final_url": "https://www.enterprisesg.gov.sg/financial-support/edge-grant",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sg-enterprise-financing-scheme",
       "country_code": "SG",
       "name_en": "Singapore — Enterprise Financing Scheme",
       "url": "https://www.enterprisesg.gov.sg/financial-support/enterprise-financing-scheme",
-      "content_sample_sha256": "b471b1abe36165cb6c8c8c425538b6959dece3358bea2b6c018f995cc81cdca9",
+      "content_sample_sha256": "a07b751b1ee154074bb30c533508ecb57b537ec29ba0c7531735fd558ea14cd3",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -3269,10 +3258,10 @@
       "final_url": "https://www.enterprisesg.gov.sg/financial-support/enterprise-financing-scheme",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sg-govbenefits",
@@ -3287,7 +3276,7 @@
       "final_url": "https://www.govbenefits.gov.sg/",
       "etag": "\"bef03d70868f5a88930e0c9cec461ff4\"",
       "last_modified": "Thu, 19 Nov 2026 06:57:30 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3296,15 +3285,15 @@
       "country_code": "SG",
       "name_en": "Singapore — OurSG Grants directory",
       "url": "https://www.oursggrants.gov.sg/grants/new",
-      "content_sample_sha256": "b9b4fc7abb5fb9617a8917f85c7bebf1e9f6e89033ac4c7124308b489b9357de",
+      "content_sample_sha256": "f01f65dee7749e91452f6dc8e1ffffc5356c5f80fa903609ea5c5fad29b4a25c",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.oursggrants.gov.sg/grants/new",
-      "etag": "W/\"8bba7e53245fd2e635f8f25ca42aa1d7\"",
+      "etag": "W/\"548de83c4b8a725aa1f4bcdb1086cfa2\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3321,10 +3310,10 @@
       "final_url": "https://www.gov.sg/budget2026/",
       "etag": "\"d9bfe8e64d5257ad903a4b5b999404b6\"",
       "last_modified": "Mon, 14 Dec 2026 02:06:33 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sg-supportgowhere",
@@ -3339,7 +3328,7 @@
       "final_url": "https://supportgowhere.life.gov.sg/",
       "etag": "\"8be9281efe965a2a9b61d2641d9bf7c4\"",
       "last_modified": "Thu, 03 Dec 2026 03:05:06 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3355,8 +3344,8 @@
       "http_status": 200,
       "final_url": "https://evropskasredstva.si/",
       "etag": null,
-      "last_modified": "Sat, 26 Dec 2026 11:29:32 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Sun, 27 Dec 2026 11:28:32 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3372,11 +3361,11 @@
       "http_status": 200,
       "final_url": "https://evropskasredstva.si/",
       "etag": null,
-      "last_modified": "Sat, 26 Dec 2026 11:29:32 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Sun, 27 Dec 2026 11:28:32 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "eu-national-funds-sk",
@@ -3387,7 +3376,7 @@
       "http_status": null,
       "error": "[Errno 104] Connection reset by peer",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3400,10 +3389,10 @@
       "http_status": null,
       "error": "[Errno 104] Connection reset by peer",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "sn-fadsr-rural-sector-financing",
@@ -3418,17 +3407,17 @@
       "final_url": "https://fadsr.org/",
       "etag": "\"6b214b3e-1c87c\"",
       "last_modified": "Tue, 15 Dec 2026 14:14:22 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sn-fsrp-cost-sharing-agriculture-call-2025",
       "country_code": "SN",
       "name_en": "Senegal — FSRP cost-sharing finance for agriculture and livestock (2025 call)",
       "url": "https://fsrp.sn/appel-a-projets-pour-le-financement-de-projetsagricoles-et-delevage-a-couts-partages/",
-      "content_sample_sha256": "eb5800f3894a4fecd27644ad07fb314a7b67724817858daf564fe14250c8b955",
+      "content_sample_sha256": "65ac64a10b22432667a565a33792c1a9e7fb999814d763d23fee74343305ac3b",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -3436,10 +3425,10 @@
       "final_url": "https://fsrp.sn/appel-a-projets-pour-le-financement-de-projetsagricoles-et-delevage-a-couts-partages/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "sn-senegalpme-financing-opportunities",
@@ -3450,10 +3439,10 @@
       "http_status": null,
       "error": "<urlopen error timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "th-nia-mandatory-innovation-business-platform-2027-round1",
@@ -3468,7 +3457,7 @@
       "final_url": "https://fininno.nia.or.th/manage_news_event/mandatory70r1/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3485,42 +3474,41 @@
       "final_url": "https://welfare.mof.go.th/",
       "etag": "\"68e689e8966ce491818301748447abf8\"",
       "last_modified": "Wed, 02 Dec 2026 04:03:21 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "to-trade-facilitation-project-implementation-grant",
       "country_code": "TO",
       "name_en": "Tonga — Trade Facilitation Agreement Project Implementation Grants",
       "url": "https://www.mted.gov.to/tnp/",
-      "status": "http_error",
-      "http_status": 403,
-      "error": "HTTP Error 403: Forbidden",
+      "status": "check_failed",
+      "http_status": null,
+      "error": "<urlopen error _ssl.c:1130: The handshake operation timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "to-tupulaki-community-grants",
       "country_code": "TO",
       "name_en": "Tonga — Tupulaki Community Grants",
       "url": "https://tonga.highcommission.gov.au/nkfa/DirectAidProgram.html",
-      "content_sample_sha256": "ac6a990981edecc46f923a316ab4503b220a92a8e3d55d54fa9d358058706a19",
-      "page_change": "changed",
-      "page_sample_bytes": 24938,
+      "page_change": "not_available",
+      "content_check_error": "HTTP Error 520: <none>",
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://tonga.highcommission.gov.au/nkfa/DirectAidProgram.html",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "national-tr-all-2",
@@ -3535,7 +3523,7 @@
       "final_url": "https://yatirimadestek.gov.tr/searchsupport",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3548,7 +3536,7 @@
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3561,7 +3549,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3574,7 +3562,7 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3583,7 +3571,7 @@
       "country_code": "TZ",
       "name_en": "Tanzania — FSDT Impact Grant Fund for women- and youth-led MSMEs",
       "url": "https://www.fsdt.or.tz/igf/",
-      "content_sample_sha256": "20728da97615c8098fa989a13b37f238b8d879f1794e4f3e48a8ed4334b37f5c",
+      "content_sample_sha256": "dc73f60746c6eeaadb40df8d01c7ffd1027be6d3cf4fbb5c93ce88e2a16ba75d",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -3591,10 +3579,10 @@
       "final_url": "https://www.fsdt.or.tz/igf/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "tz-neec-government-empowerment-funds-directory",
@@ -3605,10 +3593,10 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'uwezeshaji.go.tz'. (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ug-agricultural-credit-facility",
@@ -3623,10 +3611,10 @@
       "final_url": "https://doingbusiness.finance.go.ug/opportunities/financing-schemes",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ug-emyooga-enterprise-revolving-funds",
@@ -3641,10 +3629,10 @@
       "final_url": "https://doingbusiness.finance.go.ug/opportunities/financing-schemes",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ug-grow-women-enterprise-finance",
@@ -3659,10 +3647,10 @@
       "final_url": "https://doingbusiness.finance.go.ug/opportunities/financing-schemes",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ug-pdm-parish-development-model-financing",
@@ -3677,10 +3665,10 @@
       "final_url": "https://doingbusiness.finance.go.ug/opportunities/financing-schemes",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ug-sage-senior-citizens-grant",
@@ -3691,10 +3679,10 @@
       "http_status": 500,
       "error": "HTTP Error 500: Internal Server Error",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "ug-small-business-fund-sbf",
@@ -3709,10 +3697,10 @@
       "final_url": "https://doingbusiness.finance.go.ug/opportunities/financing-schemes",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "us-benefits",
@@ -3727,7 +3715,7 @@
       "final_url": "https://www.usa.gov/benefits",
       "etag": "\"cc41e1dfddd52feda5ad3f49dd6a9a3a\"",
       "last_modified": "Thu, 24 Dec 2026 01:42:29 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3744,17 +3732,17 @@
       "final_url": "https://www.usa.gov/benefit-finder",
       "etag": "\"eb3f1cb895ea801eacc3f0859921a253\"",
       "last_modified": "Thu, 24 Dec 2026 01:42:29 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "us-grants",
       "country_code": "US",
       "name_en": "United States — federal grant opportunities",
       "url": "https://www.grants.gov/",
-      "content_sample_sha256": "686d784cb2f1360f27d91213cd842b67f1eaa1da13b169ffd5d2811c016b54b4",
+      "content_sample_sha256": "0d0584194f0eb8fac9a1a456a8d965c67c5e64392977e379fd61e600aefbb7af",
       "page_change": "changed",
       "page_sample_bytes": 63978,
       "status": "reachable",
@@ -3762,7 +3750,7 @@
       "final_url": "https://www.grants.gov/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3771,15 +3759,15 @@
       "country_code": "US",
       "name_en": "United States — SAM.gov Assistance Listings",
       "url": "https://sam.gov/content/assistance-listings",
-      "content_sample_sha256": "a18e9bd896c9c1dc3f834242e2b66b025eda483b66cde88aa268849baf96dc66",
+      "content_sample_sha256": "fa485164ba63bbe2d019f96e58dbb934816c6f0f697cdd7fcd27f73b930da77b",
       "page_change": "changed",
-      "page_sample_bytes": 56034,
+      "page_sample_bytes": 56033,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://sam.gov/assistance-listings",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3788,7 +3776,7 @@
       "country_code": "VN",
       "name_en": "Viet Nam — 2026 SME digital transformation support programme",
       "url": "https://vioit.moit.gov.vn/vn/tin-hoat-dong-vien/thong-bao-ve-trien-khai-chuong-trinh-ho-tro-doanh-nghiep-nho-va-vua-nam-2026-6875.4048.html",
-      "content_sample_sha256": "cf08c42bc162e00a33e64bc339053050a4cd439132b2cf6393d97bafe198aaa4",
+      "content_sample_sha256": "dbb3358c7f5d8f5b9b29282427edc5e9a34ef58e5d243aa3fc425c1aae565147",
       "page_change": "changed",
       "page_sample_bytes": 60611,
       "status": "reachable",
@@ -3796,7 +3784,7 @@
       "final_url": "https://vioit.moit.gov.vn/vn/tin-hoat-dong-vien/thong-bao-ve-trien-khai-chuong-trinh-ho-tro-doanh-nghiep-nho-va-vua-nam-2026-6875.4048.html",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3805,7 +3793,7 @@
       "country_code": "WS",
       "name_en": "Samoa — Duty Concession Scheme",
       "url": "https://mcil.gov.ws/services/industry",
-      "content_sample_sha256": "1470aef64c34215e3b5a050cb6d37fc6f039c761136ecaba2747fabbe1c72f2d",
+      "content_sample_sha256": "4cbd212f0373dafc0b7a3af6223e7629e94c25009340dd60de29111efe16df37",
       "page_change": "changed",
       "page_sample_bytes": 52229,
       "status": "reachable",
@@ -3813,28 +3801,28 @@
       "final_url": "https://mcil.gov.ws/services/industry",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "za-agriculture-land-support-programmes",
       "country_code": "ZA",
       "name_en": "South Africa — land and agricultural development support programmes",
       "url": "https://www.gov.za/zu/issues/land-and-agriculture",
-      "content_sample_sha256": "78b9057f001b8663e15ce31da50253de1860ebc9bbb1854f11c2dc2c0bf1351e",
-      "page_change": "baseline_created",
+      "content_sample_sha256": "1fbb0abc199d89ab5d0627a0b0f8595dfaebcc8fa11aa2e5f1efd5f928d9bf15",
+      "page_change": "changed",
       "page_sample_bytes": 34387,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.gov.za/zu/issues/land-and-agriculture",
-      "etag": "\"1798290401\"",
-      "last_modified": "Sat, 26 Dec 2026 13:06:41 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "\"1798377667\"",
+      "last_modified": "Sun, 27 Dec 2026 13:21:07 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "za-dsbd-msme-support-programmes",
@@ -3845,10 +3833,10 @@
       "http_status": null,
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "za-incentives",
@@ -3856,14 +3844,14 @@
       "name_en": "South Africa — government business incentives",
       "url": "https://www.gov.za/services/business-incentives",
       "content_sample_sha256": "887f525ecfa071323e7561eedb7bc5cf3e46dc75e11bb1d168ba15c64afc1caa",
-      "page_change": "baseline_created",
+      "page_change": "unchanged",
       "page_sample_bytes": 33405,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.gov.za/services/business-incentives",
       "etag": "\"1798223259\"",
       "last_modified": "Fri, 25 Dec 2026 18:27:39 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3872,7 +3860,7 @@
       "country_code": "ZA",
       "name_en": "South Africa — SASSA social grants",
       "url": "https://services.sassa.gov.za/portal/r/sassa/sassa/home",
-      "content_sample_sha256": "8b81198a317328919fe942a6ec777bfbdccf44ff4a2f73ca09449c3796592ff8",
+      "content_sample_sha256": "39850f68ce38de05253700961e3cd6a6e8088cbfba5dd3d684e1e700b60897e3",
       "page_change": "changed",
       "page_sample_bytes": 33486,
       "status": "reachable",
@@ -3880,7 +3868,7 @@
       "final_url": "https://services.sassa.gov.za/portal/r/sassa/sassa/home",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3889,7 +3877,7 @@
       "country_code": "ZA",
       "name_en": "South Africa — SASSA social grants services portal",
       "url": "https://services.sassa.gov.za/portal/r/sassa/sassa/home",
-      "content_sample_sha256": "de299b118cfb91622b5e9676714aad06f46b27c2ac04172154fd6b3efd0844bc",
+      "content_sample_sha256": "fd7cab5d40897ad45eda1af6967a06ba9e99ce62b33c93a3f6ea85109fcda97a",
       "page_change": "changed",
       "page_sample_bytes": 33486,
       "status": "reachable",
@@ -3897,7 +3885,7 @@
       "final_url": "https://services.sassa.gov.za/portal/r/sassa/sassa/home",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3914,7 +3902,7 @@
       "final_url": "https://www.sedfa.org.za/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3924,14 +3912,14 @@
       "name_en": "South Africa — social grants",
       "url": "https://www.gov.za/services/services-residents/grants",
       "content_sample_sha256": "fe75cc553fbc61a8800ecaef7c4c3a5d1997f1de4b865e95f559ecec07971a57",
-      "page_change": "baseline_created",
+      "page_change": "unchanged",
       "page_sample_bytes": 31616,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.gov.za/services/services-residents/grants",
       "etag": "\"1797944217\"",
       "last_modified": "Tue, 22 Dec 2026 12:56:57 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "not_recorded",
       "last_content_check": null
     },
@@ -3940,42 +3928,42 @@
       "country_code": "ZM",
       "name_en": "Zambia — Constituency Development Fund (CDF) empowerment grants and loans",
       "url": "https://www.mlgrd.gov.zm/?page_id=5796",
-      "status": "http_error",
-      "http_status": 503,
-      "error": "HTTP Error 503: Service Unavailable",
+      "status": "check_failed",
+      "http_status": null,
+      "error": "<urlopen error timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "zm-revised-cash-for-work-2026",
       "country_code": "ZM",
       "name_en": "Zambia — Revised Cash for Work Programme 2026",
       "url": "https://www.mlgrd.gov.zm/?page_id=5796",
-      "status": "http_error",
-      "http_status": 503,
-      "error": "HTTP Error 503: Service Unavailable",
+      "status": "check_failed",
+      "http_status": null,
+      "error": "<urlopen error timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "zm-social-cash-transfer-programme",
       "country_code": "ZM",
       "name_en": "Zambia — Social Cash Transfer Programme",
       "url": "https://www.mcdss.gov.zm/?page_id=2086",
-      "status": "http_error",
-      "http_status": 503,
-      "error": "HTTP Error 503: Service Unavailable",
+      "status": "check_failed",
+      "http_status": null,
+      "error": "<urlopen error timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-22",
-      "content_age_days": 34
+      "content_age_days": 35
     },
     {
       "id": "in-national-portal-government-schemes",
@@ -3988,12 +3976,12 @@
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.india.gov.in/my-government/schemes",
-      "etag": "\"6b2ca47a-1ef0e\"",
-      "last_modified": "Thu, 24 Dec 2026 04:50:02 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "\"6b2cb56f-1ef0e\"",
+      "last_modified": "Thu, 24 Dec 2026 06:02:23 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "sg-nrf-grants",
@@ -4008,10 +3996,10 @@
       "final_url": "https://www.nrf.gov.sg/grants/",
       "etag": "\"66436526ad0e1bf6162fb6c0ebb6b962\"",
       "last_modified": "Mon, 14 Dec 2026 08:08:51 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "sg-government-funding-resources",
@@ -4019,17 +4007,17 @@
       "name_en": "Singapore — government funding and resources",
       "url": "https://www.sgpo.gov.sg/take-action/partners-portal/funding-resources/",
       "content_sample_sha256": "116a6ef85e90764a45d0c8a08c4aaaeb18ee832176760711254d24efe38c12f3",
-      "page_change": "changed",
+      "page_change": "unchanged",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.sgpo.gov.sg/take-action/partners-portal/funding-resources/",
       "etag": "\"e986f41256bd0b1526797e16b45bd9ba\"",
       "last_modified": "Sat, 26 Dec 2026 03:57:35 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "sg-national-arts-council-funding",
@@ -4044,17 +4032,17 @@
       "final_url": "https://www.nac.gov.sg/find-your-funding/",
       "etag": "\"04a58ebb40b39925c43291f6a41571dd\"",
       "last_modified": "Thu, 24 Dec 2026 04:51:05 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-23",
-      "content_age_days": 33
+      "content_age_days": 34
     },
     {
       "id": "bw-lemang-dijo-crop-input-grant-2026",
       "country_code": "BW",
       "name_en": "Botswana — Lemang Dijo agricultural input and service grant",
       "url": "https://www.ndb.bw/lemang-dijo/",
-      "content_sample_sha256": "b804453d9d90adcc8283dd27d672c5d53b05f4ce65f2262c7d7f941bd9f3970a",
+      "content_sample_sha256": "1900b12c7d7172fa0e52f7dc1e5f9cfe7634d9a5a157f060c2567e7e0b16b532",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -4062,10 +4050,10 @@
       "final_url": "https://www.ndb.bw/lemang-dijo/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-24",
-      "content_age_days": 32
+      "content_age_days": 33
     },
     {
       "id": "na-sme-fund-prosme-upcoming-calls-2026",
@@ -4080,10 +4068,10 @@
       "final_url": "https://www.smefund.na/how-to-apply/funding",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-24",
-      "content_age_days": 32
+      "content_age_days": 33
     },
     {
       "id": "na-ssc-development-fund-bursary-internship-2026",
@@ -4094,10 +4082,10 @@
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-24",
-      "content_age_days": 32
+      "content_age_days": 33
     },
     {
       "id": "na-ssc-csr-community-project-fund-2026",
@@ -4108,28 +4096,28 @@
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-24",
-      "content_age_days": 32
+      "content_age_days": 33
     },
     {
       "id": "de-federal-funding-database",
       "country_code": "DE",
       "name_en": "Germany Federal Funding Database (Förderdatenbank)",
       "url": "https://www.foerderdatenbank.de/FDB/DE/Home/home.html",
-      "content_sample_sha256": "8ec7fd1604735b9ee1cb9978bffb74c65ecc18785ac7e85f3b6bb246058c37f4",
+      "content_sample_sha256": "241c58fcc38b07cb2479cfd2fb5256d6f2b2c430de010bb845afb5a0cc23239a",
       "page_change": "changed",
-      "page_sample_bytes": 15066,
+      "page_sample_bytes": 15068,
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=00440d4b-dcd2-4641-b5a7-45db1ee9a6e0&ssb=01111250440&ssc=https%3A%2F%2Fwww.foerderdatenbank.de%2FFDB%2FDE%2FHome%2Fhome.html&ssi=8d3b2d13-dy06-440f-8830-f9dfdfefa13b&ssk=botmanager_support@radware.com&ssm=73830801260611227102658343611772&ssn=d30b6b51d62628ebfaac36be2b2eb3e0ce1b364593a7-131f-4fc0-bf72e4&sso=12f421cf-ebade8c66f6a162b74a43a407f8f37af39d3350898d0ba9d&ssp=53400845221798266810179820121158154&ssq=33000039041870007301390418292310913973734&ssr=NC4xNTQuMTU1LjQz&sst=GlobalSupportRadar/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTAxYjI3MDQtOTAzMS00ZDY3LWI5MTQtMDI2ZmJiMTlmNDdmMS0xNzk4MjkwNDE4NTEwMC0wMTNiY2FjOGEwMjM4ZmNlNzMyMTAiLCJfX3V6bWYiOiI3ZjkwMDAzNjQ1OTNhNy0xMzFmLTRmYzAtYjFjZi1lYmFkZThjNjZmNmExLTE3OTgyOTA0MTg1MTAwLTAwMjI4NDhhNzM3ZjZkZGU5YTAxMCIsInJkIjoiZm9lcmRlcmRhdGVuYmFuay5kZSJ9",
+      "final_url": "https://validate.perfdrive.com/?ssa=09fbdd30-74a8-4630-8d2e-ee6b6716cd92&ssb=64725269080&ssc=https%3A%2F%2Fwww.foerderdatenbank.de%2FFDB%2FDE%2FHome%2Fhome.html&ssi=199a6e1a-dy06-41c5-9759-6beae181a646&ssk=botmanager_support@radware.com&ssm=06718062879055531103544010345536&ssn=ec5f90f84ef777bd550f47144080ea920e62075bf8f5-598c-4a2b-b9b7c8&sso=a8e4d203-c0bec9a31c4a8efe0ef70dabb607af63f06302f27e14f8d1&ssp=87243169551798324385179830909026131&ssq=32591347768794835397677687143533981785120&ssr=MTMwLjEzMS41NS4yMjk=&sst=GlobalSupportRadar/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZvZXJkZXJkYXRlbmJhbmsuZGUiLCJfX3V6bWYiOiI3ZjkwMDAwNzViZjhmNS01OThjLTRhMmItYjIwMy1jMGJlYzlhMzFjNGExLTE3OTgzNzc2ODc5MjUwLTAwMmIzNDJjNjU3NWM0MDQ1NTgxMCIsInV6bXgiOiI3ZmMwMDAyY2RiYWM5MS1mY2VhLTRiMDAtOTJlNS1kMTBhYzIwNmNmYmQxLTE3OTgzNzc2ODc5MjUwLTAxM2VhNjMwNjgxMGE4OTJkMTgxMCJ9",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "de-funding-centre",
@@ -4137,17 +4125,17 @@
       "name_en": "Germany — Federal Funding Centre",
       "url": "https://foerderzentrale.gov.de/",
       "content_sample_sha256": "7e63370fd3e4779e8c1326d0296998103e5c4d3646cd010e405f133f0867bd1b",
-      "page_change": "changed",
+      "page_change": "unchanged",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://foerderzentrale.gov.de/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "de-family-portal",
@@ -4162,35 +4150,35 @@
       "final_url": "https://familienportal.de/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "de-employment-agency",
       "country_code": "DE",
       "name_en": "Federal Employment Agency",
       "url": "https://www.arbeitsagentur.de/",
-      "content_sample_sha256": "4b6968638f5f0c09962bbf28740b2c8c85e3c978052b63423cc87a3957dbecaa",
+      "content_sample_sha256": "792f0ef8d76e69646eb217c2b170e45bd9167f7cf1350368ba7e539a8cda0c4a",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.arbeitsagentur.de/",
-      "etag": "\"pkv8lz9kjk3jd5\"",
+      "etag": "\"12fcu6flyv03jec\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "de-energy-bafa",
       "country_code": "DE",
       "name_en": "Federal Office for Economic Affairs and Export Control — funding",
       "url": "https://www.bafa.de/",
-      "content_sample_sha256": "0934e5282d10dc9c4361ceddeea553fad4f5e12897f1927d596f7e56f02146b4",
+      "content_sample_sha256": "c757021039ec2140491790e600ad1a04376b4b01643fc5fdf344818e78491c2d",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -4198,10 +4186,10 @@
       "final_url": "https://www.bafa.de/DE/Home/home_node.html",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "de-kfw-funding",
@@ -4215,18 +4203,18 @@
       "http_status": 206,
       "final_url": "https://www.kfw.de/inlandsfoerderung/Inlandsf%C3%B6rderung/?redirect=793792",
       "etag": null,
-      "last_modified": "Sat, 26 Dec 2026 00:32:29 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Sun, 27 Dec 2026 00:32:33 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "de-agriculture-bmel",
       "country_code": "DE",
       "name_en": "Federal Office for Agriculture and Food",
       "url": "https://www.ble.de/",
-      "content_sample_sha256": "a8c606678054e4c02746c3d7e36184ae0fd60c578aa88ff66dc65e6161d940c9",
+      "content_sample_sha256": "7d96940fd5c458e18e6c0ab8207be7aa864f59a7d669f83f968c9d0f7e34b385",
       "page_change": "changed",
       "page_sample_bytes": 43608,
       "status": "reachable",
@@ -4234,10 +4222,10 @@
       "final_url": "https://www.ble.de/DE/Startseite/startseite_node.html",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "it-incentivi-gov",
@@ -4248,28 +4236,28 @@
       "http_status": null,
       "error": "<urlopen error timed out>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "it-invitalia",
       "country_code": "IT",
       "name_en": "Invitalia — business and investment incentives",
       "url": "https://www.invitalia.it/",
-      "content_sample_sha256": "da5c636867be24204dbe3cf15d4a9b18206c0f0af4a99244c5002a96cc4494ab",
+      "content_sample_sha256": "e6d992c282fe9e2d002b83d0d5c28e4b1a2d32f9024c2ab8830ba39455c6a38c",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.invitalia.it/",
-      "etag": "\"1798224198\"",
-      "last_modified": "Fri, 25 Dec 2026 18:43:18 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "\"1798289030\"",
+      "last_modified": "Sat, 26 Dec 2026 12:43:50 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "it-inps-benefits",
@@ -4284,10 +4272,10 @@
       "final_url": "https://www.inps.it/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "it-family-department",
@@ -4302,10 +4290,10 @@
       "final_url": "https://famiglia.governo.it/it/politiche-e-attivita/finanziamenti-avvisi-e-bandi/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "it-cliclavoro",
@@ -4316,10 +4304,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "it-agriculture-masaf",
@@ -4330,14 +4318,14 @@
       "page_change": "unchanged",
       "page_sample_bytes": 65536,
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202",
       "etag": "cae04171fa2e5719d23a2f77da20d16a",
-      "last_modified": "Sat, 26 Dec 2026 13:07:06 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Sun, 27 Dec 2026 13:21:38 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "it-energy-gse",
@@ -4348,28 +4336,28 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "nl-rvo-subsidy-guide",
       "country_code": "NL",
       "name_en": "Subsidie- en financieringswijzer",
       "url": "https://www.rvo.nl/subsidies-financiering",
-      "content_sample_sha256": "52b21049e3d65fbce74d3632b1436c49bbc75f98af666ab9bd4ebeb4cea8d4b1",
+      "content_sample_sha256": "e3c4cdf6602de00d32f777c3c2d1d41f16f10de0ad79517d712d9f9e70074a3d",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.rvo.nl/subsidies-financiering",
-      "etag": "\"rilpdxtuc02l6f\"",
+      "etag": "\"jl6zrunjsp2l6f\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "nl-business-schemes",
@@ -4384,10 +4372,10 @@
       "final_url": "https://business.gov.nl/subsidies-and-schemes/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "nl-svb-child-benefit",
@@ -4398,10 +4386,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "nl-toeslagen",
@@ -4414,19 +4402,19 @@
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/toeslagen",
-      "etag": "\"73a6-66389022e32bd\"",
-      "last_modified": "Sat, 26 Dec 2026 12:59:18 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "etag": "\"73a6-6639d2120195a\"",
+      "last_modified": "Sun, 27 Dec 2026 12:59:37 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "nl-uwv-benefits",
       "country_code": "NL",
       "name_en": "Uitkeringen en regelingen",
       "url": "https://www.uwv.nl/particulieren/",
-      "content_sample_sha256": "8dbb14b7927ce0605ad0da6e9e53fb3bc8b0438490e3f8b76d1706c66160a4b1",
+      "content_sample_sha256": "551f1fef6f6ae026b078f7f750424ea61f1a78f60a6d14b348226ca9f2bc6f78",
       "page_change": "changed",
       "page_sample_bytes": 43179,
       "status": "reachable",
@@ -4434,10 +4422,10 @@
       "final_url": "https://www.uwv.nl/nl",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "nl-rvo-agriculture",
@@ -4448,10 +4436,10 @@
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "pl-gov-family-benefits",
@@ -4462,10 +4450,10 @@
       "http_status": null,
       "error": "<urlopen error [Errno 101] Network is unreachable>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "pl-800-plus",
@@ -4476,10 +4464,10 @@
       "http_status": null,
       "error": "<urlopen error [Errno 101] Network is unreachable>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "pl-social-assistance",
@@ -4490,10 +4478,10 @@
       "http_status": null,
       "error": "<urlopen error [Errno 101] Network is unreachable>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "pl-arimr",
@@ -4504,10 +4492,10 @@
       "http_status": null,
       "error": "<urlopen error [Errno 101] Network is unreachable>",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "pl-parp",
@@ -4521,11 +4509,11 @@
       "http_status": 200,
       "final_url": "https://www.parp.gov.pl/",
       "etag": null,
-      "last_modified": "Sat, 26 Dec 2026 13:07:14 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "last_modified": "Sun, 27 Dec 2026 13:22:10 GMT",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "pl-zus",
@@ -4536,17 +4524,17 @@
       "http_status": null,
       "error": "Remote end closed connection without response",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "at-transparency-portal",
       "country_code": "AT",
       "name_en": "Transparenzportal – Förderungen",
       "url": "https://transparenzportal.gv.at/",
-      "content_sample_sha256": "d0d048593092b277342c0b95351a4e53f2f653ae9809c3ce7b72b16bf380d604",
+      "content_sample_sha256": "b10cdad2ebeea52757df9b5593c380154fda8017b63c0bbf4b64d040b9e0f717",
       "page_change": "changed",
       "page_sample_bytes": 27587,
       "status": "reachable",
@@ -4554,10 +4542,10 @@
       "final_url": "https://transparenzportal.gv.at/tdb/tp/startpage",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "at-government-support",
@@ -4572,10 +4560,10 @@
       "final_url": "https://www.oesterreich.gv.at/de/themen/steuern_und_finanzen/unterstuetzungen_beihilfen_und_foerderungen",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "at-aws-business",
@@ -4590,10 +4578,10 @@
       "final_url": "https://www.aws.at/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "at-ams-employment",
@@ -4606,12 +4594,12 @@
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://www.ams.at/",
-      "etag": "\"175ba-6635028c65c4b\"",
+      "etag": "\"175ba-6635028be4462\"",
       "last_modified": "Wed, 23 Dec 2026 17:09:52 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "at-agriculture",
@@ -4626,10 +4614,10 @@
       "final_url": "https://www.ama.at/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "at-energy-climate",
@@ -4644,17 +4632,17 @@
       "final_url": "https://www.klimafonds.gv.at/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "se-fk-child-benefit",
       "country_code": "SE",
       "name_en": "Barnbidrag",
       "url": "https://www.forsakringskassan.se/english/parents/child-allowance",
-      "content_sample_sha256": "1417d0ad759f1e375e33b12be51370026a3396a6647d6335e856d1cfc46ea4df",
+      "content_sample_sha256": "17f1eadef118af46705f7ae1584d179303966195e8078d0bfaaf4d5a7eb4e7c2",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -4662,17 +4650,17 @@
       "final_url": "https://www.forsakringskassan.se/english/parents/child-allowance",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "se-fk-benefits",
       "country_code": "SE",
       "name_en": "Socialförsäkring och ersättningar",
       "url": "https://www.forsakringskassan.se/english",
-      "content_sample_sha256": "7be701992269b44a1e7069833c2bb0b681698c730f77e4ffb247e34ef076fd18",
+      "content_sample_sha256": "e0101fc866e24c931a8f07ad2adec405fd4a783e219e2f10427c2fa17846cc48",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -4680,17 +4668,17 @@
       "final_url": "https://www.forsakringskassan.se/english",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "se-arbetsformedlingen",
       "country_code": "SE",
       "name_en": "Stöd och program för arbetssökande",
       "url": "https://arbetsformedlingen.se/other-languages/english-engelska/additional-support",
-      "content_sample_sha256": "eaaebbf0bd7ee6a7515faaaf357d2805158eec07a52c0bbd8e6000471ec953a2",
+      "content_sample_sha256": "80975ec0afcf61e37af3b02b372347edb32ec09fd3cb6b906a15a08564c50f86",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -4698,10 +4686,10 @@
       "final_url": "https://arbetsformedlingen.se/other-languages/english-engelska/additional-support",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "se-verksamt-business",
@@ -4716,17 +4704,17 @@
       "final_url": "https://verksamt.se/en/financing-business-advice",
       "etag": "\"6b293485-86fb\"",
       "last_modified": "Mon, 21 Dec 2026 14:15:33 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "se-jordbruksverket",
       "country_code": "SE",
       "name_en": "Stöd till jordbrukare",
       "url": "https://jordbruksverket.se/",
-      "content_sample_sha256": "211ff72b7f46df1f2610f7ddbe3b8c1f1f5f3fbc299e8b72b8518b7f16260bce",
+      "content_sample_sha256": "ab50b5311e4ddadb30a293a80c04fbe29bc2c5041c417503451729c7a5ecf3a0",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -4734,17 +4722,17 @@
       "final_url": "https://jordbruksverket.se/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "se-energy-agency",
       "country_code": "SE",
       "name_en": "Stöd och bidrag inom energi",
       "url": "https://www.energimyndigheten.se/",
-      "content_sample_sha256": "3a97da18dbb88c0f45ff45e733ac0231c507527b01e82021b115f3f0f0262290",
+      "content_sample_sha256": "359fe9eab06554b9278c126cac08d79a58f83835d3a7eb5b87e513f4cd3b61cf",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -4752,10 +4740,10 @@
       "final_url": "https://www.energimyndigheten.se/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "fi-grants-search",
@@ -4770,10 +4758,10 @@
       "final_url": "https://www.haeavustuksia.fi/",
       "etag": "\"1dd92cbb1346c03\"",
       "last_modified": "Wed, 23 Dec 2026 10:52:24 GMT",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "fi-apply-grants",
@@ -4788,10 +4776,10 @@
       "final_url": "https://www.valtiokonttori.fi/en/services/government-grant-services/apply-for-grants/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "fi-kela-benefits",
@@ -4804,30 +4792,30 @@
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.kela.fi/families",
-      "etag": "\"15wbv99gskd8kcd\"",
+      "etag": "\"13hfjye04528kcd\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "fi-suomi-business",
       "country_code": "FI",
       "name_en": "Grants and subsidies for companies",
       "url": "https://www.suomi.fi/company/financing-a-business-and-business-subsidies/aid-and-subsidies",
-      "content_sample_sha256": "b8977ccfce749ce583bef8317dd3476f3929e822d492d751ff20203750d0db24",
+      "content_sample_sha256": "0889964eb70a2866d53d1eb4aa61bf282b56a63c309b45ba90af464619f94484",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.suomi.fi/company/financing-a-business-and-business-subsidies/aid-and-subsidies",
-      "etag": "W/\"394bc-CdpQ4bEJDeY/faAg8Xyt72zuN9s\"",
+      "etag": "W/\"394c0-gjiM41SNsXNJZHI9ygqOuitMEOE\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "fi-business-finland",
@@ -4842,10 +4830,10 @@
       "final_url": "https://www.businessfinland.fi/en/services/funding/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "fi-agriculture",
@@ -4860,17 +4848,17 @@
       "final_url": "https://www.ruokavirasto.fi/en/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "dk-life-denmark-benefits",
       "country_code": "DK",
       "name_en": "Life in Denmark – public benefits",
       "url": "https://lifeindenmark.borger.dk/",
-      "content_sample_sha256": "b1a709378de39a2e8007ccd046f20fb04066c7b46ce5e0f37bb9fe18f471a50f",
+      "content_sample_sha256": "4540ca56dc6374bf2fb4c408688437ce9052ab2936aa5c417fe1ce0c8f467a07",
       "page_change": "changed",
       "page_sample_bytes": 56490,
       "status": "reachable",
@@ -4878,17 +4866,17 @@
       "final_url": "https://lifeindenmark.borger.dk/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "dk-child-benefits",
       "country_code": "DK",
       "name_en": "Child and youth benefits",
       "url": "https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits",
-      "content_sample_sha256": "6e6f5f33887b2e41bc9861ae7f7a55a05a5d724bc77aa046767283de1b3a1d50",
+      "content_sample_sha256": "135f40ee6ea1a7fa4a53a357160c195c89f8581137ad513697b3071a431886af",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -4896,17 +4884,17 @@
       "final_url": "https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "dk-housing-benefits",
       "country_code": "DK",
       "name_en": "Housing benefits",
       "url": "https://lifeindenmark.borger.dk/housing-and-moving/housing-benefits",
-      "content_sample_sha256": "8a53ea3665696fb0ec17ad1d3f5766ee9ae49ebd801f3f0538d2926340e9ae3c",
+      "content_sample_sha256": "44f5f2075d372fb089995d90f2b92264d0f1a40068516b2f6c426f7e4fc412ca",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -4914,10 +4902,10 @@
       "final_url": "https://lifeindenmark.borger.dk/housing-and-moving/housing-benefits",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "dk-business-support",
@@ -4930,19 +4918,19 @@
       "status": "reachable",
       "http_status": 206,
       "final_url": "https://businessindenmark.virk.dk/",
-      "etag": "\"f9684-aF3LruPD0qTavEwFUUVECHUTPDo\"",
+      "etag": "\"f9683-B/+TV9kQLMemVXSsBxfxpnqrVI0\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "dk-agriculture",
       "country_code": "DK",
       "name_en": "Agricultural subsidies and schemes",
       "url": "https://lbst.dk/",
-      "content_sample_sha256": "ee7b675ed9f812120ff1db030619ea1daa2078f3525e44b2ae0257cb79b453e8",
+      "content_sample_sha256": "0a533cff578c792c05a1bd9f47af9f81285f2e03637fd1f3d7fefa4c717169ac",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -4950,10 +4938,10 @@
       "final_url": "https://www.lbst.dk/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "dk-energy",
@@ -4968,46 +4956,46 @@
       "final_url": "https://ens.dk/en",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "no-nav-benefits",
       "country_code": "NO",
       "name_en": "NAV – benefits and services",
       "url": "https://www.nav.no/tjenester/en",
-      "content_sample_sha256": "a6c54e6cd953e34a7bc6751310684743beeb3291872ea11474f9355ff250d92f",
+      "content_sample_sha256": "daf85e3bb545405522e31ff54dad91c779ffe14d82f2262525660a3e1f5a8caf",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.nav.no/tjenester/en",
-      "etag": "\"14g1y3akgb7bpxs\"",
+      "etag": "\"10fidasefdrbpxs\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "no-nav-family",
       "country_code": "NO",
       "name_en": "Family and child benefits",
       "url": "https://www.nav.no/familie",
-      "content_sample_sha256": "1fa703c7029cd6abb9a738c194453c8d9268b22419707a7b041490b50fd5cb11",
+      "content_sample_sha256": "27f42e2e23480a489553c2d9d6d721f95285a8ab34b144b6dc92838489054204",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.nav.no/familie",
-      "etag": "\"103pw5xeewr1ura\"",
+      "etag": "\"9diy419npz1urc\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "no-housing-bank",
@@ -5015,17 +5003,17 @@
       "name_en": "Housing allowance",
       "url": "https://www.husbanken.no/person/bostotte/",
       "content_sample_sha256": "09752982a18f127002364e54665cf406b3101039113c3d7ccfcf2c51944013ad",
-      "page_change": "changed",
+      "page_change": "unchanged",
       "page_sample_bytes": 46181,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.husbanken.no/person/bostotte/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "no-innovation-norway",
@@ -5036,10 +5024,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "no-agriculture",
@@ -5050,35 +5038,35 @@
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "no-financial-assistance",
       "country_code": "NO",
       "name_en": "Financial social assistance",
       "url": "https://www.nav.no/okonomisk-sosialhjelp/en",
-      "content_sample_sha256": "14f862c6a4f77f6465667585f7c572244f7bac565a94be9831233bf1d256d39c",
+      "content_sample_sha256": "554f33a06cd5d6cd6121c879b5188b9d8b1d253bf6eb1a1b906ca919a5990a5f",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
       "http_status": 200,
       "final_url": "https://www.nav.no/okonomisk-sosialhjelp/en",
-      "etag": "\"15d8w610q304jva\"",
+      "etag": "\"s7zlwc8drm4jv8\"",
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "ie-enterprise-hub",
       "country_code": "IE",
       "name_en": "National Enterprise Hub",
       "url": "https://www.neh.gov.ie/",
-      "content_sample_sha256": "22419020d181fe6137c1730aab577bcbf04ef5a821f206bcc9f57ed269e8de93",
+      "content_sample_sha256": "885304f40bc638e5be3feea41b9b2e7014b80031365dfc7ef21cd2910b899b48",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -5086,17 +5074,17 @@
       "final_url": "https://www.neh.gov.ie/",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "ie-enterprise-ireland",
       "country_code": "IE",
       "name_en": "Enterprise Ireland – funding and grants",
       "url": "https://www.enterprise-ireland.com/en/supports/funding-and-grants",
-      "content_sample_sha256": "da0003704705e30a965f8ee8c7ae9fb8e41bd7c2ff47bd1519273cd5de9c4de3",
+      "content_sample_sha256": "d7ce3850af63c0641406447a14b058341d469ec1cf6c08b88d05c2d2ed6d322c",
       "page_change": "changed",
       "page_sample_bytes": 65536,
       "status": "reachable",
@@ -5104,10 +5092,10 @@
       "final_url": "https://www.enterprise-ireland.com/en/supports/funding-and-grants",
       "etag": null,
       "last_modified": null,
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "ie-social-welfare",
@@ -5118,10 +5106,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "ie-child-benefit",
@@ -5132,10 +5120,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "ie-agriculture",
@@ -5146,10 +5134,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     },
     {
       "id": "ie-seai-energy",
@@ -5160,10 +5148,10 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "page_change": "not_available",
-      "checked_at": "2026-12-26T13:04:59.306023+00:00",
+      "checked_at": "2026-12-27T13:18:53.353826+00:00",
       "content_freshness": "recently_checked",
       "last_content_check": "2026-11-26",
-      "content_age_days": 30
+      "content_age_days": 31
     }
   ]
 }
