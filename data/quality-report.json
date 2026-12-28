@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-28T22:58:11.180234+00:00",
+  "generated_at": "2026-12-28T23:33:00.059299+00:00",
   "feeds_checked": 18,
-  "records_checked": 2197,
-  "expired_deadlines": 15,
+  "records_checked": 2178,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1999,
+  "unverified_status": 1992,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 191,
+    "api_window_candidate": 178,
     "official_listing_candidate": 1945,
-    "unverified": 54,
-    "other": 7
+    "unverified": 47,
+    "other": 8
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 167,
-    "needs_verification": 2002,
-    "expired_or_closed": 28
+    "likely_available": 178,
+    "needs_verification": 1999,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 191,
+      "records": 178,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 191,
+      "api_window_candidates": 178,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 7,
+      "records": 8,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 561,
+      "records": 560,
       "procurement_candidates": 0,
-      "unverified": 561,
+      "unverified": 560,
       "api_window_candidates": 0,
-      "official_listing_candidates": 561,
+      "official_listing_candidates": 560,
       "historical_archive_records": 0
     },
     {
@@ -110,20 +110,20 @@
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 32,
+      "records": 25,
       "procurement_candidates": 0,
-      "unverified": 32,
+      "unverified": 25,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1354,
+      "records": 1355,
       "procurement_candidates": 0,
-      "unverified": 1354,
+      "unverified": 1355,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1354,
+      "official_listing_candidates": 1355,
       "historical_archive_records": 0
     },
     {
@@ -142,7 +142,7 @@
       "unverified": 0,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
-      "historical_archive_records": 4000
+      "historical_archive_records": 0
     },
     {
       "file": "ca-cihr-discovery.json",
@@ -195,7 +195,7 @@
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
       "status": "checked",
-      "records_count": 191,
+      "records_count": 178,
       "http_status": null,
       "freshness": "unknown",
       "note": ""
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 7,
+      "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 561,
+      "records_count": 560,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 32,
+      "records_count": 25,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1354,
+      "records_count": 1355,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -302,11 +302,11 @@
     {
       "name": "Australia — ARC",
       "file": "au-arc-grants-discovery.json",
-      "status": "checked",
-      "records_count": 4000,
+      "status": "temporarily-unavailable",
+      "records_count": 0,
       "http_status": null,
       "freshness": "fresh",
-      "note": ""
+      "note": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "name": "Canada — CIHR",
@@ -373,17 +373,17 @@
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 32
+      "records": 25
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094501",
-      "records": 229
+      "records": 230
     },
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 332
+      "records": 330
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -393,12 +393,12 @@
     {
       "source_file": "jgrants-discovery.json",
       "source_status": "acceptance-open-api-filtered",
-      "records": 191
+      "records": 178
     },
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 7
+      "records": 8
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -408,7 +408,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 804
+      "records": 805
     }
   ],
   "review_queue_count": 50,
@@ -614,6 +614,66 @@
       ]
     },
     {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000004j9UfUAI",
+      "title": "サイバー脆弱性等緊急点検補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004j9UfUAI",
+      "deadline": "2027-01-21T03:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000004HcxpUAC",
+      "title": "令和７年度補正グローバルサウス未来志向型共創等事業費補助金（大型実証 非ＡＳＥＡＮ加盟国：二次公募）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004HcxpUAC",
+      "deadline": "2027-01-22T03:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WfQ000004XbmTUAS",
+      "title": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004XbmTUAS",
+      "deadline": "2027-01-22T03:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "likely_available",
+      "priority_score": 74,
+      "priority_reasons": [
+        "likely_available",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "17001COMPETITIVE_CALLen",
       "title": " UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)",
@@ -628,6 +688,106 @@
         "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "952031",
+      "title": "SUBVENCION ECLIPSE. AYTO COLLADO HERMOSO",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952031",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "952035",
+      "title": "SUBVENCION ECLIPSE. AYTO. BOCEGUILLAS",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952035",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "952042",
+      "title": "SUBVENCION ECLIPSE. AYTO RIAZA",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952042",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "952047",
+      "title": "SUBVENCION ECLIPSE. AYTO AYLLON",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952047",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "952051",
+      "title": "SUBVENCION ECLIPSE. AYTO OTERO DE HERREROS",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952051",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -788,26 +948,6 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "950747",
-      "title": "VI CONCURSO DE OLLAS FERROVIARIAS",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950747",
-      "deadline": "2027-01-07",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1074,46 +1214,6 @@
       ]
     },
     {
-      "source_file": "spain-discovery.json",
-      "id": "950922",
-      "title": "RESOLUCIÓN RECTORAL POR LA QUE SE HACE PUBLICA LA CONVOCATORIA 2027 DE\nAYUDAS AL PERSONAL INVESTIGADOR PARA LA PARTICIPACIÓN EN CONGRESOS\nCIENTÍFICOS Y PARA ESTANCIAS EN CENTROS DE INVESTIGACIÓN",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950922",
-      "deadline": "2027-01-15",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "950946",
-      "title": "RESOLUCIÓN RECTORAL POR LA QUE SE HACE PUBLICA LA CONVOCATORIA 2027 DE\nAYUDAS PARA LA PARTICIPACIÓN EN CONGRESOS, CURSOS Y JORNADAS Y PARA\nESTANCIAS BREVES DE ESTUDIANTES DE DOCTORADO",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950946",
-      "deadline": "2027-01-15",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "eu-open-calls-discovery.json",
       "id": "187670PROSPECTSEN",
       "title": "Cross-border Programme North Macedonia - Albania under the Instrument of Pre-accession Assistance (IPA III) allocations for 2024",
@@ -1128,26 +1228,6 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "950911",
-      "title": "Resolución Rectoral por la que se convoca la XV Edición del programa INCUVI-Emprende de la Universidad de Vigo",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950911",
-      "deadline": "2027-01-18",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 34,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1274,74 +1354,18 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDbPLMA1",
-      "title": "【久留米市】中小企業先端設備等導入支援補助金（令和8年度）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDbPLMA1",
-      "deadline": "2026-12-28T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYTvMAP",
-      "title": "【久留米市】久留米市キッチンカー導入事業費補助金（令和８年度）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYTvMAP",
-      "deadline": "2026-12-28T08:15:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDbpCMAT",
-      "title": "【久留米市】久留米市小規模事業者デジタル化支援補助金（令和８年度）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDbpCMAT",
-      "deadline": "2026-12-28T08:15:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16801COMPETITIVE_CALLen",
-      "title": "Call for proposals for large grants No. 4/SPLOT/GD/2026",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639",
-      "deadline": "2026-12-28T12:00:00.000+0000",
+      "id": "17044COMPETITIVE_CALLen",
+      "title": "Cell and Gene Therapy for Personalised Medicine (CGT4PM2027)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45700894",
+      "deadline": "2027-01-20T14:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1350,38 +1374,20 @@
       ]
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYUQMA5",
-      "title": "令和８年度フィンテック企業に対する海外進出支援事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYUQMA5",
-      "deadline": "2026-12-28T14:45:00.000Z",
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17141COMPETITIVE_CALLen",
+      "title": "Third call for business experiments addressing the uptake of HPC by SMEs",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46236562",
+      "deadline": "2027-01-20T17:00:00.000+0000",
       "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "source_status": "31094501",
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYZ7MAP",
-      "title": "【久留米市】中小企業止水板等設置事業費補助金（令和8年度）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYZ7MAP",
-      "deadline": "2026-12-28T15:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
-      "priority_reasons": [
-        "expired_or_closed"
-      ],
-      "opportunity_type": "unclassified",
+      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1389,16 +1395,17 @@
     },
     {
       "source_file": "eu-open-calls-discovery.json",
-      "id": "16842COMPETITIVE_CALLen",
-      "title": " Cultural Horizons: Artistic Mobility",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47365875",
-      "deadline": "2026-12-28T17:00:00.000+0000",
+      "id": "17021COMPETITIVE_CALLen",
+      "title": "Vulcanus in Japan 2027-2028 - A training programme for students in engineering and other scientific fields",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/50563577",
+      "deadline": "2027-01-20T23:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
-      "application_state": "expired_or_closed",
-      "priority_score": 8,
+      "application_state": "needs_verification",
+      "priority_score": 34,
       "priority_reasons": [
-        "expired_or_closed"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1411,9 +1418,9 @@
   "procurement_candidate_records": 0,
   "procurement_review_queue_count": 0,
   "procurement_review_queue": [],
-  "historical_archive_records": 4000,
+  "historical_archive_records": 0,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 51,
+  "diagnostic_missing_urls": 59,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-23T15:01:20+00:00",
+  "checked_at": "2026-12-28T23:29:00+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 51,
-    "http_error": 8,
-    "not_found": 4,
-    "reachable": 222,
-    "restricted": 28
+    "connection_error": 59,
+    "http_error": 14,
+    "not_found": 5,
+    "reachable": 206,
+    "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -42,9 +42,8 @@
     },
     {
       "id": "ae-uae-sme-national-programme",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.moet.gov.ae/en/national-programme"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-eu-funds-single-portal",
@@ -116,7 +115,7 @@
     {
       "id": "bh-tamkeen-enterprise-financing",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://tamkeen.bh/en/programs/tamweel-2/"
     },
     {
@@ -133,23 +132,27 @@
     },
     {
       "id": "br-bolsa-familia-2026",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/pt-br/servicos/receber-o-bolsa-familia"
     },
     {
       "id": "br-cadastro-unico-programmes",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/cadastro-unico"
     },
     {
       "id": "br-fomento-rural",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas/acesso-a-alimentos-e-a-agua/programa-fomento-rural"
     },
     {
       "id": "br-social-programmes",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.gov.br/mds/pt-br/acoes-e-programas"
     },
     {
       "id": "bw-poverty-eradication-enterprise-support",
@@ -216,9 +219,8 @@
     },
     {
       "id": "cn-shanghai-suishendui-business-policy-hub",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://english.shanghai.gov.cn/en-Business-BusinessFinancing/20260818/e878714f83c340bb93654b03ae299246.html"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "co-economia-popular-para-el-cambio",
@@ -352,8 +354,9 @@
     },
     {
       "id": "eu-access-finance",
-      "status": "connection_error",
-      "error": "TimeoutError"
+      "status": "not_found",
+      "http_status": 404,
+      "final_url": "https://youreurope.europa.eu/business/finance-funding/getting-funding/access-finance/financial-intermediaries"
     },
     {
       "id": "eu-funding-guide",
@@ -371,7 +374,7 @@
       "id": "eu-national-single-portals",
       "status": "restricted",
       "http_status": 429,
-      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
+      "final_url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
       "id": "eu-step-funding",
@@ -511,14 +514,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr/"
     },
     {
       "id": "hk-bud-fund",
@@ -637,8 +640,8 @@
     },
     {
       "id": "jp-jgrants",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "http_error",
+      "http_status": 503,
       "final_url": "https://www.jgrants-portal.go.jp/"
     },
     {
@@ -649,8 +652,8 @@
     },
     {
       "id": "ke-agpo-youth-women-pwd-procurement",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "http_error",
+      "http_status": 502,
       "final_url": "https://www.treasury.go.ke/agpo"
     },
     {
@@ -740,14 +743,14 @@
     },
     {
       "id": "eu-national-funds-lu",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "http_error",
+      "http_status": 400,
       "final_url": "https://fonds-europeens.public.lu/fr.html"
     },
     {
       "id": "lu-eu-funds-single-portal",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "http_error",
+      "http_status": 400,
       "final_url": "https://fonds-europeens.public.lu/fr.html"
     },
     {
@@ -858,9 +861,8 @@
     },
     {
       "id": "ng-hup-conditional-cash-transfer",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://ncto.gov.ng/hup-cct"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "ng-ngcares-livelihood-food-security-grants",
@@ -917,15 +919,14 @@
     },
     {
       "id": "np-karnali-agriculture-subsidy-management-system",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "http_error",
+      "http_status": 500,
       "final_url": "https://subsidy.molmac.karnali.gov.np/"
     },
     {
       "id": "np-social-security-allowance",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "nz-benefits",
@@ -1098,9 +1099,8 @@
     },
     {
       "id": "rw-vup-social-protection-support",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://sp.minaloc.gov.rw/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "sa-kafalah-guarantees",
@@ -1231,8 +1231,9 @@
     },
     {
       "id": "sn-senegalpme-financing-opportunities",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://senegalpme.sn/financement/"
     },
     {
       "id": "th-nia-mandatory-innovation-business-platform-2027-round1",
@@ -1254,21 +1255,19 @@
     },
     {
       "id": "to-tupulaki-community-grants",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "http_error",
+      "http_status": 520,
       "final_url": "https://tonga.highcommission.gov.au/nkfa/DirectAidProgram.html"
     },
     {
       "id": "national-tr-all-2",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://yatirimadestek.gov.tr/searchsupport"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "national-tr-business-1",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.kosgeb.gov.tr/site/tr/ulusaldestekler/destekkategorileri"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "tw-siir-grant",
@@ -1384,15 +1383,13 @@
     },
     {
       "id": "za-sassa",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://services.sassa.gov.za/portal/r/sassa/sassa/home"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "za-sassa-services",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://services.sassa.gov.za/portal/r/sassa/sassa/home"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "za-sedfa",
@@ -1535,8 +1532,8 @@
     },
     {
       "id": "it-cliclavoro",
-      "status": "reachable",
-      "http_status": 206,
+      "status": "restricted",
+      "http_status": 403,
       "final_url": "https://cliclavoro.gov.it/"
     },
     {
@@ -1596,13 +1593,13 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
       "id": "pl-social-assistance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/gov/skorzystaj-z-pomocy-spolecznej"
     },
     {
@@ -1625,33 +1622,28 @@
     },
     {
       "id": "at-transparency-portal",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://transparenzportal.gv.at/tdb/tp/startpage"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-government-support",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.oesterreich.gv.at/de/themen/steuern_und_finanzen/unterstuetzungen_beihilfen_und_foerderungen"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-aws-business",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.aws.at/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-ams-employment",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://www.ams.at/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-agriculture",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.ama.at/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "at-energy-climate",
