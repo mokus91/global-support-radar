@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:22:50.900766+00:00",
+  "generated_at": "2026-12-28T22:58:11.180234+00:00",
   "feeds_checked": 18,
   "records_checked": 2197,
   "expired_deadlines": 15,
@@ -17,9 +17,9 @@
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 177,
-    "needs_verification": 2004,
-    "expired_or_closed": 16
+    "likely_available": 167,
+    "needs_verification": 2002,
+    "expired_or_closed": 28
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -415,106 +415,6 @@
   "review_queue": [
     {
       "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDbPLMA1",
-      "title": "【久留米市】中小企業先端設備等導入支援補助金（令和8年度）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDbPLMA1",
-      "deadline": "2026-12-28T08:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYTvMAP",
-      "title": "【久留米市】久留米市キッチンカー導入事業費補助金（令和８年度）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYTvMAP",
-      "deadline": "2026-12-28T08:15:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDbpCMAT",
-      "title": "【久留米市】久留米市小規模事業者デジタル化支援補助金（令和８年度）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDbpCMAT",
-      "deadline": "2026-12-28T08:15:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYUQMA5",
-      "title": "令和８年度フィンテック企業に対する海外進出支援事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYUQMA5",
-      "deadline": "2026-12-28T14:45:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDYZ7MAP",
-      "title": "【久留米市】中小企業止水板等設置事業費補助金（令和8年度）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYZ7MAP",
-      "deadline": "2026-12-28T15:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
       "id": "a0WJ200000CDQuHMAX",
       "title": "令和７年度ＮＢＣ災害・テロ対策設備整備補助事業",
       "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDQuHMAX",
@@ -708,46 +608,6 @@
         "deadline_within_30_days"
       ],
       "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16801COMPETITIVE_CALLen",
-      "title": "Call for proposals for large grants No. 4/SPLOT/GD/2026",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639",
-      "deadline": "2026-12-28T12:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16842COMPETITIVE_CALLen",
-      "title": " Cultural Horizons: Artistic Mobility",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47365875",
-      "deadline": "2026-12-28T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1406,6 +1266,139 @@
       "priority_reasons": [
         "needs_verification",
         "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDbPLMA1",
+      "title": "【久留米市】中小企業先端設備等導入支援補助金（令和8年度）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDbPLMA1",
+      "deadline": "2026-12-28T08:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDYTvMAP",
+      "title": "【久留米市】久留米市キッチンカー導入事業費補助金（令和８年度）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYTvMAP",
+      "deadline": "2026-12-28T08:15:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDbpCMAT",
+      "title": "【久留米市】久留米市小規模事業者デジタル化支援補助金（令和８年度）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDbpCMAT",
+      "deadline": "2026-12-28T08:15:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16801COMPETITIVE_CALLen",
+      "title": "Call for proposals for large grants No. 4/SPLOT/GD/2026",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639",
+      "deadline": "2026-12-28T12:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDYUQMA5",
+      "title": "令和８年度フィンテック企業に対する海外進出支援事業補助金",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYUQMA5",
+      "deadline": "2026-12-28T14:45:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "jgrants-discovery.json",
+      "id": "a0WJ200000CDYZ7MAP",
+      "title": "【久留米市】中小企業止水板等設置事業費補助金（令和8年度）",
+      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDYZ7MAP",
+      "deadline": "2026-12-28T15:00:00.000Z",
+      "deadline_state": "upcoming",
+      "source_status": "acceptance-open-api-filtered",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16842COMPETITIVE_CALLen",
+      "title": " Cultural Horizons: Artistic Mobility",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47365875",
+      "deadline": "2026-12-28T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
