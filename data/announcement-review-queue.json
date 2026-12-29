@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T16:44:46.133027+00:00",
+  "generated_at": "2026-12-29T15:05:44.071268+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 1,
-  "pending_review": 403,
+  "new_candidates": 4,
+  "pending_review": 407,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 40,
+      "fetched": 39,
       "status": "ok"
     },
     {
@@ -67,6 +67,73 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "1b18616a7e4296b99ee8",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Legal Aid Agency payments to providers",
+      "url": "https://www.gov.uk/guidance/legal-aid-agency-payments-to-providers",
+      "published_at": "2026-12-29T14:59:37+00:00",
+      "summary": "Check dates for processing (crime and civil) and planned BACS payments, get financial statements, switch to variable monthly payments.",
+      "matched_keywords": [
+        "payment"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "0e3a49ef380292bdae1d",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Risley prison Families and significant others strategy",
+      "url": "https://www.gov.uk/guidance/risley-prison-families-and-significant-others-strategy",
+      "published_at": "2026-12-29T14:37:14+00:00",
+      "summary": "This strategy outlines how we support prisoners in our care to develop meaningful and constructive relationships with their family or significant others.",
+      "matched_keywords": [
+        "support",
+        "family"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "58f7ea729bfdb9eb11d3",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Guidance: Call for nominations for Chair of the Discovery Advisory Committee for Science",
+      "url": "https://www.gov.uk/government/publications/call-for-nominations-for-chair-of-the-discovery-advisory-committee-for-science",
+      "published_at": "2026-12-29T14:15:00+00:00",
+      "summary": "The UK Space Agency is seeking a new Chair for a Space Science advisory committee: the Discovery Advisory Committee for Science (formerly known as the Science Programme Advisory Committee or ‘SPAC’).",
+      "matched_keywords": [
+        "programme",
+        "program"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "c58b6071b425152180e7",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Buckley Hall prison Families and significant others strategy",
+      "url": "https://www.gov.uk/guidance/buckley-hall-prison-families-and-significant-others-strategy",
+      "published_at": "2026-12-29T14:00:58+00:00",
+      "summary": "This strategy outlines how we support prisoners in our care to develop meaningful and constructive relationships with their family or significant others.",
+      "matched_keywords": [
+        "support",
+        "family"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "671216fad1f51920fc2b",
       "country_code": "GB",
