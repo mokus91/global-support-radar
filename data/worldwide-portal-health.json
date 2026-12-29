@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-29T08:27:15+00:00",
+  "checked_at": "2026-12-29T20:51:19+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 44,
-    "http_error": 10,
+    "connection_error": 33,
+    "http_error": 9,
     "not_found": 5,
-    "reachable": 225,
+    "reachable": 237,
     "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -198,8 +198,8 @@
     },
     {
       "id": "cl-fondos-gob",
-      "status": "reachable",
-      "http_status": 200,
+      "status": "restricted",
+      "http_status": 403,
       "final_url": "https://fondos.gob.cl/"
     },
     {
@@ -239,8 +239,9 @@
     },
     {
       "id": "national-co-business-1",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.innovamos.gov.co/"
     },
     {
       "id": "national-co-social-2",
@@ -251,13 +252,13 @@
     {
       "id": "cy-eu-funds-single-portal",
       "status": "reachable",
-      "http_status": 202,
+      "http_status": 200,
       "final_url": "https://eufunds.com.cy/"
     },
     {
       "id": "eu-national-funds-cy",
       "status": "reachable",
-      "http_status": 202,
+      "http_status": 200,
       "final_url": "https://eufunds.com.cy/"
     },
     {
@@ -282,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=5fedeebf-4ed5-40d8-9173-c2d828aff281&ssb=42340254691&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=7deada96-dxzy-45c9-a438-a20a3b0c9503&ssk=botmanager_support@radware.com&ssm=37348349883701190100722251640473&ssn=3747fcbc0e872092375cd66613894912445592d3f99c-9c93-4c7c-83630b&sso=4519a3dd-167ec93b5548dfc6db509d5f61e8911125368614520265c8&ssp=93130408001798518033179855138745037&ssq=02983163270516796739932705120282690979052&ssr=My40MS4yMTAuMTM2&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwOTJkM2Y5OWMtOWM5My00YzdjLTgzZGQtMTY3ZWM5M2I1NTQ4MS0xNzk4NTMyNzA1NDY2MC0wMDI1NWZiOGVjYjNmNDljNmEyMTAiLCJ1em14IjoiN2ZjMDAwOWM2OTdlMTMtZWUwMC00NDlkLTk3OTItNTU3ODllZTU4M2UyMS0xNzk4NTMyNzA1NDY2MC0wMTQ2MTNkM2JlOTNmMmM3MDY2MTAifQ=="
+      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -374,8 +375,8 @@
     },
     {
       "id": "eu-national-single-portals",
-      "status": "restricted",
-      "http_status": 429,
+      "status": "reachable",
+      "http_status": 206,
       "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
@@ -475,19 +476,19 @@
     {
       "id": "gh-leap",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://leap.mogcsp.gov.gh/"
     },
     {
       "id": "gh-leap-cash-transfer",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://leap.mogcsp.gov.gh/statement-on-implementation-of-emergency-leap/"
     },
     {
       "id": "gh-leap-cash-transfer-2026",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://leap.mogcsp.gov.gh/home/"
     },
     {
@@ -528,7 +529,7 @@
     {
       "id": "hk-bud-fund",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.bud.hkpc.org/"
     },
     {
@@ -654,8 +655,8 @@
     },
     {
       "id": "ke-agpo-youth-women-pwd-procurement",
-      "status": "http_error",
-      "http_status": 502,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://www.treasury.go.ke/agpo"
     },
     {
@@ -665,8 +666,9 @@
     },
     {
       "id": "ke-nyota-youth-opportunities",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.msme.go.ke/official-rollout-free-nyota-agpo-digital-training-program"
     },
     {
       "id": "ke-social-protection-ecitizen",
@@ -706,8 +708,9 @@
     },
     {
       "id": "kr-gov24-benefits",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://plus.gov.kr/portal/benefitV2/"
     },
     {
       "id": "kw-national-fund-sme",
@@ -729,8 +732,9 @@
     },
     {
       "id": "lk-sarp-youth-agribusiness-grant",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://web.sarp.lk/"
     },
     {
       "id": "eu-national-funds-lt",
@@ -759,7 +763,7 @@
     {
       "id": "eu-national-funds-lv",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.esfondi.lv/"
     },
     {
@@ -882,7 +886,7 @@
     {
       "id": "ng-smedan-adep-agribusiness-support",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://smedan.gov.ng/our-programs/adep/"
     },
     {
@@ -929,7 +933,7 @@
     {
       "id": "np-social-security-allowance",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
     },
     {
@@ -1016,8 +1020,9 @@
     },
     {
       "id": "ph-startup-venture-fund",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.ndc.gov.ph/svf/"
     },
     {
       "id": "pk-benazir-kafaalat",
@@ -1039,13 +1044,15 @@
     },
     {
       "id": "eu-national-funds-pl",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://funduszeeuropejskie.gov.pl/"
     },
     {
       "id": "pl-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://funduszeeuropejskie.gov.pl/"
     },
     {
       "id": "eu-national-funds-pt",
@@ -1111,7 +1118,7 @@
       "id": "sa-kafalah-guarantees",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://www.smebank.gov.sa/ar"
+      "final_url": "https://www.smebank.gov.sa/en"
     },
     {
       "id": "sa-monshaat-support-programmes",
@@ -1150,13 +1157,15 @@
     },
     {
       "id": "eu-national-funds-se",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://eufonder.se/"
     },
     {
       "id": "se-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://eufonder.se/"
     },
     {
       "id": "sg-bizsg",
@@ -1214,13 +1223,15 @@
     },
     {
       "id": "eu-national-funds-sk",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.eurofondy.gov.sk/"
     },
     {
       "id": "sk-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.eurofondy.gov.sk/"
     },
     {
       "id": "sn-fadsr-rural-sector-financing",
@@ -1248,9 +1259,8 @@
     },
     {
       "id": "th-state-welfare-card-2026",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://welfare.mof.go.th/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "to-trade-facilitation-project-implementation-grant",
@@ -1603,7 +1613,7 @@
     {
       "id": "pl-800-plus",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/family/family-800"
     },
     {
@@ -1687,7 +1697,7 @@
     {
       "id": "se-verksamt-business",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://verksamt.se/en/financing-business-advice"
     },
     {
@@ -1770,8 +1780,9 @@
     },
     {
       "id": "dk-energy",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://ens.dk/en"
     },
     {
       "id": "no-nav-benefits",

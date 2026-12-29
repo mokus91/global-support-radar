@@ -1,114 +1,295 @@
 {
-  "generated_at": "2026-12-29T08:27:44.421278+00:00",
+  "generated_at": "2026-12-29T20:51:55.948506+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 3,
+  "records_count": 8,
   "query_errors": [],
   "records": [
     {
-      "id": "952246",
+      "id": "952703",
       "country_code": "ES",
-      "title_original": "Resolución de 22 de diciembre de 2026, del conseller de Agricultura, Agua, Ganadería y Pesca, por la que publica la línea presupuestaria y el importe máximo para el ejercicio 2027 de la Orden 10/2011, de 24 de marzo, de sacrificio obligatorio.",
-      "coofficial_title": "Resolució de 22 de desembre de 2026, del conseller d'Agricultura, Aigua, Ramaderia i Pesca, per la qual publica la línia pressupostària i l'import màxim per a l'exercici 2027 de l'Orde 10/2011, de 24 de març, de sacrifici obligatori.",
+      "title_original": "Convocatoria Subvenciones por nacimiento o adopción a unidades familiares domiciliadas en Azuébar 2026.",
+      "coofficial_title": "Convocatòria Subvencions per naixement o adopció a unitats familiars domiciliades a Azuébar 2026.",
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "AUTONOMICA · COMUNITAT VALENCIANA · SECRETARÍA AUTONÓMICA DE AGRICULTURA, GANADERÍA Y PESCA",
+      "granting_authority": "LOCAL · AZUÉBAR · AYUNTAMIENTO DE AZUÉBAR",
       "regions": [
-        "ES52 - COMUNIDAD VALENCIANA"
-      ],
-      "eligible_beneficiaries_original": [
-        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Agricultura, Pesca y Alimentación",
-      "start_date": null,
-      "deadline": null,
-      "indefinite_open": true,
-      "total_call_budget": 420000,
-      "total_call_budget_original": 420000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "agriculture"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952246",
-      "application_url": "https://sede.gva.es/es/proc642",
-      "legal_bases_url": "https://dogv.gva.es/datos/2011/04/05/pdf/2011_3863.pdf",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "952183",
-      "country_code": "ES",
-      "title_original": "Resolución de 2 de diciembre de 2026 de la Dirección General de Producción Agrícola y Ganadera, por la que se convocan de forma anticipada las ayudas a las Agrupaciones de Defensa Sanitaria Ganaderas para el ejercicio 2026.",
-      "coofficial_title": "Resolució de 2 de desembre de 2025 de la Direcció General de Producció Agrícola i Ramadera, per la qual es convoquen de forma anticipada les ajudes a les agrupacions de defensa sanitària ramaderes per a l'exercici 2026.",
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "AUTONOMICA · COMUNITAT VALENCIANA · SECRETARÍA AUTONÓMICA DE AGRICULTURA, GANADERÍA Y PESCA",
-      "regions": [
-        "ES52 - COMUNIDAD VALENCIANA"
-      ],
-      "eligible_beneficiaries_original": [
-        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Agricultura, Pesca y Alimentación",
-      "start_date": null,
-      "deadline": null,
-      "indefinite_open": true,
-      "total_call_budget": 420000,
-      "total_call_budget_original": 420000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "agriculture",
-        "healthcare"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952183",
-      "application_url": "https://sede.gva.es/es/proc642",
-      "legal_bases_url": "https://dogv.gva.es/datos/2011/04/05/pdf/2011_3863.pdf",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "952173",
-      "country_code": "ES",
-      "title_original": "fomento de instalaciones de energia solar fotovoltaica y microeólica dirigida a personas a físicas dentro del Programa FEDER 2021-2027",
-      "coofficial_title": "foment d’instal.lacions d’energia solar fotovoltaica i microeòlica adreçada a persones físiques dins el Programa FEDER 2021-2027",
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "AUTONOMICA · ILLES BALEARS · DIRECCIÓN GENERAL DE ECONOMÍA CIRCULAR, TRANSICIÓN ENERGÉTICA Y CAMBIO CLIMÁTICO",
-      "regions": [
-        "ES53 - ILLES BALEARS"
+        "ES522 - Castellón / Castelló"
       ],
       "eligible_beneficiaries_original": [
         "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Industria y Energía",
-      "start_date": "2026-01-27",
-      "deadline": "2027-04-30",
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": "2026-01-01",
+      "deadline": "2026-12-31",
       "indefinite_open": false,
-      "total_call_budget": 2000000,
-      "total_call_budget_original": 2000000,
+      "total_call_budget": 1200,
+      "total_call_budget_original": 1200,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
-        "energy",
+        "family",
+        "healthcare",
+        "social_support"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952703",
+      "application_url": "https://azuebar.sedelectronica.es/info.17 ",
+      "legal_bases_url": "https://azuebar.sedelectronica.es/preview-document/569a5f0d-5019-45c4-a16c-5a9aec73f637/",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "952699",
+      "country_code": "ES",
+      "title_original": "Subvención a grupos juveniles para actividades de tiempo libre educativo para el 2026",
+      "coofficial_title": "2026 Gazte taldeei aisialdi hezitzailera bideratutako jardueretarako dirulaguntza",
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · PASAIA · AYUNTAMIENTO DE PASAIA",
+      "regions": [
+        "ES212 - Gipuzkoa"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Educación",
+      "start_date": "2026-12-29",
+      "deadline": "2027-02-28",
+      "indefinite_open": false,
+      "total_call_budget": 5000,
+      "total_call_budget_original": 5000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "education"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952699",
+      "application_url": null,
+      "legal_bases_url": "https://www.pasaia.eus/-/dirulaguntzak-gazteria-2025",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "952582",
+      "country_code": "ES",
+      "title_original": "SUBVENCION NOMINATIVA A ALHAMBRA TAURO GANIVET, S.L PARA LA CELEBRACIÓN DE LA CORRIDA DE TOROS DE LA FERIA DE BERJA 2026",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · BERJA · AYUNTAMIENTO DE BERJA",
+      "regions": [
+        "ES611 - Almería"
+      ],
+      "eligible_beneficiaries_original": [
+        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Cultura",
+      "start_date": null,
+      "deadline": null,
+      "indefinite_open": true,
+      "total_call_budget": 25000,
+      "total_call_budget_original": 25000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "all"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952582",
+      "application_url": "https://www.berja.es",
+      "legal_bases_url": "https://sede.berja.es/board",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "952549",
+      "country_code": "ES",
+      "title_original": "Subvenciones para asociaciones que fomente la igualdad entrE mujeres y hombres 2026WDIR0005",
+      "coofficial_title": "Emakumeen eta gizonen arteko berdintasuna sustatzne duten elkarteentzako dirulaguntza - 2026WDIR0005",
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · PASAIA · AYUNTAMIENTO DE PASAIA",
+      "regions": [
+        "ES212 - Gipuzkoa"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": "2026-12-29",
+      "deadline": "2027-02-28",
+      "indefinite_open": false,
+      "total_call_budget": 7000,
+      "total_call_budget_original": 7000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "healthcare",
+        "social_support"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952549",
+      "application_url": null,
+      "legal_bases_url": "https://www.pasaia.eus/dirulaguntzak",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "952517",
+      "country_code": "ES",
+      "title_original": "SUBVENCION NATURCYL. SEGOVIA SUR",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE SEGOVIA · DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+      "regions": [
+        "ES416 - Segovia"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-01-01",
+      "deadline": "2026-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 467.5,
+      "total_call_budget_original": 467.5,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
         "business"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952173",
-      "application_url": null,
-      "legal_bases_url": "https://intranet.caib.es/eboibfront/es/2020/11215/635958/ordre-del-conseller-de-transicio-energetica-i-sect",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952517",
+      "application_url": "https://prodestur.sedelectronica.es/info.0",
+      "legal_bases_url": "https://www.prodestursegovia.es/subvenciones",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "952505",
+      "country_code": "ES",
+      "title_original": "SUBVENCION NATURCYL. CODINSE",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE SEGOVIA · DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+      "regions": [
+        "ES416 - Segovia"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-01-01",
+      "deadline": "2026-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 467.5,
+      "total_call_budget_original": 467.5,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "business"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952505",
+      "application_url": "https://prodestur.sedelectronica.es/info.0",
+      "legal_bases_url": "https://www.prodestursegovia.es/subvenciones",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "952498",
+      "country_code": "ES",
+      "title_original": "SUBVENCION NATURCYL. CIT EL ESPINAR",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE SEGOVIA · DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+      "regions": [
+        "ES416 - Segovia"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-01-01",
+      "deadline": "2026-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 467.5,
+      "total_call_budget_original": 467.5,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "business"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952498",
+      "application_url": "https://prodestur.sedelectronica.es/info.0",
+      "legal_bases_url": "https://www.prodestursegovia.es/subvenciones",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "952471",
+      "country_code": "ES",
+      "title_original": "SUBVENCION NATURCYL. CAMPIÑA SEGOVIANA",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE SEGOVIA · DIPUTACIÓN PROVINCIAL DE SEGOVIA",
+      "regions": [
+        "ES416 - Segovia"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": "2026-01-01",
+      "deadline": "2026-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 467.5,
+      "total_call_budget_original": 467.5,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "business"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952471",
+      "application_url": "https://prodestur.sedelectronica.es/info.0",
+      "legal_bases_url": "https://www.prodestursegovia.es/subvenciones",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

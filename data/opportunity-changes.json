@@ -1,55 +1,115 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T08:30:20+00:00",
-  "events_count": 6,
+  "generated_at": "2026-12-29T20:53:48+00:00",
+  "events_count": 15,
   "events": [
     {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:952703",
+      "title": "Convocatoria Subvenciones por nacimiento o adopción a unidades familiares domiciliadas en Azuébar 2026.",
+      "detected_at": "2026-12-29T20:53:48+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:952699",
+      "title": "Subvención a grupos juveniles para actividades de tiempo libre educativo para el 2026",
+      "detected_at": "2026-12-29T20:53:48+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:952582",
+      "title": "SUBVENCION NOMINATIVA A ALHAMBRA TAURO GANIVET, S.L PARA LA CELEBRACIÓN DE LA CORRIDA DE TOROS DE LA FERIA DE BERJA 2026",
+      "detected_at": "2026-12-29T20:53:48+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:952549",
+      "title": "Subvenciones para asociaciones que fomente la igualdad entrE mujeres y hombres 2026WDIR0005",
+      "detected_at": "2026-12-29T20:53:48+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:952517",
+      "title": "SUBVENCION NATURCYL. SEGOVIA SUR",
+      "detected_at": "2026-12-29T20:53:48+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:952505",
+      "title": "SUBVENCION NATURCYL. CODINSE",
+      "detected_at": "2026-12-29T20:53:48+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:952498",
+      "title": "SUBVENCION NATURCYL. CIT EL ESPINAR",
+      "detected_at": "2026-12-29T20:53:48+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:952471",
+      "title": "SUBVENCION NATURCYL. CAMPIÑA SEGOVIANA",
+      "detected_at": "2026-12-29T20:53:48+00:00"
+    },
+    {
       "type": "removed_from_feed",
       "feed": "spain-discovery.json",
-      "key": "id:952051",
-      "title": "SUBVENCION ECLIPSE. AYTO OTERO DE HERREROS",
-      "detected_at": "2026-12-29T08:30:20+00:00",
+      "key": "id:952246",
+      "title": "Resolución de 22 de diciembre de 2026, del conseller de Agricultura, Agua, Ganadería y Pesca, por la que publica la línea presupuestaria y el importe máximo para el ejercicio 2027 de la Orden 10/2011, de 24 de marzo, de sacrificio obligatorio.",
+      "detected_at": "2026-12-29T20:53:48+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
       "feed": "spain-discovery.json",
-      "key": "id:952047",
-      "title": "SUBVENCION ECLIPSE. AYTO AYLLON",
-      "detected_at": "2026-12-29T08:30:20+00:00",
+      "key": "id:952183",
+      "title": "Resolución de 2 de diciembre de 2026 de la Dirección General de Producción Agrícola y Ganadera, por la que se convocan de forma anticipada las ayudas a las Agrupaciones de Defensa Sanitaria Ganaderas para el ejercicio 2026.",
+      "detected_at": "2026-12-29T20:53:48+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
       "feed": "spain-discovery.json",
-      "key": "id:952042",
-      "title": "SUBVENCION ECLIPSE. AYTO RIAZA",
-      "detected_at": "2026-12-29T08:30:20+00:00",
+      "key": "id:952173",
+      "title": "fomento de instalaciones de energia solar fotovoltaica y microeólica dirigida a personas a físicas dentro del Programa FEDER 2021-2027",
+      "detected_at": "2026-12-29T20:53:48+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:952035",
-      "title": "SUBVENCION ECLIPSE. AYTO. BOCEGUILLAS",
-      "detected_at": "2026-12-29T08:30:20+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "type": "new",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:17905competitive_callen",
+      "title": "GreenBeat Nexus - First Open Call for Projects",
+      "detected_at": "2026-12-29T20:53:48+00:00"
     },
     {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:952031",
-      "title": "SUBVENCION ECLIPSE. AYTO COLLADO HERMOSO",
-      "detected_at": "2026-12-29T08:30:20+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "us-grants-discovery.json",
-      "key": "id:364171",
-      "title": "FY 2027 Crash Causal Factors Program",
-      "detected_at": "2026-12-29T08:30:20+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+      "key": "id:364483",
+      "title": "Lead Hazard Reduction Grant Program",
+      "detected_at": "2026-12-29T20:53:48+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364484",
+      "title": "Healthy Homes Production Grant Program",
+      "detected_at": "2026-12-29T20:53:48+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364486",
+      "title": "Enhancing Budget Management and Transparency in Iraq",
+      "detected_at": "2026-12-29T20:53:48+00:00"
     }
   ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."

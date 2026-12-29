@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-29T20:27:37.464365+00:00",
+  "generated_at": "2026-12-29T20:53:48.972644+00:00",
   "feeds_checked": 18,
-  "records_checked": 2003,
+  "records_checked": 2039,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2000,
+  "unverified_status": 2031,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 0,
-    "official_listing_candidate": 1944,
-    "unverified": 56,
-    "other": 3
+    "official_listing_candidate": 1948,
+    "unverified": 83,
+    "other": 8
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 0,
-    "needs_verification": 2002,
+    "needs_verification": 2038,
     "expired_or_closed": 1
   },
   "verification_dimensions": {
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 3,
+      "records": 8,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 560,
+      "records": 561,
       "procurement_candidates": 0,
-      "unverified": 560,
+      "unverified": 561,
       "api_window_candidates": 0,
-      "official_listing_candidates": 560,
+      "official_listing_candidates": 561,
       "historical_archive_records": 0
     },
     {
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 6,
+      "records": 7,
       "procurement_candidates": 0,
-      "unverified": 6,
+      "unverified": 7,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 32,
+      "records": 58,
       "procurement_candidates": 0,
-      "unverified": 32,
+      "unverified": 58,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1354,
+      "records": 1357,
       "procurement_candidates": 0,
-      "unverified": 1354,
+      "unverified": 1357,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1354,
+      "official_listing_candidates": 1357,
       "historical_archive_records": 0
     },
     {
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 3,
+      "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 560,
+      "records_count": 561,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 6,
+      "records_count": 7,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 32,
+      "records_count": 58,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1354,
+      "records_count": 1357,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -306,7 +306,7 @@
       "records_count": 0,
       "http_status": null,
       "freshness": "fresh",
-      "note": "<urlopen error [Errno 113] No route to host>"
+      "note": "<urlopen error timed out>"
     },
     {
       "name": "Canada — CIHR",
@@ -368,12 +368,12 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 6
+      "records": 7
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 32
+      "records": 58
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 330
+      "records": 331
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -393,17 +393,17 @@
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 3
+      "records": 8
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "forecasted",
-      "records": 550
+      "records": 552
     },
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 804
+      "records": 805
     }
   ],
   "review_queue_count": 50,
@@ -423,6 +423,106 @@
         "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "952471",
+      "title": "SUBVENCION NATURCYL. CAMPIÑA SEGOVIANA",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952471",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "952498",
+      "title": "SUBVENCION NATURCYL. CIT EL ESPINAR",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952498",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "952505",
+      "title": "SUBVENCION NATURCYL. CODINSE",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952505",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "952517",
+      "title": "SUBVENCION NATURCYL. SEGOVIA SUR",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952517",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "952703",
+      "title": "Convocatoria Subvenciones por nacimiento o adopción a unidades familiares domiciliadas en Azuébar 2026.",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952703",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1301,101 +1401,6 @@
       "missing_details": [
         "eligibility"
       ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "17002COMPETITIVE_CALLen",
-      "title": "Understand, Model and Stop AMR Transmission",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45700455",
-      "deadline": "2027-02-01T13:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 28,
-      "priority_reasons": [
-        "needs_verification"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "17606COMPETITIVE_CALLen",
-      "title": "NCC-RO Open Call 1 – Financial Support for Initial Cyber Resilience Act Compliance Assessments",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367",
-      "deadline": "2027-02-01T16:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 28,
-      "priority_reasons": [
-        "needs_verification"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "17041COMPETITIVE_CALLen",
-      "title": "CodeSupply open call (2027-01Y)",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48401785",
-      "deadline": "2027-02-03T12:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 28,
-      "priority_reasons": [
-        "needs_verification"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "12902COMPETITIVE_CALLen",
-      "title": "Phortify Internship (Traineeship) Grants - Pilot Call",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
-      "deadline": "2027-02-03T23:59:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 28,
-      "priority_reasons": [
-        "needs_verification"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "12904COMPETITIVE_CALLen",
-      "title": "Phortify Mobility Grants - Pilot Call",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
-      "deadline": "2027-02-03T23:59:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 28,
-      "priority_reasons": [
-        "needs_verification"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
     }
   ],
   "non_opportunity_records": 5,
@@ -1404,7 +1409,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 0,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 44,
+  "diagnostic_missing_urls": 33,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
