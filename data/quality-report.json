@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-29T07:39:36.578756+00:00",
+  "generated_at": "2026-12-29T08:30:20.584887+00:00",
   "feeds_checked": 18,
-  "records_checked": 2178,
-  "expired_deadlines": 2,
+  "records_checked": 2003,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1992,
+  "unverified_status": 2000,
   "verification_tiers": {
     "verified_open": 0,
-    "api_window_candidate": 178,
-    "official_listing_candidate": 1945,
-    "unverified": 47,
-    "other": 8
+    "api_window_candidate": 0,
+    "official_listing_candidate": 1944,
+    "unverified": 56,
+    "other": 3
   },
   "application_state_tiers": {
     "verified_open": 0,
-    "likely_available": 178,
-    "needs_verification": 1998,
-    "expired_or_closed": 2
+    "likely_available": 0,
+    "needs_verification": 2002,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -29,10 +29,10 @@
   "feed_summary": [
     {
       "file": "jgrants-discovery.json",
-      "records": 178,
+      "records": 0,
       "procurement_candidates": 0,
       "unverified": 0,
-      "api_window_candidates": 178,
+      "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 8,
+      "records": 3,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 4,
+      "records": 6,
       "procurement_candidates": 0,
-      "unverified": 4,
+      "unverified": 6,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 25,
+      "records": 32,
       "procurement_candidates": 0,
-      "unverified": 25,
+      "unverified": 32,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1355,
+      "records": 1354,
       "procurement_candidates": 0,
-      "unverified": 1355,
+      "unverified": 1354,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1355,
+      "official_listing_candidates": 1354,
       "historical_archive_records": 0
     },
     {
@@ -194,11 +194,11 @@
     {
       "name": "Japan — JGrants",
       "file": "jgrants-discovery.json",
-      "status": "checked",
-      "records_count": 178,
+      "status": "temporarily-unavailable",
+      "records_count": 0,
       "http_status": null,
       "freshness": "unknown",
-      "note": ""
+      "note": "One or more upstream queries reported errors."
     },
     {
       "name": "Chile — CORFO / Sercotec",
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 8,
+      "records_count": 3,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 4,
+      "records_count": 6,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 25,
+      "records_count": 32,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1355,
+      "records_count": 1354,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -368,12 +368,12 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 4
+      "records": 6
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 25
+      "records": 32
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -391,14 +391,9 @@
       "records": 8
     },
     {
-      "source_file": "jgrants-discovery.json",
-      "source_status": "acceptance-open-api-filtered",
-      "records": 178
-    },
-    {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 8
+      "records": 3
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -408,271 +403,11 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 805
+      "records": 804
     }
   ],
   "review_queue_count": 50,
   "review_queue": [
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDQuHMAX",
-      "title": "令和７年度ＮＢＣ災害・テロ対策設備整備補助事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDQuHMAX",
-      "deadline": "2026-12-30T15:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDWZ9MAP",
-      "title": "令和７年度補正予算　商用車等の電動化促進事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDWZ9MAP",
-      "deadline": "2026-12-31T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDaTCMA1",
-      "title": "令和８年_設備投資_事業化状況報告",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDaTCMA1",
-      "deadline": "2026-12-31T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000003ePpBUAU",
-      "title": "令和８年度　東京都入退院時連携支援事業補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000003ePpBUAU",
-      "deadline": "2026-12-31T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000004IHhdUAG",
-      "title": "令和８年度在宅訪問実施薬局における防犯機器等導入支援事業",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004IHhdUAG",
-      "deadline": "2026-12-31T15:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 80,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000004TGALUA4",
-      "title": "R8年度第2回 インキュベーション施設支援機能強化事業助成金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004TGALUA4",
-      "deadline": "2027-01-07T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDK7NMAX",
-      "title": "中小企業の外国人従業員に対する研修等支援助成金（一般コース）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDK7NMAX",
-      "deadline": "2027-01-14T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDK7OMAX",
-      "title": "中小企業の外国人従業員に対する研修等支援助成金（ウクライナ避難民採用企業コース）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDK7OMAX",
-      "deadline": "2027-01-14T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDe4iMAD",
-      "title": "令和8年度 中小企業の外国人従業員に対する研修等支援助成金（一般コース）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDe4iMAD",
-      "deadline": "2027-01-14T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WJ200000CDe4nMAD",
-      "title": "令和8年度 中小企業の外国人従業員に対する研修等支援助成金（ウクライナ避難民採用企業コース）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WJ200000CDe4nMAD",
-      "deadline": "2027-01-14T14:59:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000004j9UfUAI",
-      "title": "サイバー脆弱性等緊急点検補助金",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004j9UfUAI",
-      "deadline": "2027-01-21T03:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000004HcxpUAC",
-      "title": "令和７年度補正グローバルサウス未来志向型共創等事業費補助金（大型実証 非ＡＳＥＡＮ加盟国：二次公募）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004HcxpUAC",
-      "deadline": "2027-01-22T03:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "jgrants-discovery.json",
-      "id": "a0WfQ000004XbmTUAS",
-      "title": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
-      "official_url": "https://www.jgrants-portal.go.jp/grants/view/a0WfQ000004XbmTUAS",
-      "deadline": "2027-01-22T03:00:00.000Z",
-      "deadline_state": "upcoming",
-      "source_status": "acceptance-open-api-filtered",
-      "application_state": "likely_available",
-      "priority_score": 74,
-      "priority_reasons": [
-        "likely_available",
-        "deadline_within_30_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
     {
       "source_file": "eu-open-calls-discovery.json",
       "id": "17001COMPETITIVE_CALLen",
@@ -688,106 +423,6 @@
         "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "952031",
-      "title": "SUBVENCION ECLIPSE. AYTO COLLADO HERMOSO",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952031",
-      "deadline": "2026-12-31",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "952035",
-      "title": "SUBVENCION ECLIPSE. AYTO. BOCEGUILLAS",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952035",
-      "deadline": "2026-12-31",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "952042",
-      "title": "SUBVENCION ECLIPSE. AYTO RIAZA",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952042",
-      "deadline": "2026-12-31",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "952047",
-      "title": "SUBVENCION ECLIPSE. AYTO AYLLON",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952047",
-      "deadline": "2026-12-31",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "spain-discovery.json",
-      "id": "952051",
-      "title": "SUBVENCION ECLIPSE. AYTO OTERO DE HERREROS",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952051",
-      "deadline": "2026-12-31",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1412,6 +1047,355 @@
       "missing_details": [
         "eligibility"
       ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17562COMPETITIVE_CALLen",
+      "title": "COP-PILOT Open Call 2",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45703720",
+      "deadline": "2027-01-24T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17481COMPETITIVE_CALLen",
+      "title": "AGROBOOST Open Call 1 (AGROBOOST-OC1)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45658229",
+      "deadline": "2027-01-25T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17522COMPETITIVE_CALLen",
+      "title": "Fourth Call for Pilots Work Strand 1 - Connecting Existing Local Digital Twins",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47038104",
+      "deadline": "2027-01-25T23:59:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "188187PROSPECTSEN",
+      "title": "Appui au renforcement du dispositif d’accompagnement des microentreprises de valorisation et de transformation agroalimentaire en Algérie",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/188187PROSPECTSEN",
+      "deadline": "2027-01-26T16:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16881COMPETITIVE_CALLen",
+      "title": "AMALTEA 2nd Open Call - Call for SMEs & Start-ups: Innovative Solutions for Sustainable Construction",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45704318",
+      "deadline": "2027-01-27T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17463COMPETITIVE_CALLen",
+      "title": "COLOURS External Pilots Open Call",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46906387",
+      "deadline": "2027-01-27T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16061COMPETITIVE_CALLen",
+      "title": "Strategic Innovation Open Call",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939761",
+      "deadline": "2027-01-28T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 34,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_30_days"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "185824PROSPECTSEN",
+      "title": "2026 Democracy and Human Rights Call for Proposals - Philippines",
+      "official_url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=185824",
+      "deadline": "2027-01-29T11:00:20.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "187607PROSPECTSEN",
+      "title": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027",
+      "official_url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187607",
+      "deadline": "2027-01-29T13:00:10.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16941COMPETITIVE_CALLen",
+      "title": "INTEGRATION OF INNOVATIVE OCEAN SOLUTIONS INTO EDITO",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47374969",
+      "deadline": "2027-01-29T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17461COMPETITIVE_CALLen",
+      "title": "FARM360TECH Open Call for Innovative Agritech SMEs",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222",
+      "deadline": "2027-01-29T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16321COMPETITIVE_CALLen",
+      "title": "SECURE-CALL #2 - SECURE Second Open Call For Proposals",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46695847",
+      "deadline": "2027-01-29T23:59:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "12743COMPETITIVE_CALLen",
+      "title": "A running call No. 5 for bilateral cooperation project proposals",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639",
+      "deadline": "2027-02-01T00:59:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17002COMPETITIVE_CALLen",
+      "title": "Understand, Model and Stop AMR Transmission",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45700455",
+      "deadline": "2027-02-01T13:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17606COMPETITIVE_CALLen",
+      "title": "NCC-RO Open Call 1 – Financial Support for Initial Cyber Resilience Act Compliance Assessments",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367",
+      "deadline": "2027-02-01T16:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17041COMPETITIVE_CALLen",
+      "title": "CodeSupply open call (2027-01Y)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48401785",
+      "deadline": "2027-02-03T12:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "12902COMPETITIVE_CALLen",
+      "title": "Phortify Internship (Traineeship) Grants - Pilot Call",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
+      "deadline": "2027-02-03T23:59:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "12904COMPETITIVE_CALLen",
+      "title": "Phortify Mobility Grants - Pilot Call",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
+      "deadline": "2027-02-03T23:59:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
     }
   ],
   "non_opportunity_records": 5,
@@ -1420,7 +1404,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 0,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 59,
+  "diagnostic_missing_urls": 44,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
