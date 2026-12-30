@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-30T08:01:44+00:00",
+  "checked_at": "2026-12-30T20:19:19+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 38,
+    "connection_error": 33,
     "http_error": 9,
     "not_found": 5,
-    "reachable": 230,
-    "restricted": 31
+    "reachable": 237,
+    "restricted": 29
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
   "records": [
@@ -227,8 +227,9 @@
     },
     {
       "id": "co-economia-popular-para-el-cambio",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://prosperidadsocial.gov.co/programas/economia-popular-para-el-cambio/"
     },
     {
       "id": "co-sena-fondo-emprender-seed-capital",
@@ -244,8 +245,9 @@
     },
     {
       "id": "national-co-social-2",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://prosperidadsocial.gov.co/programas/economia-popular-para-el-cambio/"
     },
     {
       "id": "cy-eu-funds-single-portal",
@@ -281,7 +283,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=3981f736-3186-4348-bf6f-43d280e19fc5&ssb=37901236652&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=90898896-dxzy-4e06-b02b-38292fce10f5&ssk=botmanager_support@radware.com&ssm=71627770841883949105610337109176&ssn=4a87023033fc8635386040cac23716e0e4d0d6e61b10-d4f3-4e2e-9593c8&sso=addc4d95-3dc1d5cd0d6a6bb514184ae88d3f6e1f52824645ecb23d6b&ssp=36051021551798681115179866258835854&ssq=06974741758212320292617582860484738458615&ssr=MjAuMjIwLjExMC4xNDY=&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNzBlODY4NDgtNmRlNi00NDA2LTlmZGEtMWU0MzI5MjIxMWRhMS0xNzk4NjE3NTgyNTI1MC0wMTQ3MjM4MmJjNmU4ZmZhYjljMTAiLCJfX3V6bWYiOiI3ZjkwMDBkNmU2MWIxMC1kNGYzLTRlMmUtOWQ5NS0zZGMxZDVjZDBkNmExLTE3OTg2MTc1ODI1MjUwLTAwMmJhMGI0NzFjYTY5MzdkNjkxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=0cf282bb-e598-4602-bf6d-37ef03681698&ssb=81310246783&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=b108d634-dxzy-433b-bd5e-419f5f71c4a6&ssk=botmanager_support@radware.com&ssm=29372312963515925103105178465865&ssn=07f84c6c6db6f58c60c686be89e5d8f2efaf2ff054f0-32eb-443c-8ae0bb&sso=2fb91773-39d59d16711157235ac6f532aee90eb1dc5b98f83d99c020&ssp=41110648411798693865179862028366890&ssq=21166646186511012672761865694250995841679&ssr=MTcyLjE5MC4xMTAuMTky&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyZmYwNTRmMC0zMmViLTQ0M2MtODc3My0zOWQ1OWQxNjcxMTExLTE3OTg2NjE4NjU5NTIwLTAwMjRmZmVlYThiYmNiYzU2ZjIxMCIsInV6bXgiOiI3ZmMwMDA3ZmFhMWI5Zi01NzQxLTQwY2YtODE5MS04MWNmODhjNmU5NzgxLTE3OTg2NjE4NjU5NTIwLTAxNGRhYzkwNTYwNThlMmJiMjExMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -373,9 +375,9 @@
     },
     {
       "id": "eu-national-single-portals",
-      "status": "restricted",
-      "http_status": 429,
-      "final_url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
       "id": "eu-step-funding",
@@ -432,8 +434,9 @@
     },
     {
       "id": "fr-mesdroits-sociaux",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.mesdroitssociaux.gouv.fr/accueil/"
     },
     {
       "id": "gb-business",
@@ -646,8 +649,8 @@
     },
     {
       "id": "jp-mirasapo-subsidy-schedule-2026",
-      "status": "restricted",
-      "http_status": 403,
+      "status": "reachable",
+      "http_status": 200,
       "final_url": "https://mirasapo-plus.go.jp/"
     },
     {
@@ -759,13 +762,15 @@
     },
     {
       "id": "eu-national-funds-lv",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "lv-eu-funds-single-portal",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://www.esfondi.lv/"
     },
     {
       "id": "eu-national-funds-mt",
@@ -1614,7 +1619,7 @@
     {
       "id": "pl-social-assistance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.gov.pl/web/gov/skorzystaj-z-pomocy-spolecznej"
     },
     {

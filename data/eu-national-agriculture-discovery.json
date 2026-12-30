@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T08:03:14Z",
+  "generated_at": "2026-12-30T20:20:18Z",
   "source_id": "eu-national-funding-portals",
   "source_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en",
   "scope": "Agriculture-related links discovered on the 27 official EU national shared-management funding portals. Results are unverified leads, not confirmed open calls.",
   "portals_total": 27,
-  "portals_checked": 17,
-  "records_count": 7,
+  "portals_checked": 18,
+  "records_count": 5,
   "records": [
     {
       "id": "national-agri-dk-1",
@@ -15,21 +15,6 @@
       "title": "EU's Garantifond for Landbruget og Landdistriktsfonden I perioden 2023-2027 udgør tildelingen til den danske CAP-plan 6,425 mia. kr. årligt fra Den Europæiske Garantifond for Landbruget og 566 mio. kr. årligt fra Den Europæiske Landbrugsfond for Udvikling af Landdistrikterne. Dertil kommer særskilte midler til frugt- og grøntsektoren på 57 mio. kr. årligt og til ordningen for biavlsprodukter på 2,2 mio. kr. årligt.",
       "official_url": "https://eufonde.dk/eu-garantifond-for-landbruget-og-landdistriktsfonden",
       "portal_url": "https://eufonde.dk/",
-      "publisher": "Official national EU funding portal",
-      "category": "agriculture",
-      "record_type": "national-agriculture-link-discovery",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Agriculture-related link discovered on the country official EU funding portal. Confirm the current call, eligibility and deadline on the linked page."
-    },
-    {
-      "id": "national-agri-ie-1",
-      "country_code": "IE",
-      "country_en": "Ireland",
-      "country_hu": "Írország",
-      "title": "Leading Agri-Food Technology",
-      "official_url": "https://www.eufunds.ie/story/leading-agri-food-technology/",
-      "portal_url": "https://www.eufunds.ie/",
       "publisher": "Official national EU funding portal",
       "category": "agriculture",
       "record_type": "national-agriculture-link-discovery",
@@ -75,21 +60,6 @@
       "title": "2014-2022 Rural Development Programme",
       "official_url": "https://fondi.eu/european-agricultural-fund-for-rural-development/",
       "portal_url": "https://fondi.eu/",
-      "publisher": "Official national EU funding portal",
-      "category": "agriculture",
-      "record_type": "national-agriculture-link-discovery",
-      "verification_status": "unverified",
-      "status": "unverified-directory-lead",
-      "description": "Agriculture-related link discovered on the country official EU funding portal. Confirm the current call, eligibility and deadline on the linked page."
-    },
-    {
-      "id": "national-agri-pt-1",
-      "country_code": "PT",
-      "country_en": "Portugal",
-      "country_hu": "Portugália",
-      "title": "https://portugal2030.pt/2026/12/28/apoio-a-capacitacao-para-criacao-do-proprio-emprego-em-areas-de-base-tecnologica/",
-      "official_url": "https://portugal2030.pt/2026/12/28/apoio-a-capacitacao-para-criacao-do-proprio-emprego-em-areas-de-base-tecnologica/",
-      "portal_url": "https://portugal2030.pt/",
       "publisher": "Official national EU funding portal",
       "category": "agriculture",
       "record_type": "national-agriculture-link-discovery",
@@ -145,10 +115,6 @@
     {
       "country_code": "LT",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "country_code": "LV",
-      "error": "<urlopen error timed out>"
     },
     {
       "country_code": "RO",

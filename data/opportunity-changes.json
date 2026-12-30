@@ -1,46 +1,52 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T08:05:51+00:00",
-  "events_count": 5,
+  "generated_at": "2026-12-30T20:21:31+00:00",
+  "events_count": 6,
   "events": [
     {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:953139",
+      "title": "CONVOCATORIA CONCURS DE CARROSSES EN LA CAVALCADA DE REIS 2027",
+      "detected_at": "2026-12-30T20:21:31+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:952940",
+      "title": "ORDEN de la Consejera de Educación, Ciencia y Universidades, por la que se conceden subvenciones a centros educativos privados no universitarios concertados con la Comunidad Autónoma de Aragón banco de libros 2026-2027",
+      "detected_at": "2026-12-30T20:21:31+00:00"
+    },
+    {
       "type": "removed_from_feed",
       "feed": "spain-discovery.json",
-      "key": "id:952517",
-      "title": "SUBVENCION NATURCYL. SEGOVIA SUR",
-      "detected_at": "2026-12-30T08:05:51+00:00",
+      "key": "id:952703",
+      "title": "Convocatoria Subvenciones por nacimiento o adopción a unidades familiares domiciliadas en Azuébar 2026.",
+      "detected_at": "2026-12-30T20:21:31+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
       "feed": "spain-discovery.json",
-      "key": "id:952505",
-      "title": "SUBVENCION NATURCYL. CODINSE",
-      "detected_at": "2026-12-30T08:05:51+00:00",
+      "key": "id:952699",
+      "title": "Subvención a grupos juveniles para actividades de tiempo libre educativo para el 2026",
+      "detected_at": "2026-12-30T20:21:31+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
       "feed": "spain-discovery.json",
-      "key": "id:952498",
-      "title": "SUBVENCION NATURCYL. CIT EL ESPINAR",
-      "detected_at": "2026-12-30T08:05:51+00:00",
+      "key": "id:952582",
+      "title": "SUBVENCION NOMINATIVA A ALHAMBRA TAURO GANIVET, S.L PARA LA CELEBRACIÓN DE LA CORRIDA DE TOROS DE LA FERIA DE BERJA 2026",
+      "detected_at": "2026-12-30T20:21:31+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
       "feed": "spain-discovery.json",
-      "key": "id:952471",
-      "title": "SUBVENCION NATURCYL. CAMPIÑA SEGOVIANA",
-      "detected_at": "2026-12-30T08:05:51+00:00",
-      "note": "No longer present in this feed; this does not prove the opportunity is closed."
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "eu-open-calls-discovery.json",
-      "key": "id:17001competitive_callen",
-      "title": " UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)",
-      "detected_at": "2026-12-30T08:05:51+00:00",
+      "key": "id:952549",
+      "title": "Subvenciones para asociaciones que fomente la igualdad entrE mujeres y hombres 2026WDIR0005",
+      "detected_at": "2026-12-30T20:21:31+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],

@@ -1,114 +1,41 @@
 {
-  "generated_at": "2026-12-30T08:02:20.039559+00:00",
+  "generated_at": "2026-12-30T20:19:47.970323+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 4,
+  "records_count": 2,
   "query_errors": [],
   "records": [
     {
-      "id": "952703",
+      "id": "953139",
       "country_code": "ES",
-      "title_original": "Convocatoria Subvenciones por nacimiento o adopción a unidades familiares domiciliadas en Azuébar 2026.",
-      "coofficial_title": "Convocatòria Subvencions per naixement o adopció a unitats familiars domiciliades a Azuébar 2026.",
+      "title_original": "CONVOCATORIA CONCURS DE CARROSSES EN LA CAVALCADA DE REIS 2027",
+      "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · AZUÉBAR · AYUNTAMIENTO DE AZUÉBAR",
+      "granting_authority": "LOCAL · ARGENTONA · AYUNTAMIENTO DE ARGENTONA",
       "regions": [
-        "ES522 - Castellón / Castelló"
+        "ES511 - Barcelona"
       ],
       "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Servicios Sociales y Promoción Social",
-      "start_date": "2026-01-01",
-      "deadline": "2026-12-31",
-      "indefinite_open": false,
-      "total_call_budget": 1200,
-      "total_call_budget_original": 1200,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "family",
-        "healthcare",
-        "social_support"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952703",
-      "application_url": "https://azuebar.sedelectronica.es/info.17 ",
-      "legal_bases_url": "https://azuebar.sedelectronica.es/preview-document/569a5f0d-5019-45c4-a16c-5a9aec73f637/",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "952699",
-      "country_code": "ES",
-      "title_original": "Subvención a grupos juveniles para actividades de tiempo libre educativo para el 2026",
-      "coofficial_title": "2026 Gazte taldeei aisialdi hezitzailera bideratutako jardueretarako dirulaguntza",
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · PASAIA · AYUNTAMIENTO DE PASAIA",
-      "regions": [
-        "ES212 - Gipuzkoa"
-      ],
-      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
         "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Educación",
-      "start_date": "2026-12-29",
-      "deadline": "2027-02-28",
-      "indefinite_open": false,
-      "total_call_budget": 5000,
-      "total_call_budget_original": 5000,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "education"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952699",
-      "application_url": null,
-      "legal_bases_url": "https://www.pasaia.eus/-/dirulaguntzak-gazteria-2025",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "952582",
-      "country_code": "ES",
-      "title_original": "SUBVENCION NOMINATIVA A ALHAMBRA TAURO GANIVET, S.L PARA LA CELEBRACIÓN DE LA CORRIDA DE TOROS DE LA FERIA DE BERJA 2026",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · BERJA · AYUNTAMIENTO DE BERJA",
-      "regions": [
-        "ES611 - Almería"
-      ],
-      "eligible_beneficiaries_original": [
-        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
       "purpose_original": "Cultura",
-      "start_date": null,
-      "deadline": null,
-      "indefinite_open": true,
-      "total_call_budget": 25000,
-      "total_call_budget_original": 25000,
+      "start_date": "2026-12-20",
+      "deadline": "2026-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 650,
+      "total_call_budget_original": 650,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
         "all"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952582",
-      "application_url": "https://www.berja.es",
-      "legal_bases_url": "https://sede.berja.es/board",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953139",
+      "application_url": null,
+      "legal_bases_url": "https://bop.diba.cat/anunci/3799478/aprovacio-definitiva-de-l-ordenanca-de-subvencions-de-l-ajuntament-d-argentona-ajuntament-d-argentona",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
@@ -117,35 +44,35 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
-      "id": "952549",
+      "id": "952940",
       "country_code": "ES",
-      "title_original": "Subvenciones para asociaciones que fomente la igualdad entrE mujeres y hombres 2026WDIR0005",
-      "coofficial_title": "Emakumeen eta gizonen arteko berdintasuna sustatzne duten elkarteentzako dirulaguntza - 2026WDIR0005",
+      "title_original": "ORDEN de la Consejera de Educación, Ciencia y Universidades, por la que se conceden subvenciones a centros educativos privados no universitarios concertados con la Comunidad Autónoma de Aragón banco de libros 2026-2027",
+      "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · PASAIA · AYUNTAMIENTO DE PASAIA",
+      "granting_authority": "AUTONOMICA · ARAGÓN · DIRECCIÓN GENERAL DE POLÍTICA EDUCATIVA, ORDENACIÓN ACADÉMICA Y EDUCACIÓN PERMANENTE",
       "regions": [
-        "ES212 - Gipuzkoa"
+        "ES24 - ARAGON"
       ],
       "eligible_beneficiaries_original": [
         "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Servicios Sociales y Promoción Social",
-      "start_date": "2026-12-29",
-      "deadline": "2027-02-28",
+      "purpose_original": "Educación",
+      "start_date": "2026-12-03",
+      "deadline": "2026-12-31",
       "indefinite_open": false,
-      "total_call_budget": 7000,
-      "total_call_budget_original": 7000,
+      "total_call_budget": 133729.41,
+      "total_call_budget_original": 133729.41,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
-        "healthcare",
-        "social_support"
+        "education",
+        "business"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952549",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952940",
       "application_url": null,
-      "legal_bases_url": "https://www.pasaia.eus/dirulaguntzak",
+      "legal_bases_url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1355223460404",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-30T19:53:41.876596+00:00",
+  "generated_at": "2026-12-30T20:21:31.670939+00:00",
   "feeds_checked": 18,
-  "records_checked": 2034,
+  "records_checked": 2031,
   "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2030,
+  "unverified_status": 2029,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 0,
     "official_listing_candidate": 1947,
-    "unverified": 83,
-    "other": 4
+    "unverified": 82,
+    "other": 2
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 0,
-    "needs_verification": 2033,
+    "needs_verification": 2030,
     "expired_or_closed": 1
   },
   "verification_dimensions": {
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 4,
+      "records": 2,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -101,18 +101,18 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 7,
+      "records": 5,
       "procurement_candidates": 0,
-      "unverified": 7,
+      "unverified": 5,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 58,
+      "records": 59,
       "procurement_candidates": 0,
-      "unverified": 58,
+      "unverified": 59,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 4,
+      "records_count": 2,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 7,
+      "records_count": 5,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 58,
+      "records_count": 59,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "temporarily-unavailable",
+      "status": "checked",
       "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
-      "note": "<urlopen error timed out>"
+      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
     },
     {
       "name": "Worldwide — portal reachability",
@@ -368,12 +368,12 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 7
+      "records": 5
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 58
+      "records": 59
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -393,7 +393,7 @@
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 4
+      "records": 2
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -410,9 +410,29 @@
   "review_queue": [
     {
       "source_file": "spain-discovery.json",
-      "id": "952703",
-      "title": "Convocatoria Subvenciones por nacimiento o adopción a unidades familiares domiciliadas en Azuébar 2026.",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952703",
+      "id": "952940",
+      "title": "ORDEN de la Consejera de Educación, Ciencia y Universidades, por la que se conceden subvenciones a centros educativos privados no universitarios concertados con la Comunidad Autónoma de Aragón banco de libros 2026-2027",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952940",
+      "deadline": "2026-12-31",
+      "deadline_state": "upcoming",
+      "source_status": "official-api-window-current",
+      "application_state": "needs_verification",
+      "priority_score": 40,
+      "priority_reasons": [
+        "needs_verification",
+        "deadline_within_7_days"
+      ],
+      "opportunity_type": "unclassified",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "spain-discovery.json",
+      "id": "953139",
+      "title": "CONVOCATORIA CONCURS DE CARROSSES EN LA CAVALCADA DE REIS 2027",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953139",
       "deadline": "2026-12-31",
       "deadline_state": "upcoming",
       "source_status": "official-api-window-current",
@@ -1382,25 +1402,6 @@
       "missing_details": [
         "eligibility"
       ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "12904COMPETITIVE_CALLen",
-      "title": "Phortify Mobility Grants - Pilot Call",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
-      "deadline": "2027-02-03T23:59:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 28,
-      "priority_reasons": [
-        "needs_verification"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
     }
   ],
   "non_opportunity_records": 5,
@@ -1409,7 +1410,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 0,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 38,
+  "diagnostic_missing_urls": 33,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
