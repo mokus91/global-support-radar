@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T20:51:55.948506+00:00",
+  "generated_at": "2026-12-30T08:02:20.039559+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 8,
+  "records_count": 4,
   "query_errors": [],
   "records": [
     {
@@ -146,150 +146,6 @@
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952549",
       "application_url": null,
       "legal_bases_url": "https://www.pasaia.eus/dirulaguntzak",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "952517",
-      "country_code": "ES",
-      "title_original": "SUBVENCION NATURCYL. SEGOVIA SUR",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE SEGOVIA · DIPUTACIÓN PROVINCIAL DE SEGOVIA",
-      "regions": [
-        "ES416 - Segovia"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Comercio, Turismo y Pymes",
-      "start_date": "2026-01-01",
-      "deadline": "2026-12-31",
-      "indefinite_open": false,
-      "total_call_budget": 467.5,
-      "total_call_budget_original": 467.5,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "business"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952517",
-      "application_url": "https://prodestur.sedelectronica.es/info.0",
-      "legal_bases_url": "https://www.prodestursegovia.es/subvenciones",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "952505",
-      "country_code": "ES",
-      "title_original": "SUBVENCION NATURCYL. CODINSE",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE SEGOVIA · DIPUTACIÓN PROVINCIAL DE SEGOVIA",
-      "regions": [
-        "ES416 - Segovia"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Comercio, Turismo y Pymes",
-      "start_date": "2026-01-01",
-      "deadline": "2026-12-31",
-      "indefinite_open": false,
-      "total_call_budget": 467.5,
-      "total_call_budget_original": 467.5,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "business"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952505",
-      "application_url": "https://prodestur.sedelectronica.es/info.0",
-      "legal_bases_url": "https://www.prodestursegovia.es/subvenciones",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "952498",
-      "country_code": "ES",
-      "title_original": "SUBVENCION NATURCYL. CIT EL ESPINAR",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE SEGOVIA · DIPUTACIÓN PROVINCIAL DE SEGOVIA",
-      "regions": [
-        "ES416 - Segovia"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Comercio, Turismo y Pymes",
-      "start_date": "2026-01-01",
-      "deadline": "2026-12-31",
-      "indefinite_open": false,
-      "total_call_budget": 467.5,
-      "total_call_budget_original": 467.5,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "business"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952498",
-      "application_url": "https://prodestur.sedelectronica.es/info.0",
-      "legal_bases_url": "https://www.prodestursegovia.es/subvenciones",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "952471",
-      "country_code": "ES",
-      "title_original": "SUBVENCION NATURCYL. CAMPIÑA SEGOVIANA",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · DIPUTACIÓN PROV. DE SEGOVIA · DIPUTACIÓN PROVINCIAL DE SEGOVIA",
-      "regions": [
-        "ES416 - Segovia"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Comercio, Turismo y Pymes",
-      "start_date": "2026-01-01",
-      "deadline": "2026-12-31",
-      "indefinite_open": false,
-      "total_call_budget": 467.5,
-      "total_call_budget_original": 467.5,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "business"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952471",
-      "application_url": "https://prodestur.sedelectronica.es/info.0",
-      "legal_bases_url": "https://www.prodestursegovia.es/subvenciones",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,
