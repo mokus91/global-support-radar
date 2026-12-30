@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T20:53:48.972644+00:00",
+  "generated_at": "2026-12-30T07:14:43.161091+00:00",
   "feeds_checked": 18,
   "records_checked": 2039,
-  "expired_deadlines": 1,
+  "expired_deadlines": 2,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 0,
-    "needs_verification": 2038,
-    "expired_or_closed": 1
+    "needs_verification": 2037,
+    "expired_or_closed": 2
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -409,26 +409,6 @@
   "review_queue_count": 50,
   "review_queue": [
     {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "17001COMPETITIVE_CALLen",
-      "title": " UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064",
-      "deadline": "2026-12-29T23:59:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
       "source_file": "spain-discovery.json",
       "id": "952471",
       "title": "SUBVENCION NATURCYL. CAMPIÑA SEGOVIANA",
@@ -677,10 +657,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 34,
+      "priority_score": 40,
       "priority_reasons": [
         "needs_verification",
-        "deadline_within_30_days"
+        "deadline_within_7_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1297,9 +1277,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 28,
+      "priority_score": 34,
       "priority_reasons": [
-        "needs_verification"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1316,9 +1297,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 28,
+      "priority_score": 34,
       "priority_reasons": [
-        "needs_verification"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1335,9 +1317,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 28,
+      "priority_score": 34,
       "priority_reasons": [
-        "needs_verification"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1354,9 +1337,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 28,
+      "priority_score": 34,
       "priority_reasons": [
-        "needs_verification"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1373,9 +1357,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 28,
+      "priority_score": 34,
       "priority_reasons": [
-        "needs_verification"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1389,6 +1374,25 @@
       "title": "A running call No. 5 for bilateral cooperation project proposals",
       "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639",
       "deadline": "2027-02-01T00:59:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "17002COMPETITIVE_CALLen",
+      "title": "Understand, Model and Stop AMR Transmission",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45700455",
+      "deadline": "2027-02-01T13:00:00.000+0000",
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
