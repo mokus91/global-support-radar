@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T15:05:44.071268+00:00",
+  "generated_at": "2026-12-30T14:24:42.114875+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
-  "new_candidates": 4,
-  "pending_review": 407,
+  "new_candidates": 2,
+  "pending_review": 409,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 4,
+      "fetched": 1,
       "status": "ok"
     },
     {
@@ -67,6 +67,39 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "f15f4c23318ba713545c",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Transparency data: Small boat activity in the English Channel",
+      "url": "https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats",
+      "published_at": "2026-12-30T13:06:53+00:00",
+      "summary": "Data on the number of migrants arriving in the UK in small boats and those who were prevented by French authorities from crossing the English Channel.",
+      "matched_keywords": [
+        "grant",
+        "grants"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "7d4806c357639f0eb984",
+      "country_code": "CA",
+      "country_name": "Canada",
+      "publisher": "Government of Canada – National news",
+      "feed_id": "canada-national-news",
+      "title": "New appointees to Build Canada Homes Board of Directors",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/new-appointees-to-build-canada-homes-board-of-directors.html",
+      "published_at": "2026-12-29T16:00:47+00:00",
+      "summary": "Today, Minister Gregor Robertson, Minister of Housing and Infrastructure and Minister responsible for Pacific Economic Development Canada, announced the appointments of seven individuals to the inaugural Board of Directors of Build Canada Homes.",
+      "matched_keywords": [
+        "housing"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "1b18616a7e4296b99ee8",
       "country_code": "GB",
