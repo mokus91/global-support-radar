@@ -1,52 +1,75 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T20:21:31+00:00",
-  "events_count": 6,
+  "generated_at": "2026-12-31T08:05:31+00:00",
+  "events_count": 9,
   "events": [
     {
       "type": "new",
       "feed": "spain-discovery.json",
-      "key": "id:953139",
-      "title": "CONVOCATORIA CONCURS DE CARROSSES EN LA CAVALCADA DE REIS 2027",
-      "detected_at": "2026-12-30T20:21:31+00:00"
+      "key": "id:953347",
+      "title": "Bases reguladoras de las subvenciones para facilitar la Conciliación Laboral y Familiar 2027",
+      "detected_at": "2026-12-31T08:05:31+00:00"
     },
     {
       "type": "new",
       "feed": "spain-discovery.json",
+      "key": "id:953303",
+      "title": "CONVOCATORIA DE TRAMITACIÓN ANTICIPADA DE LAS SUBVENCIONES PARA LA REALIZACIÓN DE PROYECTOS Y ACTIVIDADES EN EL ÁMBITO DE LOS SERVICIOS A LAS PERSONAS, EN LA LÍNIA DE PROMOCIÓN DE LA ECONOMÍA Y EL COMERCIO DE L’AJUNTAMENT DE CASTELLDEFELS PARA...",
+      "detected_at": "2026-12-31T08:05:31+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:953244",
+      "title": "RESOLUCIÓN de 30 de diciembre de 2026 por la que se aprueba la convocatoria plurianual de subvenciones para la línea de fomento de contratación y regularización de Seguros Agrarios Combinados en el ejercio 2027 bajo la modadidad de gasto anticipado",
+      "detected_at": "2026-12-31T08:05:31+00:00"
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "spain-discovery.json",
       "key": "id:952940",
       "title": "ORDEN de la Consejera de Educación, Ciencia y Universidades, por la que se conceden subvenciones a centros educativos privados no universitarios concertados con la Comunidad Autónoma de Aragón banco de libros 2026-2027",
-      "detected_at": "2026-12-30T20:21:31+00:00"
-    },
-    {
-      "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:952703",
-      "title": "Convocatoria Subvenciones por nacimiento o adopción a unidades familiares domiciliadas en Azuébar 2026.",
-      "detected_at": "2026-12-30T20:21:31+00:00",
+      "detected_at": "2026-12-31T08:05:31+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:952699",
-      "title": "Subvención a grupos juveniles para actividades de tiempo libre educativo para el 2026",
-      "detected_at": "2026-12-30T20:21:31+00:00",
+      "feed": "us-grants-discovery.json",
+      "key": "id:354620",
+      "title": "Fiscal Year 2024 Flood Mitigation Assistance Swift Current",
+      "detected_at": "2026-12-31T08:05:31+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:952582",
-      "title": "SUBVENCION NOMINATIVA A ALHAMBRA TAURO GANIVET, S.L PARA LA CELEBRACIÓN DE LA CORRIDA DE TOROS DE LA FERIA DE BERJA 2026",
-      "detected_at": "2026-12-30T20:21:31+00:00",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364278",
+      "title": "WATER RESOURCES RESEARCH ACT PROGRAM ANNUAL BASE GRANTS",
+      "detected_at": "2026-12-31T08:05:31+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     },
     {
       "type": "removed_from_feed",
-      "feed": "spain-discovery.json",
-      "key": "id:952549",
-      "title": "Subvenciones para asociaciones que fomente la igualdad entrE mujeres y hombres 2026WDIR0005",
-      "detected_at": "2026-12-30T20:21:31+00:00",
+      "feed": "us-grants-discovery.json",
+      "key": "id:363419",
+      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+      "detected_at": "2026-12-31T08:05:31+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:363420",
+      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+      "detected_at": "2026-12-31T08:05:31+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364299",
+      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+      "detected_at": "2026-12-31T08:05:31+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],

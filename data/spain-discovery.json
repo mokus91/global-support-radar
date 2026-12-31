@@ -1,11 +1,121 @@
 {
-  "generated_at": "2026-12-30T20:19:47.970323+00:00",
+  "generated_at": "2026-12-31T08:02:58.735816+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 2,
+  "records_count": 4,
   "query_errors": [],
   "records": [
+    {
+      "id": "953347",
+      "country_code": "ES",
+      "title_original": "Bases reguladoras de las subvenciones para facilitar la Conciliación Laboral y Familiar 2027",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · VALLE DE EGÜÉS/EGUESIBAR · AYUNTAMIENTO DE VALLE DE EGÜÉS/EGUESIBAR",
+      "regions": [
+        "ES22 - COMUNIDAD FORAL DE NAVARRA"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": null,
+      "deadline": null,
+      "indefinite_open": true,
+      "total_call_budget": 5000,
+      "total_call_budget_original": 5000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "family",
+        "social_support"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953347",
+      "application_url": null,
+      "legal_bases_url": "https://BOLETIN OFICIAL DE NAVARRA",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "953303",
+      "country_code": "ES",
+      "title_original": "CONVOCATORIA DE TRAMITACIÓN ANTICIPADA DE LAS SUBVENCIONES PARA LA REALIZACIÓN DE PROYECTOS Y ACTIVIDADES EN EL ÁMBITO DE LOS SERVICIOS A LAS PERSONAS, EN LA LÍNIA DE PROMOCIÓN DE LA ECONOMÍA Y EL COMERCIO DE L’AJUNTAMENT DE CASTELLDEFELS PARA...",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · CASTELLDEFELS · AYUNTAMIENTO DE CASTELLDEFELS",
+      "regions": [
+        "ES511 - Barcelona"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Comercio, Turismo y Pymes",
+      "start_date": null,
+      "deadline": null,
+      "indefinite_open": true,
+      "total_call_budget": 25000,
+      "total_call_budget_original": 25000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "business"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953303",
+      "application_url": "https://seu.castelldefels.org/sta/CarpetaPublic/?APP_CODE=STA&PAGE_CODE=PTS2_HOME&lang=CA",
+      "legal_bases_url": "https://bop.diba.cat/anunci/3259497/aprovacio-definitiva-de-les-bases-reguladores-per-a-la-concessio-de-subvencions-que-fomentin-el-manteniment-i-la-millora-de-l-economia-local-ajuntament-de-castelldefels",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "953244",
+      "country_code": "ES",
+      "title_original": "RESOLUCIÓN de 30 de diciembre de 2026 por la que se aprueba la convocatoria plurianual de subvenciones para la línea de fomento de contratación y regularización de Seguros Agrarios Combinados en el ejercio 2027 bajo la modadidad de gasto anticipado",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "AUTONOMICA · PRINCIPADO DE ASTURIAS · CONSEJERÍA DE MEDIO RURAL Y POLÍTICA AGRARIA",
+      "regions": [
+        "ES120 - Asturias"
+      ],
+      "eligible_beneficiaries_original": [
+        "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Agricultura, Pesca y Alimentación",
+      "start_date": null,
+      "deadline": null,
+      "indefinite_open": true,
+      "total_call_budget": 2250000,
+      "total_call_budget_original": 2250000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "agriculture",
+        "employment"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953244",
+      "application_url": null,
+      "legal_bases_url": "https://sede.asturias.es/bopa/2019/08/21/2019-08793.pdf",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
     {
       "id": "953139",
       "country_code": "ES",
@@ -36,43 +146,6 @@
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953139",
       "application_url": null,
       "legal_bases_url": "https://bop.diba.cat/anunci/3799478/aprovacio-definitiva-de-l-ordenanca-de-subvencions-de-l-ajuntament-d-argentona-ajuntament-d-argentona",
-      "status": "official-api-window-current",
-      "eligibility_verified": false,
-      "amount_verified": false,
-      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
-      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
-      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
-    },
-    {
-      "id": "952940",
-      "country_code": "ES",
-      "title_original": "ORDEN de la Consejera de Educación, Ciencia y Universidades, por la que se conceden subvenciones a centros educativos privados no universitarios concertados con la Comunidad Autónoma de Aragón banco de libros 2026-2027",
-      "coofficial_title": null,
-      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "AUTONOMICA · ARAGÓN · DIRECCIÓN GENERAL DE POLÍTICA EDUCATIVA, ORDENACIÓN ACADÉMICA Y EDUCACIÓN PERMANENTE",
-      "regions": [
-        "ES24 - ARAGON"
-      ],
-      "eligible_beneficiaries_original": [
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-      ],
-      "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Educación",
-      "start_date": "2026-12-03",
-      "deadline": "2026-12-31",
-      "indefinite_open": false,
-      "total_call_budget": 133729.41,
-      "total_call_budget_original": 133729.41,
-      "amount_currency": "EUR",
-      "amount_type": "total_call_budget_not_individual_award",
-      "amount_status": "published",
-      "categories": [
-        "education",
-        "business"
-      ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952940",
-      "application_url": null,
-      "legal_bases_url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1355223460404",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

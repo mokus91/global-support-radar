@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-31T07:19:16.287263+00:00",
+  "generated_at": "2026-12-31T08:05:31.381242+00:00",
   "feeds_checked": 18,
-  "records_checked": 2031,
-  "expired_deadlines": 6,
+  "records_checked": 2000,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 2029,
+  "unverified_status": 1996,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 0,
-    "official_listing_candidate": 1947,
-    "unverified": 82,
-    "other": 2
+    "official_listing_candidate": 1942,
+    "unverified": 54,
+    "other": 4
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 0,
-    "needs_verification": 2025,
-    "expired_or_closed": 6
+    "needs_verification": 1999,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -47,7 +47,7 @@
     },
     {
       "file": "spain-discovery.json",
-      "records": 2,
+      "records": 4,
       "procurement_candidates": 0,
       "unverified": 0,
       "api_window_candidates": 0,
@@ -101,29 +101,29 @@
     },
     {
       "file": "eu-national-agriculture-discovery.json",
-      "records": 5,
+      "records": 4,
       "procurement_candidates": 0,
-      "unverified": 5,
+      "unverified": 4,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "eu-national-category-discovery.json",
-      "records": 59,
+      "records": 32,
       "procurement_candidates": 0,
-      "unverified": 59,
+      "unverified": 32,
       "api_window_candidates": 0,
       "official_listing_candidates": 0,
       "historical_archive_records": 0
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1357,
+      "records": 1352,
       "procurement_candidates": 0,
-      "unverified": 1357,
+      "unverified": 1352,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1357,
+      "official_listing_candidates": 1352,
       "historical_archive_records": 0
     },
     {
@@ -213,7 +213,7 @@
       "name": "Spain — SNPSAP",
       "file": "spain-discovery.json",
       "status": "checked",
-      "records_count": 2,
+      "records_count": 4,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -267,7 +267,7 @@
       "name": "EU — national agriculture",
       "file": "eu-national-agriculture-discovery.json",
       "status": "checked",
-      "records_count": 5,
+      "records_count": 4,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -276,7 +276,7 @@
       "name": "EU — national categories",
       "file": "eu-national-category-discovery.json",
       "status": "checked",
-      "records_count": 59,
+      "records_count": 32,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1357,
+      "records_count": 1352,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -306,7 +306,7 @@
       "records_count": 0,
       "http_status": null,
       "freshness": "fresh",
-      "note": "<urlopen error timed out>"
+      "note": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "name": "Canada — CIHR",
@@ -368,12 +368,12 @@
     {
       "source_file": "eu-national-agriculture-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 5
+      "records": 4
     },
     {
       "source_file": "eu-national-category-discovery.json",
       "source_status": "unverified-directory-lead",
-      "records": 59
+      "records": 32
     },
     {
       "source_file": "eu-open-calls-discovery.json",
@@ -393,7 +393,7 @@
     {
       "source_file": "spain-discovery.json",
       "source_status": "official-api-window-current",
-      "records": 2
+      "records": 4
     },
     {
       "source_file": "us-grants-discovery.json",
@@ -403,31 +403,11 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 805
+      "records": 800
     }
   ],
   "review_queue_count": 50,
   "review_queue": [
-    {
-      "source_file": "spain-discovery.json",
-      "id": "952940",
-      "title": "ORDEN de la Consejera de Educación, Ciencia y Universidades, por la que se conceden subvenciones a centros educativos privados no universitarios concertados con la Comunidad Autónoma de Aragón banco de libros 2026-2027",
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952940",
-      "deadline": "2026-12-31",
-      "deadline_state": "upcoming",
-      "source_status": "official-api-window-current",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
     {
       "source_file": "spain-discovery.json",
       "id": "953139",
@@ -1402,6 +1382,25 @@
       "missing_details": [
         "eligibility"
       ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "12904COMPETITIVE_CALLen",
+      "title": "Phortify Mobility Grants - Pilot Call",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
+      "deadline": "2027-02-03T23:59:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "needs_verification",
+      "priority_score": 28,
+      "priority_reasons": [
+        "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
     }
   ],
   "non_opportunity_records": 5,
@@ -1410,7 +1409,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 0,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 33,
+  "diagnostic_missing_urls": 48,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",
