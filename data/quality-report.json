@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:05:31.381242+00:00",
+  "generated_at": "2026-12-31T20:12:44.981610+00:00",
   "feeds_checked": 18,
   "records_checked": 2000,
   "expired_deadlines": 1,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 0,
-    "needs_verification": 1999,
-    "expired_or_closed": 1
+    "needs_verification": 1998,
+    "expired_or_closed": 2
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -423,26 +423,6 @@
         "deadline_within_7_days"
       ],
       "opportunity_type": "unclassified",
-      "score": 8,
-      "missing_details": [
-        "eligibility"
-      ]
-    },
-    {
-      "source_file": "eu-open-calls-discovery.json",
-      "id": "16861COMPETITIVE_CALLen",
-      "title": "BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)",
-      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46908840",
-      "deadline": "2026-12-31T17:00:00.000+0000",
-      "deadline_state": "upcoming",
-      "source_status": "31094502",
-      "application_state": "needs_verification",
-      "priority_score": 40,
-      "priority_reasons": [
-        "needs_verification",
-        "deadline_within_7_days"
-      ],
-      "opportunity_type": "funding_candidate",
       "score": 8,
       "missing_details": [
         "eligibility"
@@ -1395,6 +1375,25 @@
       "priority_score": 28,
       "priority_reasons": [
         "needs_verification"
+      ],
+      "opportunity_type": "funding_candidate",
+      "score": 8,
+      "missing_details": [
+        "eligibility"
+      ]
+    },
+    {
+      "source_file": "eu-open-calls-discovery.json",
+      "id": "16861COMPETITIVE_CALLen",
+      "title": "BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)",
+      "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46908840",
+      "deadline": "2026-12-31T17:00:00.000+0000",
+      "deadline_state": "upcoming",
+      "source_status": "31094502",
+      "application_state": "expired_or_closed",
+      "priority_score": 8,
+      "priority_reasons": [
+        "expired_or_closed"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
