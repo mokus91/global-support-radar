@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T14:24:42.114875+00:00",
+  "generated_at": "2026-12-31T14:37:33.459157+00:00",
   "feeds_checked": 7,
   "feeds_ok": 3,
   "new_candidates": 2,
-  "pending_review": 409,
+  "pending_review": 411,
   "feed_results": [
     {
       "feed_id": "uk-government-updates",
       "country_code": "GB",
-      "fetched": 1,
+      "fetched": 2,
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
     {
       "feed_id": "canada-national-news",
       "country_code": "CA",
-      "fetched": 39,
+      "fetched": 37,
       "status": "ok"
     },
     {
@@ -67,6 +67,40 @@
     }
   ],
   "items": [
+    {
+      "candidate_id": "3ff44cb021f4940dcbf7",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "Mandatory payrolling of benefits in kind and expenses — interim guidance and legislation",
+      "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time",
+      "published_at": "2026-12-31T13:41:03+00:00",
+      "summary": "Interim guidance and legislation to help employers to report benefits in kind and expenses in real time, through payroll software, from April 2027.",
+      "matched_keywords": [
+        "benefit",
+        "benefits"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
+    {
+      "candidate_id": "e586de09f9e284b439f8",
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "publisher": "GOV.UK",
+      "feed_id": "uk-government-updates",
+      "title": "2026 wraps with the lowest small boat arrivals in 6 years",
+      "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
+      "published_at": "2026-12-31T13:33:16+00:00",
+      "summary": "Migrants arriving in the UK on a small boat fall 38% from 2025, the lowest level in 6 years as Home Secretary unveils new French maritime tactics unit.",
+      "matched_keywords": [
+        "grant",
+        "grants"
+      ],
+      "review_status": "needs_human_review",
+      "review_note": "A hír releváns lehet, de támogatási programként, összegként, határidőként vagy jogosultságként még nincs ellenőrizve."
+    },
     {
       "candidate_id": "f15f4c23318ba713545c",
       "country_code": "GB",
