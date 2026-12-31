@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T20:21:31.670939+00:00",
+  "generated_at": "2026-12-31T07:19:16.287263+00:00",
   "feeds_checked": 18,
   "records_checked": 2031,
-  "expired_deadlines": 1,
+  "expired_deadlines": 6,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 0,
-    "needs_verification": 2030,
-    "expired_or_closed": 1
+    "needs_verification": 2025,
+    "expired_or_closed": 6
   },
   "verification_dimensions": {
     "open_status_verified": 0,
