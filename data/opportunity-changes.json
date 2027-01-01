@@ -1,7 +1,164 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T20:41:12+00:00",
-  "events_count": 0,
-  "events": [],
+  "generated_at": "2027-01-01T08:34:36+00:00",
+  "events_count": 20,
+  "events": [
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:953366",
+      "title": "SUBVENCIÓN PARA EL PAGO DEL TRATAMIENTO PSICOPEDAGOGICO DE MENORES DURANTE EL AÑO 2027",
+      "detected_at": "2027-01-01T08:34:36+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:953345",
+      "title": "BASES PARA LA CONCESIÓN DE SUBVENCIONES A ENTIDADES Y ASOCIACIONES\nQUE DESARROLLEN ACTIVIDADES EN EL VALLE DE EGÜES EN EL AÑO 2027",
+      "detected_at": "2027-01-01T08:34:36+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:953344",
+      "title": "BASES PARA LA CONCESIÓN DE SUBVENCIONES A ENTIDADES SOCIALES DE INTERÉS DENTRO DEL ÁREA DE SERVICIOS SOCIALES DEL AYUNTAMIENTO DEL VALLE DE EGÜÉS. AÑO 2027.",
+      "detected_at": "2027-01-01T08:34:36+00:00"
+    },
+    {
+      "type": "new",
+      "feed": "spain-discovery.json",
+      "key": "id:953179",
+      "title": "Subvenciones 2027 para el fomento de la movilidad mediante el transporte público regular de uso general de viajeros por carretera según disposición adicional primera del Decreto 213/2026 de 29 de diciembre de 2026 que la convoca",
+      "detected_at": "2027-01-01T08:34:36+00:00"
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "spain-discovery.json",
+      "key": "id:953139",
+      "title": "CONVOCATORIA CONCURS DE CARROSSES EN LA CAVALCADA DE REIS 2027",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:16861competitive_callen",
+      "title": "BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:13326competitive_callen",
+      "title": "FuseNet Support of Master Students in attending Educational Events",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:13328competitive_callen",
+      "title": "FuseNet Call for the Organisation of Mini-Workshops in Fusion",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "eu-open-calls-discovery.json",
+      "key": "id:13327competitive_callen",
+      "title": "FuseNet Support of Master Students going on an internship abroad",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:361169",
+      "title": "Agriculture and Food Research Initiative Competitive Grants Program Education and Workforce Development",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362303",
+      "title": "F26AS00084 Aquatic Invasive Species Grants to Great Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362749",
+      "title": "F26AS00083 Aquatic Invasive Species Grants to Great Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiative",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362029",
+      "title": "Tribal Colleges Research Grants Program",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362498",
+      "title": "F26AS00085 Aquatic Invasive Species Interjurisdictional Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:363484",
+      "title": "National Foundation for the Centers for Disease Control and Prevention",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:360205",
+      "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:359996",
+      "title": "ROSES 2025: A.4 Rapid Response and Novel Research in Earth Science",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364019",
+      "title": "Technical Assistance and Training Grant Program",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364018",
+      "title": "Solid Waste Management Grant Program",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:364187",
+      "title": "Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit",
+      "detected_at": "2027-01-01T08:34:36+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    }
+  ],
   "note": "Changes are detected by comparing repository snapshots. Removals are suppressed for unavailable feeds and capped ARC snapshots; removed records are not assumed closed. Always confirm status at the official source."
 }

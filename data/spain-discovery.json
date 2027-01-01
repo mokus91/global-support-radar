@@ -1,11 +1,47 @@
 {
-  "generated_at": "2026-12-31T20:37:53.986777+00:00",
+  "generated_at": "2027-01-01T08:32:36.102181+00:00",
   "country_code": "ES",
   "source": "https://www.infosubvenciones.es/bdnstrans/api",
   "records_checked": 50,
-  "records_count": 4,
+  "records_count": 7,
   "query_errors": [],
   "records": [
+    {
+      "id": "953366",
+      "country_code": "ES",
+      "title_original": "SUBVENCIÓN PARA EL PAGO DEL TRATAMIENTO PSICOPEDAGOGICO DE MENORES DURANTE EL AÑO 2027",
+      "coofficial_title": "2027. URTEAN ADINGABEEN TRATAMENDU PSIKOPEDAGOGIKOA ORDAINTZEKO DIRULAGUNTZA",
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · LEIOA · AYUNTAMIENTO DE LEIOA",
+      "regions": [
+        "ES213 - Bizkaia"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": "2027-01-01",
+      "deadline": "2027-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 25000,
+      "total_call_budget_original": 25000,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "social_support"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953366",
+      "application_url": "https://udaletxean.leioa.eus/",
+      "legal_bases_url": "https://udaletxean.leioa.eus",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
     {
       "id": "953347",
       "country_code": "ES",
@@ -34,6 +70,80 @@
         "social_support"
       ],
       "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953347",
+      "application_url": null,
+      "legal_bases_url": "https://BOLETIN OFICIAL DE NAVARRA",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "953345",
+      "country_code": "ES",
+      "title_original": "BASES PARA LA CONCESIÓN DE SUBVENCIONES A ENTIDADES Y ASOCIACIONES\nQUE DESARROLLEN ACTIVIDADES EN EL VALLE DE EGÜES EN EL AÑO 2027",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · VALLE DE EGÜÉS/EGUESIBAR · AYUNTAMIENTO DE VALLE DE EGÜÉS/EGUESIBAR",
+      "regions": [
+        "ES22 - COMUNIDAD FORAL DE NAVARRA"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": "2027-01-01",
+      "deadline": "2027-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 18500,
+      "total_call_budget_original": 18500,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "healthcare",
+        "social_support"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953345",
+      "application_url": null,
+      "legal_bases_url": "https://BOLETIN OFICIAL DE NAVARRA",
+      "status": "official-api-window-current",
+      "eligibility_verified": false,
+      "amount_verified": false,
+      "source_api": "https://www.infosubvenciones.es/bdnstrans/api",
+      "note_hu": "Az API szerinti jelentkezési időszak jelenleg aktív vagy határozatlan idejű. A teljes pályázati keret nem az egy pályázónak járó összeg. A részletes feltételeket az eredeti kiírásban ellenőrizd.",
+      "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
+    },
+    {
+      "id": "953344",
+      "country_code": "ES",
+      "title_original": "BASES PARA LA CONCESIÓN DE SUBVENCIONES A ENTIDADES SOCIALES DE INTERÉS DENTRO DEL ÁREA DE SERVICIOS SOCIALES DEL AYUNTAMIENTO DEL VALLE DE EGÜÉS. AÑO 2027.",
+      "coofficial_title": null,
+      "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
+      "granting_authority": "LOCAL · VALLE DE EGÜÉS/EGUESIBAR · AYUNTAMIENTO DE VALLE DE EGÜÉS/EGUESIBAR",
+      "regions": [
+        "ES22 - COMUNIDAD FORAL DE NAVARRA"
+      ],
+      "eligible_beneficiaries_original": [
+        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+      ],
+      "eligibility_status": "beneficiary_types_listed_in_official_api",
+      "purpose_original": "Servicios Sociales y Promoción Social",
+      "start_date": "2027-01-01",
+      "deadline": "2027-12-31",
+      "indefinite_open": false,
+      "total_call_budget": 18500,
+      "total_call_budget_original": 18500,
+      "amount_currency": "EUR",
+      "amount_type": "total_call_budget_not_individual_award",
+      "amount_status": "published",
+      "categories": [
+        "healthcare",
+        "social_support"
+      ],
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953344",
       "application_url": null,
       "legal_bases_url": "https://BOLETIN OFICIAL DE NAVARRA",
       "status": "official-api-window-current",
@@ -117,35 +227,34 @@
       "note_en": "The API indicates a current or indefinite application window. The published total call budget is not an individual award. Beneficiary categories are copied from the official API but do not establish an individual applicant eligibility. Verify full terms in the original notice."
     },
     {
-      "id": "953139",
+      "id": "953179",
       "country_code": "ES",
-      "title_original": "CONVOCATORIA CONCURS DE CARROSSES EN LA CAVALCADA DE REIS 2027",
+      "title_original": "Subvenciones 2027 para el fomento de la movilidad mediante el transporte público regular de uso general de viajeros por carretera según disposición adicional primera del Decreto 213/2026 de 29 de diciembre de 2026 que la convoca",
       "coofficial_title": null,
       "publisher": "Spain National Transparency Register for Public Grants and Public Aid (SNPSAP/BDNS)",
-      "granting_authority": "LOCAL · ARGENTONA · AYUNTAMIENTO DE ARGENTONA",
+      "granting_authority": "AUTONOMICA · EXTREMADURA · DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTES",
       "regions": [
-        "ES511 - Barcelona"
+        "ES43 - EXTREMADURA"
       ],
       "eligible_beneficiaries_original": [
-        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-        "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
       ],
       "eligibility_status": "beneficiary_types_listed_in_official_api",
-      "purpose_original": "Cultura",
-      "start_date": "2026-12-20",
-      "deadline": "2026-12-31",
+      "purpose_original": "Subvenciones al transporte",
+      "start_date": "2027-01-01",
+      "deadline": "2027-12-31",
       "indefinite_open": false,
-      "total_call_budget": 650,
-      "total_call_budget_original": 650,
+      "total_call_budget": 7386597.61,
+      "total_call_budget_original": 7386597.61,
       "amount_currency": "EUR",
       "amount_type": "total_call_budget_not_individual_award",
       "amount_status": "published",
       "categories": [
-        "all"
+        "transport"
       ],
-      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953139",
-      "application_url": null,
-      "legal_bases_url": "https://bop.diba.cat/anunci/3799478/aprovacio-definitiva-de-l-ordenanca-de-subvencions-de-l-ajuntament-d-argentona-ajuntament-d-argentona",
+      "official_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953179",
+      "application_url": "https://www.juntaex.es/w/3893",
+      "legal_bases_url": "https://doe.juntaex.es",
       "status": "official-api-window-current",
       "eligibility_verified": false,
       "amount_verified": false,

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T20:37:13.857023+00:00",
+  "generated_at": "2027-01-01T08:32:02.921809+00:00",
   "purpose": "Discovery only. Catalogue datasets are not verified grant or benefit offers.",
   "verified_programmes_count": 0,
-  "discovered_datasets_count": 191,
+  "discovered_datasets_count": 187,
   "records": [
     {
       "title": "2014 Grants – Blagnac",
@@ -117,14 +117,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "A KÖRFORGALMI MEZŐGAZDASÁGI GYÓGYSZERKEZETI KERESKEDELMI TÁROLÁS TÁBLÁZATA",
-      "url": "https://data.gov.gr/dataset/http-www-pnai-gov-gr",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "A MEZŐGAZDASÁGI GYÓGYSZERÉSZETI ÁRUOSZTÁLYOK NYILVÁNTARTÁSBA VÉTELE FTIÓTIÁBAN",
       "url": "https://data.gov.gr/dataset/eggrafh-sto-mhtrwo-katasthmatwn-gewrgikwn-farmakwn-pe-f8iwtidas",
       "query": "agricultural funding",
@@ -133,7 +125,7 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Advertising medium Punkt Wien",
+      "title": "Advertising medium line Vienna",
       "url": "https://www.data.gv.at/infos/geowebservices-potenzial-besser-nutzen/",
       "query": "public support programmes",
       "source_id": "eu-data",
@@ -151,14 +143,6 @@
     {
       "title": "AGRICULTURAL PR",
       "url": "http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-ea56a9e6-f60f-4a84-bbd4-01b2f39ca536",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "AKVAKULTÚRA-EGYSÉGEK – N. AEGEAN MEZŐGAZDASÁGI ÜGYEKÉRT FELELŐS IGAZGATÓSÁG – RÉSZLETEK 2026",
-      "url": "https://data.gov.gr/dataset/monades-ydatokalliergeion-dieythynsi-agrotikon-ypotheseon-v-aigaioy-stoicheia-2026",
       "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -231,7 +215,7 @@
     {
       "title": "BPI ALAPÍTÓ JOG - ORGANOGRAM - MÓDOSÍTÁSOK - FELELŐSSÉG",
       "url": "https://data.gov.gr/dataset/idrytikos-nomos-mfi-organogramma-tropopoihseis-armodiothtesn",
-      "query": "business funding",
+      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -264,6 +248,14 @@
       "title": "C11667 - UNIPOL FINANCIAL GROUP-INTER MUTUELLES ASSISTANCE/IMA ITALIA ASSISTANCE",
       "url": "https://dati.agcm.it/dataset/p24994#",
       "query": "housing assistance",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "C5422 - SAI - INDUSTRIAL INSURANCE COMPANY/ INSURANCE FUNDING",
+      "url": "https://dati.agcm.it/dataset/p11284#",
+      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -325,6 +317,14 @@
       "verification_status": "unverified"
     },
     {
+      "title": "Comparison of cities - Business 2022",
+      "url": "https://open-data.dortmund.de/explore/dataset/stadtevergleich-gewerbe-2022/",
+      "query": "business funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
       "title": "Conservatories – CD92 Grants",
       "url": "https://data.seineouest.fr/explore/dataset/conservatoires-subventions-du-conseil-departemental-des-hauts-de-seine/",
       "query": "government grants",
@@ -367,7 +367,15 @@
     {
       "title": "Data from European-funded projects retrieved from Funding and Tenders",
       "url": "https://www.data.gouv.fr/datasets/donnees-des-projets-finances-par-leurope-recuperees-du-site-funding-and-tenders",
-      "query": "business funding",
+      "query": "agricultural funding",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Data from the Handicapped Traveller Assistance service at the station",
+      "url": "https://ressources.data.sncf.com/explore/dataset/assistance-psh-pmr/",
+      "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -533,14 +541,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "FSS — Scholarship students by level and sector of training",
-      "url": "https://www.data.gouv.fr/datasets/fss-etudiants-boursiers-par-echelon-et-par-secteur-de-formation-idf",
-      "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "FVG University Scholarships",
       "url": "https://www.dati.gov.it/view-dataset/dataset_id/borse-di-studio-universitarie-fvg#",
       "query": "scholarships",
@@ -653,9 +653,9 @@
       "verification_status": "unverified"
     },
     {
-      "title": "HEBEU42 - Energy efficiency installations in place in the home",
-      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HEBEU42/JSON-stat/2.0/en",
-      "query": "energy efficiency support",
+      "title": "HATÁROZAT A NEMZETI/EGYÜTT FINANSZÍROZOTT KÖRNYEZETEKRE VONATKOZÓ PROJEKTEK FINANSZÍROZÁSÁNAK FELOSZTÁSÁRÓL",
+      "url": "https://data.gov.gr/dataset/apofash-katanomhs-xrhmatodothshs-se-erga-e8nikoy-skeloys-sygxrhmatodotoymenoy-skeloys",
+      "query": "agricultural funding",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -687,14 +687,6 @@
     {
       "title": "HOUSING - Evolution_number",
       "url": "https://www.data.gouv.fr/datasets/logement-evolution-nombre",
-      "query": "housing assistance",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "HOUSING - Number_pieces",
-      "url": "https://www.data.gouv.fr/datasets/logement-nombre-pieces",
       "query": "housing assistance",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1117,14 +1109,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Political funding",
-      "url": "https://politikfinanzierung.efk.admin.ch/",
-      "query": "agricultural funding",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Population covered by housing assistance — Gironde",
       "url": "https://www.data.gouv.fr/datasets/population-couverte-par-une-aide-au-logement-gironde-1",
       "query": "housing assistance",
@@ -1269,14 +1253,6 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Scholarship students in health and social training (Feb. 2012)",
-      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_fev_2012/",
-      "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
       "title": "Scholarship students in health and social training (Feb. 2014)",
       "url": "https://data.iledefrance.fr/explore/dataset/etudiants-boursiers-des-formations-sanitaires-et-sociales-fev-2014/",
       "query": "scholarships",
@@ -1287,22 +1263,6 @@
     {
       "title": "Scholarship students in health and social training (Sept. 2008)",
       "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_sept_2008/",
-      "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Scholarship students in health and social training (Sept. 2009)",
-      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_sept_2009/",
-      "query": "scholarships",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Scholarship students in health and social training (Sept. 2012)",
-      "url": "https://data.iledefrance.fr/explore/dataset/etudiants_boursiers_des_formations_sanitaires_et_sociales_sept_2012/",
       "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
@@ -1360,6 +1320,14 @@
       "title": "State Agency on Energy Efficiency and Energy Saving of Ukraine",
       "url": "https://data.gov.ua/dataset/a21f8cd7-8949-4e74-a29b-da4236db84ee",
       "query": "energy efficiency support",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Statistics on Undergraduate Scholarship Applications",
+      "url": "https://data.gov.gr/dataset/statistika-aitiseon-proptychiakon-ypotrofion",
+      "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"
@@ -1453,15 +1421,7 @@
       "verification_status": "unverified"
     },
     {
-      "title": "Supporting Information: Electronically Driven Magnetoelectric Coupling in Co/La:Hf0.5Zr0.5O2 Heterostructures for Energy Efficient Neuromorphic Computing",
-      "url": "http://hdl.handle.net/10261/434879",
-      "query": "energy efficiency support",
-      "source_id": "eu-data",
-      "record_type": "dataset-discovery",
-      "verification_status": "unverified"
-    },
-    {
-      "title": "Supports Eclairage Public du SDE18",
+      "title": "Supports Public lighting of the SDE18",
       "url": "https://www.data.gouv.fr/datasets/supports-eclairage-public-du-sde18",
       "query": "public support programmes",
       "source_id": "eu-data",
@@ -1496,6 +1456,14 @@
       "title": "TÁMOGATÁSOK",
       "url": "https://data.gov.gr/dataset/epixorhghseis",
       "query": "government grants",
+      "source_id": "eu-data",
+      "record_type": "dataset-discovery",
+      "verification_status": "unverified"
+    },
+    {
+      "title": "Undergraduate Scholarship Statistics",
+      "url": "https://data.gov.gr/dataset/statistika-proptychiakon-ypotrofion",
+      "query": "scholarships",
       "source_id": "eu-data",
       "record_type": "dataset-discovery",
       "verification_status": "unverified"

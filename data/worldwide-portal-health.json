@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-31T20:37:12+00:00",
+  "checked_at": "2027-01-01T08:31:54+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 39,
+    "connection_error": 40,
     "http_error": 12,
     "not_found": 5,
-    "reachable": 224,
+    "reachable": 223,
     "restricted": 33
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -77,9 +77,8 @@
     },
     {
       "id": "bd-idea-sme-entrepreneur-grant-portal",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://apply.idea.gov.bd/sme/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "bd-old-age-allowance",
@@ -221,9 +220,8 @@
     },
     {
       "id": "cn-shanghai-suishendui-business-policy-hub",
-      "status": "reachable",
-      "http_status": 206,
-      "final_url": "https://english.shanghai.gov.cn/en-Business-BusinessFinancing/20260818/e878714f83c340bb93654b03ae299246.html"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "co-economia-popular-para-el-cambio",
@@ -283,7 +281,7 @@
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=ed072920-4313-4cd9-88bd-cf57d7d84718&ssb=58901294481&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=0a02f773-dxzy-4302-897c-34b2e3e5bcfd&ssk=botmanager_support@radware.com&ssm=44078201784460378102285836573405&ssn=ab65c981dd614a9e900c988012f4d6d5971fa7ee7a71-dfed-4986-a4bd3e&sso=36476cfb-45db8df92f99a1371f5f236389d1fb3223b85f75c3e72715&ssp=02191093101798794535179873701882314&ssq=30003984931678525612049316671296954376874&ssr=MjAuODMuMjMwLjIxOQ==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwM2RiYmViMzQtMzg4My00MzRkLThhZTMtZDMxYmYwYThmM2ViMS0xNzk4NzQ5MzE2Mjk0MC0wMTQzMDcwMTU2NjkzOTFmN2ViMTAiLCJfX3V6bWYiOiI3ZjkwMDBhN2VlN2E3MS1kZmVkLTQ5ODYtYWNmYi00NWRiOGRmOTJmOTkxLTE3OTg3NDkzMTYyOTQwLTAwMmI4MTJlOWQ5MWUzY2Q0NWYxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
+      "final_url": "https://validate.perfdrive.com/?ssa=8eb6663e-b769-41e6-a7c6-54e03de21461&ssb=41502239674&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=c3b8570e-dxzy-4d45-a1b6-c224c6bc862e&ssk=botmanager_support@radware.com&ssm=52718125825678731107076435753647&ssn=b75981bf4526329f2b21e8214d7b7a19608721e10864-7732-4a42-ac6ae8&sso=2afb96d8-b2dce9e64d475a93e5ba7cbb3ec74c0428c441d169fec3e9&ssp=17912786921798723584179870394572762&ssq=17782499220398640836192203975623481514788&ssr=OS4yMzQuMTMuMjQ4&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyMWUxMDg2NC03NzMyLTRhNDItYTZkOC1iMmRjZTllNjRkNDcxLTE3OTg3OTIyMDM0OTEwLTAwMjIyNTc0ZGM2OTU3MWFiMzkxMCIsInV6bXgiOiI3ZmMwMDBhNDRlOWRjZS01ODgxLTRkNDAtOWNkOS02YTUyNDEwZmMyZjMxLTE3OTg3OTIyMDM0OTEwLTAxNGQ2NDc4ZWRhYjAwNTMyNzgxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -323,8 +321,9 @@
     },
     {
       "id": "et-dbe-msme-women-enterprise-financing-directory",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://dbe.com.et/?stm_works=external-fund-credit-management"
     },
     {
       "id": "et-gef-small-grants-op8-2026",
@@ -376,7 +375,7 @@
       "id": "eu-national-single-portals",
       "status": "restricted",
       "http_status": 429,
-      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
+      "final_url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
       "id": "eu-step-funding",
@@ -516,14 +515,14 @@
     },
     {
       "id": "eu-national-funds-gr",
-      "status": "connection_error",
-      "error": "RemoteDisconnected"
+      "status": "restricted",
+      "http_status": 403,
+      "final_url": "https://www.espa.gr"
     },
     {
       "id": "gr-eu-funds-single-portal",
-      "status": "restricted",
-      "http_status": 403,
-      "final_url": "https://www.espa.gr/"
+      "status": "connection_error",
+      "error": "RemoteDisconnected"
     },
     {
       "id": "hk-bud-fund",
@@ -932,7 +931,7 @@
     {
       "id": "np-social-security-allowance",
       "status": "reachable",
-      "http_status": 206,
+      "http_status": 200,
       "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
     },
     {
