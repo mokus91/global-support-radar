@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2027-01-01T08:31:54+00:00",
+  "checked_at": "2027-01-01T20:56:08+00:00",
   "records_count": 313,
   "summary": {
-    "connection_error": 40,
+    "connection_error": 42,
     "http_error": 12,
     "not_found": 5,
-    "reachable": 223,
+    "reachable": 221,
     "restricted": 33
   },
   "note": "Reachability only. HTTP status does not confirm programme availability, eligibility or deadline.",
@@ -220,8 +220,9 @@
     },
     {
       "id": "cn-shanghai-suishendui-business-policy-hub",
-      "status": "connection_error",
-      "error": "URLError"
+      "status": "reachable",
+      "http_status": 206,
+      "final_url": "https://english.shanghai.gov.cn/en-Business-BusinessFinancing/20260818/e878714f83c340bb93654b03ae299246.html"
     },
     {
       "id": "co-economia-popular-para-el-cambio",
@@ -275,13 +276,13 @@
       "id": "de-eu-funds-single-portal",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
+      "final_url": "https://validate.perfdrive.com/?ssa=878998c0-c055-48d4-b159-7a59aad01f45&ssb=31741206349&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=f3b7e715-dxzy-490a-9ff1-6dcbf3da3bdf&ssk=botmanager_support@radware.com&ssm=19913701592321276104736729363836&ssn=67225409fe5df4781c5b670a697ab0e0b940bc89a097-a1a3-4255-808240&sso=25a198dc-dbc28e993c9f7f904b833da35b5e5f22d707b1afd317a21c&ssp=28028615361798834462179884416368517&ssq=57865903684313192339836843724007759402923&ssr=NC4xNTQuMTgyLjE5MA==&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMjlhNGI2MDYtZTVkYy00MGZjLTk0MGQtNDFjOTdlNWUxZTFmMS0xNzk4ODM2ODQzNzQzMC0wMTQ4Zjk2ZTZiYTg4MzEzNDBlMTAiLCJyZCI6ImV2YWx1YXRpb25lbi1ibXdrLmRlIiwiX191em1mIjoiN2Y5MDAwYmM4OWEwOTctYTFhMy00MjU1LTg4ZGMtZGJjMjhlOTkzYzlmMS0xNzk4ODM2ODQzNzQzMC0wMDIzY2M2NWE0ZWE4OTEzYTc2MTAifQ=="
     },
     {
       "id": "eu-national-funds-de",
       "status": "reachable",
       "http_status": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=8eb6663e-b769-41e6-a7c6-54e03de21461&ssb=41502239674&ssc=https%3A%2F%2Fwww.bmwk.de%2FRedaktion%2FDE%2FArtikel%2FEuropa%2Feu-kohaesions-und-strukturpolitik.html&ssi=c3b8570e-dxzy-4d45-a1b6-c224c6bc862e&ssk=botmanager_support@radware.com&ssm=52718125825678731107076435753647&ssn=b75981bf4526329f2b21e8214d7b7a19608721e10864-7732-4a42-ac6ae8&sso=2afb96d8-b2dce9e64d475a93e5ba7cbb3ec74c0428c441d169fec3e9&ssp=17912786921798723584179870394572762&ssq=17782499220398640836192203975623481514788&ssr=OS4yMzQuMTMuMjQ4&sst=GlobalSupportRadar-SourceMonitor/1.0%20(+https://mokus91.github.io/global-support-radar/)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyMWUxMDg2NC03NzMyLTRhNDItYTZkOC1iMmRjZTllNjRkNDcxLTE3OTg3OTIyMDM0OTEwLTAwMjIyNTc0ZGM2OTU3MWFiMzkxMCIsInV6bXgiOiI3ZmMwMDBhNDRlOWRjZS01ODgxLTRkNDAtOWNkOS02YTUyNDEwZmMyZjMxLTE3OTg3OTIyMDM0OTEwLTAxNGQ2NDc4ZWRhYjAwNTMyNzgxMCIsInJkIjoiZXZhbHVhdGlvbmVuLWJtd2suZGUifQ=="
+      "final_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Europa/eu-kohaesions-und-strukturpolitik.html"
     },
     {
       "id": "dk-eu-funds-single-portal",
@@ -375,7 +376,7 @@
       "id": "eu-national-single-portals",
       "status": "restricted",
       "http_status": 429,
-      "final_url": "https://commission.europa.eu/funding-tenders/find-funding/funding-management-mode/national-single-portals_en"
+      "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/funding-management-mode/national-single-portals_en"
     },
     {
       "id": "eu-step-funding",
@@ -807,7 +808,7 @@
     {
       "id": "national-mx-social-2",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.programasparaelbienestar.gob.mx/"
     },
     {
@@ -931,7 +932,7 @@
     {
       "id": "np-social-security-allowance",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://donidcr.gov.np/pages/social-security-allowance-rate/"
     },
     {
@@ -1556,7 +1557,7 @@
     {
       "id": "it-agriculture-masaf",
       "status": "reachable",
-      "http_status": 200,
+      "http_status": 206,
       "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/202"
     },
     {
@@ -1743,21 +1744,18 @@
     },
     {
       "id": "dk-life-denmark-benefits",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://lifeindenmark.borger.dk/"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "dk-child-benefits",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "dk-housing-benefits",
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://lifeindenmark.borger.dk/housing-and-moving/housing-benefits"
+      "status": "connection_error",
+      "error": "URLError"
     },
     {
       "id": "dk-business-support",
