@@ -1,25 +1,25 @@
 {
-  "generated_at": "2027-01-02T07:05:51.735071+00:00",
+  "generated_at": "2027-01-02T07:54:38.452221+00:00",
   "feeds_checked": 18,
-  "records_checked": 2005,
-  "expired_deadlines": 4,
+  "records_checked": 2003,
+  "expired_deadlines": 1,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
   "missing_titles": 0,
-  "unverified_status": 1998,
+  "unverified_status": 1996,
   "verification_tiers": {
     "verified_open": 0,
     "api_window_candidate": 0,
-    "official_listing_candidate": 1926,
+    "official_listing_candidate": 1924,
     "unverified": 72,
     "other": 7
   },
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 0,
-    "needs_verification": 2001,
-    "expired_or_closed": 4
+    "needs_verification": 2002,
+    "expired_or_closed": 1
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -83,11 +83,11 @@
     },
     {
       "file": "eu-open-calls-discovery.json",
-      "records": 555,
+      "records": 556,
       "procurement_candidates": 0,
-      "unverified": 555,
+      "unverified": 556,
       "api_window_candidates": 0,
-      "official_listing_candidates": 555,
+      "official_listing_candidates": 556,
       "historical_archive_records": 0
     },
     {
@@ -119,11 +119,11 @@
     },
     {
       "file": "us-grants-discovery.json",
-      "records": 1341,
+      "records": 1338,
       "procurement_candidates": 0,
-      "unverified": 1341,
+      "unverified": 1338,
       "api_window_candidates": 0,
-      "official_listing_candidates": 1341,
+      "official_listing_candidates": 1338,
       "historical_archive_records": 0
     },
     {
@@ -249,7 +249,7 @@
       "name": "EU — open calls",
       "file": "eu-open-calls-discovery.json",
       "status": "checked",
-      "records_count": 555,
+      "records_count": 556,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -285,7 +285,7 @@
       "name": "USA — Grants.gov",
       "file": "us-grants-discovery.json",
       "status": "checked",
-      "records_count": 1341,
+      "records_count": 1338,
       "http_status": null,
       "freshness": "fresh",
       "note": ""
@@ -338,11 +338,11 @@
     {
       "name": "Hungary — NKFIH current calls",
       "file": "hu-nkfih-discovery.json",
-      "status": "temporarily-unavailable",
+      "status": "checked",
       "records_count": 8,
       "http_status": null,
       "freshness": "fresh",
-      "note": "<urlopen error timed out>"
+      "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
     },
     {
       "name": "Worldwide — portal reachability",
@@ -383,7 +383,7 @@
     {
       "source_file": "eu-open-calls-discovery.json",
       "source_status": "31094502",
-      "records": 325
+      "records": 326
     },
     {
       "source_file": "hu-nkfih-discovery.json",
@@ -403,7 +403,7 @@
     {
       "source_file": "us-grants-discovery.json",
       "source_status": "posted",
-      "records": 790
+      "records": 787
     }
   ],
   "review_queue_count": 50,
@@ -1407,7 +1407,7 @@
   "procurement_review_queue": [],
   "historical_archive_records": 0,
   "diagnostic_records_checked": 313,
-  "diagnostic_missing_urls": 42,
+  "diagnostic_missing_urls": 40,
   "feed_errors": [],
   "notes": [
     "Schema-aware audit: title_original and coofficial_title are accepted title fields for international feeds.",

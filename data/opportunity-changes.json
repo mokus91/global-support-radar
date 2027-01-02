@@ -1,14 +1,37 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T21:00:08+00:00",
-  "events_count": 1,
+  "generated_at": "2027-01-02T07:54:38+00:00",
+  "events_count": 4,
   "events": [
     {
-      "type": "removed_from_feed",
+      "type": "new",
       "feed": "eu-open-calls-discovery.json",
       "key": "id:53383611topicsen",
       "title": "UCPM emergency response actions",
-      "detected_at": "2027-01-01T21:00:08+00:00",
+      "detected_at": "2027-01-02T07:54:38+00:00"
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:361080",
+      "title": "ERDC Broad Agency Announcement",
+      "detected_at": "2027-01-02T07:54:38+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362827",
+      "title": "FAIR HOUSING INITIATIVES PROGRAM PRIVATE ENFORCEMENT INITIATIVE",
+      "detected_at": "2027-01-02T07:54:38+00:00",
+      "note": "No longer present in this feed; this does not prove the opportunity is closed."
+    },
+    {
+      "type": "removed_from_feed",
+      "feed": "us-grants-discovery.json",
+      "key": "id:362880",
+      "title": "Fair Housing Initiatives Program - Education and Outreach Initiative",
+      "detected_at": "2027-01-02T07:54:38+00:00",
       "note": "No longer present in this feed; this does not prove the opportunity is closed."
     }
   ],

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T20:59:04.005398+00:00",
+  "generated_at": "2027-01-02T07:54:35.264930+00:00",
   "source_id": "hu-nkfih",
   "source_url": "https://nkfih.gov.hu/palyazoknak/palyazatok/aktualis-felhivasok",
-  "fetch_status": "temporarily-unavailable",
+  "fetch_status": "checked",
   "record_type": "official-current-calls-listing-candidates",
   "records_count": 8,
   "records": [
@@ -127,7 +127,5 @@
       "verification_status": "official-listing-detail-not-yet-verified"
     }
   ],
-  "note": "Latest fetch failed; previous successful snapshot is preserved and may be stale.",
-  "error": "<urlopen error timed out>",
-  "last_successful_fetch": "2027-01-01T08:34:32.920875+00:00"
+  "note": "Official listing candidates only; confirm current application status, eligibility and deadline on each detailed call page."
 }
