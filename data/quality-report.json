@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T21:00:08.278699+00:00",
+  "generated_at": "2027-01-02T07:05:51.735071+00:00",
   "feeds_checked": 18,
   "records_checked": 2005,
-  "expired_deadlines": 1,
+  "expired_deadlines": 4,
   "missing_urls": 0,
   "invalid_urls": 0,
   "duplicate_ids": 0,
@@ -18,8 +18,8 @@
   "application_state_tiers": {
     "verified_open": 0,
     "likely_available": 0,
-    "needs_verification": 2004,
-    "expired_or_closed": 1
+    "needs_verification": 2001,
+    "expired_or_closed": 4
   },
   "verification_dimensions": {
     "open_status_verified": 0,
@@ -1197,9 +1197,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 28,
+      "priority_score": 34,
       "priority_reasons": [
-        "needs_verification"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1216,9 +1217,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 28,
+      "priority_score": 34,
       "priority_reasons": [
-        "needs_verification"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
@@ -1235,9 +1237,10 @@
       "deadline_state": "upcoming",
       "source_status": "31094502",
       "application_state": "needs_verification",
-      "priority_score": 28,
+      "priority_score": 34,
       "priority_reasons": [
-        "needs_verification"
+        "needs_verification",
+        "deadline_within_30_days"
       ],
       "opportunity_type": "funding_candidate",
       "score": 8,
